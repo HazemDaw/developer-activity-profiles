@@ -51,9 +51,13 @@ Important: the university's admonition about **Git commit history** refers to au
 - Control temporal, developer and repository leakage; do not construct a ground-truth label from the same features and then claim independent validation.
 - Predefine a relevant comparison and measurement before reporting improvements. No empirical results or evaluated clustering exist yet.
 
-## 5. Honest project status, 22 November 2026
+## 5. Current status · 29 November 2026
 
-**Subsequent status, 29 November 2026.** Repository setup is complete. The historical setup steps below describe the earlier snapshot. For current work, see the [Stage 2 literature review](literature_review.md), [proposed comparison](research_questions.md), [sampling protocol](data_sampling_protocol.md) and [dated log](research_log.md).
+The GitHub repository and initial commit exist. [PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) contains the [six-paper review](literature_review.md) and the [proposed activity comparison](research_questions.md). The [sampling protocol](data_sampling_protocol.md) awaits a scope decision before study collection. Industrial use, reviewer and Stage 5 evidence requirements remain open with Sergey. See the [dated log](research_log.md) for checks performed.
+
+### Historical snapshot · 22 November 2026 (superseded)
+
+The completion statements and setup instructions below describe what was known on 22 November.
 
 **Completed:** official topic and classification established, individual assignment entered and approved by Sergey, university requirements reviewed, and an initial *local* Python starter prepared with offline tests.
 
@@ -61,7 +65,7 @@ Important: the university's admonition about **Git commit history** refers to au
 
 **Current owner context:** the student wants to delegate *bounded, reviewable coding tasks* to Codex while retaining control of scientific decisions. Practical feasibility and defensibility by 11 January 2027 take priority over ambitious scope.
 
-**Next concrete steps:** create the remote repository; authenticate GitHub CLI on the user's machine if required; perform truthful first commit after tests; contact Sergey to confirm industrial use case and reviewer; choose sample and minimum baseline; start real incremental development.
+**Next steps recorded on 22 November:** create the remote repository; authenticate GitHub CLI on the user's machine if required; perform truthful first commit after tests; contact Sergey to confirm industrial use case and reviewer; choose sample and minimum baseline; start real incremental development.
 
 ## 6. Roles, tools and safeguards
 
