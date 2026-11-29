@@ -53,6 +53,8 @@ Important: the university's admonition about **Git commit history** refers to au
 
 ## 5. Honest project status, 22 November 2026
 
+**Subsequent status, 29 November 2026.** Repository setup is complete. The historical setup steps below describe the earlier snapshot. For current work, see the [Stage 2 literature review](literature_review.md), [proposed comparison](research_questions.md), [sampling protocol](data_sampling_protocol.md) and [dated log](research_log.md).
+
 **Completed:** official topic and classification established, individual assignment entered and approved by Sergey, university requirements reviewed, and an initial *local* Python starter prepared with offline tests.
 
 **Not yet completed/verified:** remote `HazemDaw/itmo-nir-developer-profiles` repository, initial Git commit, selected dataset or live API collection, research literature review, empirical baseline, model/profile experiments, validation, industry reviewer, technical report, and presentation. The starter does **not** constitute a finished experiment or a semester-long commit history. A file in this ZIP must not be misrepresented as a GitHub commit.

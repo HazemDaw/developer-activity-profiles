@@ -17,6 +17,14 @@
 - The tests used fixtures. No research data were collected or models evaluated.
 - Next research decision: confirm the industrial use case and potential reviewer with Sergey before selecting the sample and baseline.
 
+## 2026-11-29 · Stage 2 literature review and proposed study
+
+- Verified six publications on repository coverage, contribution patterns, project roles and expertise. The [review](literature_review.md) links the sources and identifies one methodological implication per paper.
+- Documented a [proposed question and comparison](research_questions.md) and a [bounded sampling protocol](data_sampling_protocol.md) on branch `codex/stage-2-literature-scope`. The comparison would test whether two date-based profiles persist across adjacent periods among returning accounts.
+- Inspected the existing collector and extractor. The current implementation uses author dates and logins. The proposal needs a pinned history, validated committer-date filtering and stable account IDs before collection.
+- Ran `python -m unittest discover -s tests -v`. All seven offline tests passed. Checked relative Markdown links, six distinct DOI references and two adjacent 56-day windows. These checks cover the scaffold and documents. No research data were collected or models fitted.
+- Next decision belongs to the student and Sergey. Review the design, confirm the industrial use case and reviewer, and agree on how to address expertise and subjective characteristics. The next technical increment is the Stage 3 collector preflight.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title
