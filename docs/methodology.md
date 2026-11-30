@@ -34,4 +34,4 @@ Candidate: interpretable descriptive feature summaries or pre-specified rule-bas
 
 ## Timestamp semantics to validate before empirical reporting
 
-The first collector saves Git commit **author date**, while API date filtering may follow commit timestamp semantics that differ from author date. Validate the endpoint behavior against a small known commit set and choose a consistent timestamp definition before interpreting activity by calendar day. No empirical claim should rely on this without validation.
+The version 2 collector retains both clocks and assigns a commit to a half-open window using its UTC committer timestamp. The linked author ID supplies attribution. Integration can occur after authorship, so the recorded date can differ from the date the author wrote the change. The [preflight instructions](../README.md#replay-the-stage-3-collector-preflight) and [research log](research_log.md) describe the known-history check. Its result applies to the technical fixture.
