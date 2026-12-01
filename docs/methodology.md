@@ -1,5 +1,7 @@
 # Methodology and risks (draft)
 
+The [Stage 2 research question](research_questions.md) specifies the proposed baseline and stability tests. The [sampling protocol](data_sampling_protocol.md) defines the proposed clock, eligibility rules and handling of incomplete windows for student review.
+
 ## Objective vs subjective
 
 - **Observed GitHub metadata:** commits within sampled repositories and UTC windows, PR/review activity if later collected, observed active days, review participation. These are *measures of visible behavior* under an observation process.

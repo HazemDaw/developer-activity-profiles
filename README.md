@@ -4,9 +4,9 @@
 
 **Project type:** Industrial Project. **Semester artifact deadline:** 11 January 2027, 23:59 (university announcement). **Individual Assignment:** seven stages, 36 days, approved by Sergey according to the student's 20 November 2026 confirmation.
 
-## Status (20 November 2026)
+## Status (29 November 2026)
 
-**Research implementation is just beginning.** This repository contains an initial Python foundation, not a validated study. No real-world dataset, experiment, expertise label, clustering result, industrial validation or industry review is claimed. See [the consolidated research context](docs/RESEARCH_CONTEXT.md), [the research plan](docs/research_plan.md), and [research log](docs/research_log.md).
+Repository setup is complete. Stage 2 provides a [review of six publications](docs/literature_review.md), a [proposed research question and evaluation](docs/research_questions.md), and a [sampling protocol for approval](docs/data_sampling_protocol.md). Data collection and experiments are pending. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
 
 ## Industrial research goal (working proposal)
 
@@ -14,7 +14,7 @@ Investigate whether **observable** open-source GitHub contribution patterns can 
 
 ## Codex onboarding
 
-Open this extracted root folder as a Codex project. Read [the project context](docs/RESEARCH_CONTEXT.md), then ask Codex to execute [the first setup task](docs/FIRST_CODEX_PROMPT.md). Do not assume Codex automatically knows conversations held in ChatGPT Projects.
+Read the [project context](docs/RESEARCH_CONTEXT.md) and the latest entry in the [research log](docs/research_log.md) when continuing work in this repository.
 
 ## Current code
 
