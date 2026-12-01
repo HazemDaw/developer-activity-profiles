@@ -4,9 +4,9 @@
 
 **Project type:** Industrial Project. **Semester artifact deadline:** 11 January 2027, 23:59 (university announcement). **Individual Assignment:** seven stages, 36 days, approved by Sergey according to the student's 20 November 2026 confirmation.
 
-## Status (20 November 2026)
+## Status (1 December 2026)
 
-**Research implementation is just beginning.** This repository contains an initial Python foundation, not a validated study. No real-world dataset, experiment, expertise label, clustering result, industrial validation or industry review is claimed. See [the consolidated research context](docs/RESEARCH_CONTEXT.md), [the research plan](docs/research_plan.md), and [research log](docs/research_log.md).
+The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. The Stage 3 collector reproduced the expected commits in three technical fixture windows. Study-window collection and experiments await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
 
 ## Industrial research goal (working proposal)
 
@@ -14,7 +14,7 @@ Investigate whether **observable** open-source GitHub contribution patterns can 
 
 ## Codex onboarding
 
-Open this extracted root folder as a Codex project. Read [the project context](docs/RESEARCH_CONTEXT.md), then ask Codex to execute [the first setup task](docs/FIRST_CODEX_PROMPT.md). Do not assume Codex automatically knows conversations held in ChatGPT Projects.
+Read the [project context](docs/RESEARCH_CONTEXT.md) and the latest entry in the [research log](docs/research_log.md) when continuing work in this repository.
 
 ## Current code
 
@@ -40,7 +40,7 @@ python -m nir_devprofiles collect --repo octocat/Spoon-Knife --sha d0dd1f61b33d6
 python -m nir_devprofiles features --input data/preflight/left.jsonl --out data/preflight/left.csv
 ```
 
-**Inputs and migration.** Supply the full 40-hex tip SHA recorded for the branch at selection time. Use that same SHA for retries and adjacent windows. Version 1 files lack the numeric identity, committer timestamp and coverage evidence required by version 2. Recollect an authorized window from its pinned history to migrate. Use a fresh output basename for each run. CLI input and output files belong under the checkout's Git-ignored `data/`.
+**Inputs and migration.** Supply the full tip SHA from the repository's dated freeze record for both windows and every retry. The collector checks the format and uses the supplied SHA on every page. The [default-branch tip procedure](docs/data_sampling_protocol.md#record-the-default-branch-tip) establishes where that SHA came from. Version 1 files lack the numeric identity, committer timestamp and coverage evidence required by version 2. Recollect an authorized window from its pinned history to migrate. Use a fresh output basename for each run. CLI input and output files belong under the checkout's Git-ignored `data/`.
 
 **Snapshot and manifest.** The JSONL retains repository and linked author IDs, commit SHA, both UTC dates, account type and parent count. An unavailable author date is null. The sidecar `.manifest.json` records repository identity and observed default branch, endpoints, API version, pinned query and padded bounds, exact analysis bounds, retrieval time, page budget and consumption, collector revision when available, snapshot SHA-256 and coverage status. The default branch name is descriptive. The caller supplies the provenance of the selected tip. Account attribution can change on GitHub after a snapshot, so use the saved checksum for replay.
 
@@ -48,9 +48,22 @@ python -m nir_devprofiles features --input data/preflight/left.jsonl --out data/
 
 **Feature replay.** Run `features` again with a fresh CSV path to compare the SHA-256 in its `.audit.json`. Process one window at a time. For in-memory feature rows, `nir_devprofiles.features.pair_windows(first, second)` aligns returning accounts by `(repo_id, author_id)`. One-window accounts remain in their original tables for coverage reporting. Recorded dates describe visible commits. Numeric account IDs and commit SHAs can still identify contributors. Keep all account-level files local.
 
-## What has not been done
+### Windows certificate trust for Python
 
-The selected repositories, sampling frame, collection windows, industrial use case, target population, objective feature set, evaluation criteria, and any external expertise or subjective labels remain to be approved. No baseline comparison or ML clustering has been run.
+On 30 November a fixture replay returned failed coverage with `SSLCertVerificationError`. A fresh invocation succeeded using the CA bundle supplied by the installed Git for Windows. To reproduce that invocation, open a fresh PowerShell session at the checkout root:
+
+```powershell
+$bundle = 'C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt'
+if (-not (Test-Path -LiteralPath $bundle -PathType Leaf)) { throw 'Git CA bundle missing at this path' }
+$env:SSL_CERT_FILE = $bundle
+python -m nir_devprofiles collect --repo octocat/Spoon-Knife --sha d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9 --since 2014-02-12T23:18:55Z --until 2014-02-12T23:20:44Z --per-page 1 --max-pages 4 --out data/preflight/left-ca-replay.jsonl
+```
+
+Use an unused output name on each replay to preserve the earlier audit. Python continues to verify the certificate chain and hostname. Closing this session discards the environment setting. The successful replay's manifest reported complete coverage, and its JSONL matched the earlier fixture snapshot byte for byte.
+
+## Decision before study collection
+
+The student still needs to confirm the two proposed repositories, the two 56-day windows, the volume baseline and the ARI sparse-sample rules. Consult Sergey about the industrial user, use case, reviewer and whether the literature-based discussion adequately covers expertise and subjective characteristics. The [evaluation contract](docs/research_questions.md) records these decisions for review.
 
 ## Student deliverables
 

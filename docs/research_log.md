@@ -1,13 +1,5 @@
 # Research log
 
-## 2026-11-30 · Stage 3 collector preflight, Issue #2
-
-- Implemented the pinned, numeric-ID collector against the [Stage 2 protocol at its reviewed revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/blob/031e5175f343645442be84b37e528424b1610667/docs/data_sampling_protocol.md). This increment branches from main and covers the [technical issue](https://github.com/HazemDaw/itmo-nir-developer-profiles/issues/2). The study design remains a proposal.
-- Ran `python -m unittest discover -s tests -v`. All 22 offline tests passed on Python 3.11.5. The fixtures exercised pinned paging, offsets, clock disagreement, tied timestamps, identity changes, exclusions, audit reconciliation, failed or capped requests, and checksummed feature replay.
-- Used the Python CLI and the pinned three-commit Spoon-Knife fixture in the [README](../README.md). With page size 1 and cap 4, the three windows in the protocol matched their expected SHA sets exactly. For the 4 February author-date check the collector read one empty page. For the left window it read four pages, received three rows, excluded the upper-bound commit and retained two. For the right window it read two pages and retained the boundary commit. Page totals include the terminating empty page. Verified the SHA-256 and reconciled counts for each snapshot. The HTTPS requests succeeded on this workstation.
-- Ran `features` twice on the frozen left window with separate outputs. The CSVs were byte-identical. The runs produced only ignored local preflight files. These checks provide technical evidence about the fixture. Study-window collection and model evaluation have not begun.
-- Next decision before a study run is student approval of the cases, windows, baseline and sparse-sample rules, with Sergey consulted on industrial use, reviewer and the treatment of expertise and subjective characteristics.
-
 ## 2026-11-20 · Initial repository scaffold (prepared by ChatGPT; awaiting first GitHub commit)
 
 - **Question:** What minimal, inspectable foundation can begin the approved Industrial НИР without pretending the empirical study has started?
@@ -24,6 +16,38 @@
 - Ran `python -m unittest discover -s tests -v` on Python 3.11.5. All seven offline tests passed. Both CLI subcommands appeared in `python -m nir_devprofiles --help`.
 - The tests used fixtures. No research data were collected or models evaluated.
 - Next research decision: confirm the industrial use case and potential reviewer with Sergey before selecting the sample and baseline.
+
+## 2026-11-29 · Stage 2 literature review and proposed study
+
+- Verified six publications on repository coverage, contribution patterns, project roles and expertise. The [review](literature_review.md) links the sources and identifies one methodological implication per paper.
+- Documented a [proposed question and comparison](research_questions.md) and a [bounded sampling protocol](data_sampling_protocol.md) on branch `codex/stage-2-literature-scope`. The comparison would test whether two date-based profiles persist across adjacent periods among returning accounts.
+- Inspected the existing collector and extractor. The current implementation uses author dates and logins. The proposal needs a pinned history, validated committer-date filtering and stable account IDs before collection.
+- Ran `python -m unittest discover -s tests -v`. All seven offline tests passed. Checked relative Markdown links, six distinct DOI references and two adjacent 56-day windows. These checks cover the scaffold and documents. No research data were collected or models fitted.
+- Next decision belongs to the student and Sergey. Review the design, confirm the industrial use case and reviewer, and agree on how to address expertise and subjective characteristics. The next technical increment is the Stage 3 collector preflight.
+
+## 2026-11-29 · Methodological revisions on PR #1
+
+- Addressed the [methodological review](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1#issuecomment-7253317757) on the existing branch. The proposal keeps one versus repeat commits as a descriptive reference and fits a tie-preserving volume cutoff on all eligible W1 accounts per repository. The evaluation specifies paired group sizes, feature medians, ARI reporting thresholds and an inconclusive outcome.
+- Checked the proposed cutoff and reporting rules on synthetic examples with ties, constant counts, frozen W2 assignment and sparse groups. Clarified which date information the two features retain and marked the old setup status as historical.
+- Ran the [clock preflight](data_sampling_protocol.md) on a three-commit public example outside both study repositories. The offline fixture and three paginated REST queries agreed on the exact SHA sets. Python's HTTPS client failed certificate verification on this workstation, so the successful live check used Windows curl with certificate verification enabled and Python to evaluate UTC boundaries. Verify the Python collector's HTTPS path during Stage 3.
+- Ran `python -m unittest discover -s tests -v`. All seven offline tests passed. This revision changes documentation only. No study-window data or model fits were used.
+- Next technical step is to implement and replay these checks through the collector after scope confirmation. The industrial user, use case and reviewer, and the proposed literature-based treatment of expertise and subjective characteristics, await confirmation with Sergey.
+
+## 2026-11-30 · Stage 3 collector preflight, Issue #2
+
+- Implemented the pinned, numeric-ID collector against the [Stage 2 protocol at its reviewed revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/blob/031e5175f343645442be84b37e528424b1610667/docs/data_sampling_protocol.md). This increment branches from main and covers the [technical issue](https://github.com/HazemDaw/itmo-nir-developer-profiles/issues/2). The study design remains a proposal.
+- Ran `python -m unittest discover -s tests -v`. All 22 offline tests passed on Python 3.11.5. The fixtures exercised pinned paging, offsets, clock disagreement, tied timestamps, identity changes, exclusions, audit reconciliation, failed or capped requests, and checksummed feature replay.
+- Used the Python CLI and the pinned three-commit Spoon-Knife fixture in the [README](../README.md). With page size 1 and cap 4, the three windows in the protocol matched their expected SHA sets exactly. For the 4 February author-date check the collector read one empty page. For the left window it read four pages, received three rows, excluded the upper-bound commit and retained two. For the right window it read two pages and retained the boundary commit. Page totals include the terminating empty page. Verified the SHA-256 and reconciled counts for each snapshot. The HTTPS requests succeeded on this workstation.
+- Ran `features` twice on the frozen left window with separate outputs. The CSVs were byte-identical. The runs produced only ignored local preflight files. These checks provide technical evidence about the fixture. Study-window collection and model evaluation have not begun.
+- Next decision before a study run is student approval of the cases, windows, baseline and sparse-sample rules, with Sergey consulted on industrial use, reviewer and the treatment of expertise and subjective characteristics.
+
+## 2026-12-01 · Integration of reviewed Stage 2 and the Stage 3 collector
+
+- Integrated main's Stage 2 merge `b50979e` into the existing Stage 3 branch at `bdd3750` in response to the [PR #3 integration review](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/3#issuecomment-7313673769). Git combined the overlapping files cleanly. Updated the status, methodology and sampling instructions to distinguish the completed fixture preflight from the proposed empirical study.
+- Observed the public Spoon-Knife remote's symbolic HEAD and SHA in a single ref query. The advertised branch and SHA agreed with the saved fixture manifest. The protocol now explains how to save one freeze record and compare both window manifests against it. This check read refs only.
+- Documented the Git for Windows CA bundle used in the successful 30 November retry. Verified locally that Python resolves that bundle with certificate and hostname verification enabled.
+- Ran `python -m unittest discover -s tests -v` on the integrated tree. All 22 offline tests passed. Checked Markdown links and anchors, conflict markers and whitespace. Compared the official topic, assignment, literature review, research question and proposed windows with main, and the collector, tests and workflow with the original Stage 3 commit.
+- Next decision is review of PR #3. Study collection still requires the student's scope decision and consultation with Sergey as set out in the sampling protocol.
 
 ## Template for future entries
 
