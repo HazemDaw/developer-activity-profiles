@@ -11,7 +11,8 @@ import subprocess
 import sys
 
 from .features import FEATURE_FIELDS, build_developer_features
-from .github_api import collect_commit_records
+from .github_api import SHA, collect_commit_records, positive_id, utc_instant
+from .volume import volume_report, window_provenance
 
 PROJECT = Path(__file__).resolve().parents[1]
 DATA_DIR = PROJECT / "data"
@@ -47,20 +48,40 @@ def collector_revision() -> str | None:
         return None
 
 
+def write_snapshot(path: Path, records: list[dict], manifest: dict) -> None:
+    content = "".join(json.dumps(row, sort_keys=True) + "\n" for row in records).encode()
+    metadata = dict(manifest, snapshot_sha256=hashlib.sha256(content).hexdigest(),
+                    collector_revision=collector_revision())
+    write_artifacts(path, content, path.with_suffix(".manifest.json"), metadata)
+
+
 def read_snapshot(path: Path) -> tuple[list[dict], dict]:
     manifest_path = data_path(path.with_suffix(".manifest.json"), ".json")
     if not manifest_path.is_file():
         raise ValueError("Missing v2 manifest. Legacy files require recollection with --sha.")
     manifest = json.loads(manifest_path.read_bytes())
-    if manifest.get("schema_version") != 2 or manifest.get("coverage") != "complete":
-        raise ValueError("Features require a complete v2 snapshot")
+    if not isinstance(manifest, dict):
+        raise ValueError("Expected a snapshot manifest")
+    repo_id, _, start, end = window_provenance(manifest)
     content = path.read_bytes()
     if hashlib.sha256(content).hexdigest() != manifest["snapshot_sha256"]:
         raise ValueError("Snapshot checksum differs from manifest")
     records = [json.loads(line) for line in content.splitlines() if line]
-    counts = manifest["counts"]
-    if len(records) != counts["retained"] or sum(counts.values()) != manifest["received"]:
+    counts = manifest.get("counts")
+    if (not isinstance(counts, dict) or any(type(n) is not int or n < 0 for n in counts.values())
+            or type(manifest.get("received")) is not int or len(records) != counts.get("retained")
+            or sum(counts.values()) != manifest["received"]):
         raise ValueError("Manifest counts do not reconcile")
+    seen = set()
+    for row in records:
+        if not isinstance(row, dict) or not positive_id(row.get("repo_id")) or row["repo_id"] != repo_id:
+            raise ValueError("Retained record has a different or invalid repository ID")
+        sha = row.get("sha")
+        if not isinstance(sha, str) or not SHA.fullmatch(sha) or sha.lower() in seen:
+            raise ValueError("Expected a unique full SHA for each retained commit")
+        seen.add(sha.lower())
+        if not start <= utc_instant(row.get("committed_at")) < end:
+            raise ValueError("Committer timestamp outside its manifest window")
     return records, manifest
 
 
@@ -78,6 +99,10 @@ def main(argv=None) -> int:
     feats = commands.add_parser("features", help="Aggregate one complete v2 snapshot")
     feats.add_argument("--input", type=Path, required=True)
     feats.add_argument("--out", type=Path, required=True)
+    compare = commands.add_parser("volume-baseline", help="Compare one repository's W1 and W2 snapshots")
+    compare.add_argument("--w1", type=Path, required=True)
+    compare.add_argument("--w2", type=Path, required=True)
+    compare.add_argument("--out", type=Path, required=True, help="Fresh aggregate JSON path under data/")
     args = parser.parse_args(argv)
 
     try:
@@ -87,15 +112,12 @@ def main(argv=None) -> int:
                 args.repo, args.since, args.until, args.max_pages,
                 pinned_sha=args.sha, per_page=args.per_page,
             )
-            content = "".join(json.dumps(row, sort_keys=True) + "\n" for row in records).encode()
-            manifest["snapshot_sha256"] = hashlib.sha256(content).hexdigest()
-            manifest["collector_revision"] = collector_revision()
-            write_artifacts(path, content, path.with_suffix(".manifest.json"), manifest)
+            write_snapshot(path, records, manifest)
             print(f"Coverage {manifest['coverage']}, received {manifest['received']}, retained {len(records)}")
             if manifest["coverage"] != "complete":
                 print(manifest.get("error", "Full page at page limit"), file=sys.stderr)
                 return 1
-        else:
+        elif args.command == "features":
             path = data_path(args.out, ".csv")
             records, manifest = read_snapshot(data_path(args.input, ".jsonl"))
             output, audit = build_developer_features(records)
@@ -108,6 +130,20 @@ def main(argv=None) -> int:
                          features_sha256=hashlib.sha256(content).hexdigest())
             write_artifacts(path, content, path.with_suffix(".audit.json"), audit)
             print(f"Saved {len(output)} account rows")
+        else:
+            path = data_path(args.out, ".json")
+            first, first_manifest = read_snapshot(data_path(args.w1, ".jsonl"))
+            second, second_manifest = read_snapshot(data_path(args.w2, ".jsonl"))
+            if {row["sha"].lower() for row in first}.intersection(row["sha"].lower() for row in second):
+                raise ValueError("A commit appears in both windows")
+            w1, _ = build_developer_features(first)
+            w2, _ = build_developer_features(second)
+            report = volume_report(w1, first_manifest, w2, second_manifest)
+            content = (json.dumps(report, sort_keys=True, indent=2, allow_nan=False) + "\n").encode()
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("xb") as handle:
+                handle.write(content)
+            print(f"Saved aggregate volume comparison to {path}")
     except (OSError, ValueError, OverflowError, KeyError) as exc:
         parser.exit(1, f"Error: {exc}\n")
     return 0

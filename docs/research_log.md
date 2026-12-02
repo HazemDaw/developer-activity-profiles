@@ -49,6 +49,13 @@
 - Ran `python -m unittest discover -s tests -v` on the integrated tree. All 22 offline tests passed. Checked Markdown links and anchors, conflict markers and whitespace. Compared the official topic, assignment, literature review, research question and proposed windows with main, and the collector, tests and workflow with the original Stage 3 commit.
 - Next decision is review of PR #3. Study collection still requires the student's scope decision and consultation with Sergey as set out in the sampling protocol.
 
+## 2026-12-02 · Stage 4A synthetic feature and baseline validation
+
+- Implemented [Issue #4](https://github.com/HazemDaw/itmo-nir-developer-profiles/issues/4) on a topic branch from merged main. The feature table adds C/D to C, D and M. The comparison checks complete v2 snapshots, matching repository ID and pinned SHA, query and analysis bounds, uniqueness and count invariants.
+- Ran the [offline replay](../README.md#replay-the-synthetic-stage-4a-volume-comparison) on two invented account histories. In W1 the counts 1, 2, 3, 4 and 5 gave equally balanced splits at 2 and 3. The smaller cutoff, 2, produced group sizes of 2 and 3. W2 used the same cutoff and produced sizes of 1 and 4. Two accounts returned and three appeared only in each respective window. Account matches used numeric IDs despite changed fixture logins.
+- Two CLI runs on the same fixtures produced byte-identical [aggregate JSON](../experiments/stage4a_synthetic_report.json), SHA-256 `c9a702523431f0e56f2c0cd29c9acddace9ac13605a3bf0e50f85c4181b9a7f6`. Ran `python -m unittest discover -s tests -v`. All 33 offline tests passed, including shifted W2 counts, imbalanced and uniform W1 counts, invalid rows, provenance mismatches and empty groups.
+- The reported values are fixture expectations and replay results. Before empirical collection the student must record the proposed repositories and windows, timestamp/coverage rules, baseline and inconclusive-evaluation thresholds, and consult Sergey about the industrial user, use case, reviewer and treatment of expertise and subjective characteristics.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title

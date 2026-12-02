@@ -36,6 +36,14 @@ def iso_utc(value: str) -> str:
     return utc_text(utc_instant(value))
 
 
+def query_bounds(start: datetime, end: datetime) -> dict[str, str]:
+    """Actual second-resolution API bounds used by v2, including boundary padding."""
+    return {
+        "since": utc_text((start - timedelta(seconds=1)).replace(microsecond=0)),
+        "until": utc_text((end + timedelta(seconds=1)).replace(microsecond=0)),
+    }
+
+
 def fetch_json(url: str) -> dict | list:
     headers = {
         "Accept": "application/vnd.github+json",
@@ -127,8 +135,7 @@ def collect_commit_records(
     endpoint = f"https://api.github.com/repos/{repo}"
     query = {
         "sha": pinned_sha.lower(),
-        "since": utc_text((start - timedelta(seconds=1)).replace(microsecond=0)),
-        "until": utc_text((end + timedelta(seconds=1)).replace(microsecond=0)),
+        **query_bounds(start, end),
         "per_page": per_page,
     }
     counts = dict.fromkeys(("missing_sha", "duplicate", "invalid_date", "out_of_window",

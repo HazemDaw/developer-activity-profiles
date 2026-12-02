@@ -4,9 +4,9 @@
 
 **Project type:** Industrial Project. **Semester artifact deadline:** 11 January 2027, 23:59 (university announcement). **Individual Assignment:** seven stages, 36 days, approved by Sergey according to the student's 20 November 2026 confirmation.
 
-## Status (1 December 2026)
+## Status (2 December 2026)
 
-The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. The Stage 3 collector reproduced the expected commits in three technical fixture windows. Study-window collection and experiments await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
+The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. The Stage 3 collector reproduced the expected commits in three technical fixture windows. Stage 4A implements the proposed volume comparator and demonstrates it on two synthetic windows. Study-window collection and experiments await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
 
 ## Industrial research goal (working proposal)
 
@@ -19,7 +19,7 @@ Read the [project context](docs/RESEARCH_CONTEXT.md) and the latest entry in the
 ## Current code
 
 - A bounded GitHub REST collector for one public repository, pinned branch-tip SHA and half-open UTC committer-date window.
-- Per-account counts of commits, distinct UTC committer dates and multi-parent commits in a complete window.
+- Per-account features for a complete window: commit count (C), distinct UTC committer dates (D), commits per recorded date (C/D) and multi-parent commit count (M).
 - An offline unit test suite and GitHub Actions workflow.
 - A documented baseline/evaluation plan **to be finalized before any modeling**.
 
@@ -61,9 +61,25 @@ python -m nir_devprofiles collect --repo octocat/Spoon-Knife --sha d0dd1f61b33d6
 
 Use an unused output name on each replay to preserve the earlier audit. Python continues to verify the certificate chain and hostname. Closing this session discards the environment setting. The successful replay's manifest reported complete coverage, and its JSONL matched the earlier fixture snapshot byte for byte.
 
+### Replay the synthetic Stage 4A volume comparison
+
+Run from the checkout root. The first command creates two synthetic v2 snapshots under ignored `data/` without network access. Run it once per checkout. Reuse the snapshots with fresh output names for subsequent runs.
+
+```text
+python -m experiments.stage4a_synthetic
+python -m nir_devprofiles features --input data/stage4a-synthetic/w1.jsonl --out data/stage4a-synthetic/w1.csv
+python -m nir_devprofiles volume-baseline --w1 data/stage4a-synthetic/w1.jsonl --w2 data/stage4a-synthetic/w2.jsonl --out data/stage4a-synthetic/volume-report.json
+```
+
+The CSV exposes the four measures per account, including `commits_per_observed_date`. The comparison rebuilds its tables from the checksummed snapshots and their complete v2 manifests. Run it once per repository with adjacent, equal-duration windows from the same pinned tip. It verifies record dates, account and repository keys, unique commits and reconciled counts. The two seven-day fixture windows are deliberately short for replay.
+
+All W1 accounts contribute to the cutoff. Of the observed counts below the W1 maximum, choose the cutoff that brings the two group sizes closest. On a tie, choose the smaller cutoff. Assign each account in either window by comparing C with that frozen value. The report gives the number at the cutoff, sizes and medians for both groups, one-commit versus repeat-commit counts, and the number of returning and single-window accounts. Medians of C/D are taken over individual account ratios. Empty groups have null medians. An empty or uniform W1 yields an unavailable comparator and preserves the descriptive counts.
+
+In this fixture the frozen cutoff is 2. Two of five W1 accounts and one of five W2 accounts fall at or below it. Two accounts return. Generated account-level files stay under ignored `data/`. The checked-in output contains only aggregates and repository/window provenance and is labeled synthetic. [Synthetic report](experiments/stage4a_synthetic_report.json) · [Fixture generator](experiments/stage4a_synthetic.py)
+
 ## Decision before study collection
 
-The student still needs to confirm the two proposed repositories, the two 56-day windows, the volume baseline and the ARI sparse-sample rules. Consult Sergey about the industrial user, use case, reviewer and whether the literature-based discussion adequately covers expertise and subjective characteristics. The [evaluation contract](docs/research_questions.md) records these decisions for review.
+The student still needs to record the choice of repositories, the two 56-day windows, timestamp and coverage rules, the volume baseline and the ARI sparse-sample rules. Consult Sergey about the industrial user, use case, reviewer and whether the literature-based discussion adequately covers expertise and subjective characteristics. The [evaluation contract](docs/research_questions.md) records these decisions for review.
 
 ## Student deliverables
 
