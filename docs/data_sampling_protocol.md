@@ -1,6 +1,6 @@
 # Proposed GitHub sampling protocol
 
-**Stage 2 proposal, 29 November 2026.** This is the sampling contract for the [proposed research question](research_questions.md). No case has been selected by the student and no research data have been retrieved. Stage 3 begins after the scope decision is recorded.
+**Stage 2 proposal, 29 November 2026.** This is the sampling contract for the [proposed research question](research_questions.md). The Stage 3 technical preflight used a separate public fixture. Collection from the proposed cases awaits the student's recorded scope decision and discussion with Sergey.
 
 ## Case selection and observation windows
 
@@ -15,9 +15,21 @@ Use the same two completed 56-day windows in each case, with midnight UTC bounda
 
 Cover only commits reachable from a single recorded default-branch tip per repository, using the same immutable SHA for both queries. This reconstructs historical commit dates from the pinned snapshot. It cannot establish when an observer on GitHub first saw a commit. Unmerged branches, fork-only contributions, PRs, reviews, issues, private work and work on other platforms fall outside the frame.
 
+## Record the default-branch tip
+
+After scope confirmation, create one dated freeze record per repository under ignored `data/`. Record the canonical repository name and numeric ID from `GET /repos/{owner}/{repo}`, the credential-free remote URL, the UTC observation time, the command and its two output lines. For the technical fixture the command is:
+
+```text
+git ls-remote --symref https://github.com/octocat/Spoon-Knife.git HEAD
+```
+
+A successful observation returns a symbolic `HEAD` naming `refs/heads/<branch>` and a full commit SHA for `HEAD` in the same remote advertisement. Require both lines. If either is missing, leave the freeze incomplete. The fixture query on 1 December 2026 at 14:08 UTC returned `refs/heads/main` and `d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9`. This independently matched the SHA in the 30 November fixture manifest for repository ID `1300192`; it records the ref as observed on 1 December.
+
+For W1, W2 and retries, read `--repo` and `--sha` from the same saved record. Before comparing windows, verify that **each** manifest's `repo_id` and `query.sha` equal the frozen ID and SHA. A mismatch makes those snapshots ineligible for comparison. If the remote branch moves later, the saved record still identifies the selected tip. The manifest's `default_branch_at_retrieval` describes a later lookup and by itself cannot establish provenance.
+
 ## Collection and accounting
 
-1. **Preflight the clock.** The starter saves `commit.author.date` and passes `since` and `until` to the endpoint. The proposal uses `commit.committer.date` for both inclusion and recorded UTC date, and the top-level linked **author** for attribution. In Stage 3, extend the collector to carry both dates and the numeric linked author ID and to pass the pinned SHA. With fixtures and a bounded comparison against known Git history, check a case where the two clocks fall on different dates, records at both boundaries and pagination. Confirm there are no missing expected SHAs under this clock before using the API filters. If the preflight fails, document the mismatch and revise retrieval before analysing any window. [GitHub list commits endpoint](https://docs.github.com/en/rest/commits/commits#list-commits)
+1. **Preflight the clock.** The version 2 collector retains both clocks, uses `commit.committer.date` for inclusion and recorded UTC date, and attributes each eligible commit to the numeric ID of the top-level linked **author**. It passes the pinned SHA on every page. Compare exact SHA sets against known history across differing clocks, boundary commits and pagination. If a replay fails, document the mismatch and revise retrieval before analysing any window. [GitHub list commits endpoint](https://docs.github.com/en/rest/commits/commits#list-commits)
 2. **Bound each query.** Request 100 records per page and at most ten pages per repository-window (four queries, at most 4,000 returned rows). Pad both query endpoints by one second for boundary testing and apply the exact half-open UTC predicate locally. Record the retrieval instant, API version, repository ID and name, branch and tip, actual query bounds, analysis bounds, page size, cap, pages read, record counts, collector commit and completion status. Fix the tip on retry. A full final page at the cap means coverage is uncertain even when the returned count equals the budget. A failed request, rate limit with unfinished pages or suspected truncation disqualifies the window from profile comparisons. Preserve its coverage audit and report the gap.
 3. **Account for each record.** Count responses, missing SHAs, duplicates by (repository ID, SHA), invalid or missing committer dates, out-of-window records, unlinked authors or missing numeric ID, and bots, in that exclusion order. Count duplicate responses within each query before the local time filter. Reconcile received rows to excluded plus retained rows per window. Treat account type `Bot` or login ending in `[bot]` as automated. Report unknown types and acknowledge unflagged automation. Use the numeric ID to withstand renames. Never join on name or email. A shared account or a person with several accounts remains unresolved.
 4. **Aggregate and preserve coverage.** Within each eligible window retain every linked non-bot author with at least one retained SHA, including one-commit accounts. Count multi-parent commits as merges, include them in the primary run and flag them for sensitivity analysis. A squash merge may look like an ordinary commit. Identify returning accounts within a repository by numeric ID. Report unpaired accounts separately. Never fill a missing window with zero activity for that person.
@@ -41,7 +53,7 @@ An offline check selected fixture rows satisfying `start <= committer_utc < end`
 | 12 Feb 2014 23:18:55 to 23:20:44 | 4 | 3 | `a30c19e`, `bb4cc8d` |
 | 12 Feb 2014 23:20:44 to 23:20:45 | 2 | 1 | `d0dd1f6` |
 
-The first request returned neither commit authored on 4 February. The second returned both by committer date, including both records with the same timestamp across pages. The tip at the shared boundary entered only the third window after local filtering. This verifies the endpoint behavior on this fixture. Stage 3 still needs an end-to-end replay through the revised collector, including account and coverage audits.
+The first request returned neither commit authored on 4 February. The second returned both by committer date, including both records with the same timestamp across pages. The tip at the shared boundary entered only the third window after local filtering. On 30 November the version 2 Python CLI reproduced all three SHA sets and reconciled the coverage counts. The [research log](research_log.md) records the replay.
 
 ## Bias, leakage and feasibility
 
@@ -49,4 +61,4 @@ The sample omits people who contribute exclusively through review, discussion or
 
 Fit each repository independently on its full eligible W1 population before matching returning accounts by numeric ID. The paired subset favours returning contributors. Report its size even when small. Incomplete windows, empty samples and insufficient paired counts remain results about feasibility. Retain the original cases, periods and thresholds after outcomes are available. The [evaluation contract](research_questions.md) specifies when to report an inconclusive comparison.
 
-**Next implementation increment.** Add pinned-ref collection, numeric author IDs, explicit committer-date windowing and reconciliation counters, with offline boundary and duplicate fixtures. The current extractor groups by login and author date. Verify the new path from the CLI before collecting a study window.
+**Before a study run.** Record the scope decision, including the proposed cases, windows, baseline and sparse-sample rules. Consult Sergey on industrial use, the reviewer and the treatment of expertise and subjective characteristics. The completed technical preflight covers the fixture only.

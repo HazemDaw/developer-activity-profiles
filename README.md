@@ -4,9 +4,9 @@
 
 **Project type:** Industrial Project. **Semester artifact deadline:** 11 January 2027, 23:59 (university announcement). **Individual Assignment:** seven stages, 36 days, approved by Sergey according to the student's 20 November 2026 confirmation.
 
-## Status (29 November 2026)
+## Status (1 December 2026)
 
-Repository setup is complete. Stage 2 provides a [review of six publications](docs/literature_review.md), a [proposed research question and evaluation](docs/research_questions.md), and a [sampling protocol for approval](docs/data_sampling_protocol.md). Data collection and experiments are pending. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
+The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. The Stage 3 collector reproduced the expected commits in three technical fixture windows. Study-window collection and experiments await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
 
 ## Industrial research goal (working proposal)
 
@@ -18,8 +18,8 @@ Read the [project context](docs/RESEARCH_CONTEXT.md) and the latest entry in the
 
 ## Current code
 
-- A bounded GitHub REST collection utility for **commit metadata only**, scoped to a specified repository and date interval.
-- Descriptive per-contributor features: observed commit count, observed active days, and observed merge commit count.
+- A bounded GitHub REST collector for one public repository, pinned branch-tip SHA and half-open UTC committer-date window.
+- Per-account counts of commits, distinct UTC committer dates and multi-parent commits in a complete window.
 - An offline unit test suite and GitHub Actions workflow.
 - A documented baseline/evaluation plan **to be finalized before any modeling**.
 
@@ -31,32 +31,39 @@ Python 3.11+; standard library only. You can run tests without an API token or I
 python -m unittest discover -s tests -v
 ```
 
-### Collect a small, real example (requires network)
+### Replay the Stage 3 collector preflight
 
-The repository below is only a **smoke-test example**, not an approved research sample. Set `GITHUB_TOKEN` in your local environment to authenticate when available; never commit or paste credentials.
+Run these commands at the repository root. This three-commit public example is the technical fixture from [PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1). Network access is required only for `collect`. Anonymous access works within GitHub's rate limit. Authentication via the environment variable `GITHUB_TOKEN` is optional.
 
-```bash
-python -m nir_devprofiles collect \
-  --repo psf/requests \
-  --since 2026-01-01T00:00:00Z \
-  --until 2026-02-01T00:00:00Z \
-  --max-pages 2 \
-  --out data/raw/requests_commits.jsonl
-
-python -m nir_devprofiles features \
-  --input data/raw/requests_commits.jsonl \
-  --out data/processed/requests_features.csv
+```text
+python -m nir_devprofiles collect --repo octocat/Spoon-Knife --sha d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9 --since 2014-02-12T23:18:55Z --until 2014-02-12T23:20:44Z --per-page 1 --max-pages 4 --out data/preflight/left.jsonl
+python -m nir_devprofiles features --input data/preflight/left.jsonl --out data/preflight/left.csv
 ```
 
-On PowerShell, put a command on one line or use PowerShell backticks instead of Unix backslashes.
+**Inputs and migration.** Supply the full tip SHA from the repository's dated freeze record for both windows and every retry. The collector checks the format and uses the supplied SHA on every page. The [default-branch tip procedure](docs/data_sampling_protocol.md#record-the-default-branch-tip) establishes where that SHA came from. Version 1 files lack the numeric identity, committer timestamp and coverage evidence required by version 2. Recollect an authorized window from its pinned history to migrate. Use a fresh output basename for each run. CLI input and output files belong under the checkout's Git-ignored `data/`.
 
-Collection writes a JSONL file and a `.manifest.json` file documenting the observation window, retrieval date, page cap, and possible truncation. Feature extraction deliberately omits contributors with no linked GitHub account or whose account is marked as a Bot; such exclusions must be reported as a limitation.
+**Snapshot and manifest.** The JSONL retains repository and linked author IDs, commit SHA, both UTC dates, account type and parent count. An unavailable author date is null. The sidecar `.manifest.json` records repository identity and observed default branch, endpoints, API version, pinned query and padded bounds, exact analysis bounds, retrieval time, page budget and consumption, collector revision when available, snapshot SHA-256 and coverage status. The default branch name is descriptive. The caller supplies the provenance of the selected tip. Account attribution can change on GitHub after a snapshot, so use the saved checksum for replay.
 
-**Data handling:** `data/` is ignored by Git; do not upload raw records or personally identifying details without a reasoned research data policy. The processed CSV still contains public usernames and is **not anonymous**. No private data, emails, access tokens, or source-code contents are collected.
+**Coverage.** Count each received row once. Deduplicate by repository ID and SHA before checking the committer date, window, linked author ID and bot rule (type `Bot` or login ending in `[bot]`). Report missing SHA, duplicate, invalid date, out of window, unlinked author, bot, malformed record and retained counts. Unknown retained account types and missing author dates are additional diagnostics within the retained count. A full page at the cap yields `possibly_truncated`. A failed request or malformed response yields `failed`. Both preserve the audit and cause a nonzero CLI exit. Features require a complete manifest, matching snapshot checksum and reconciled counts.
 
-## What has not been done
+**Feature replay.** Run `features` again with a fresh CSV path to compare the SHA-256 in its `.audit.json`. Process one window at a time. For in-memory feature rows, `nir_devprofiles.features.pair_windows(first, second)` aligns returning accounts by `(repo_id, author_id)`. One-window accounts remain in their original tables for coverage reporting. Recorded dates describe visible commits. Numeric account IDs and commit SHAs can still identify contributors. Keep all account-level files local.
 
-The selected repositories, sampling frame, collection windows, industrial use case, target population, objective feature set, evaluation criteria, and any external expertise or subjective labels remain to be approved. No baseline comparison or ML clustering has been run.
+### Windows certificate trust for Python
+
+On 30 November a fixture replay returned failed coverage with `SSLCertVerificationError`. A fresh invocation succeeded using the CA bundle supplied by the installed Git for Windows. To reproduce that invocation, open a fresh PowerShell session at the checkout root:
+
+```powershell
+$bundle = 'C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt'
+if (-not (Test-Path -LiteralPath $bundle -PathType Leaf)) { throw 'Git CA bundle missing at this path' }
+$env:SSL_CERT_FILE = $bundle
+python -m nir_devprofiles collect --repo octocat/Spoon-Knife --sha d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9 --since 2014-02-12T23:18:55Z --until 2014-02-12T23:20:44Z --per-page 1 --max-pages 4 --out data/preflight/left-ca-replay.jsonl
+```
+
+Use an unused output name on each replay to preserve the earlier audit. Python continues to verify the certificate chain and hostname. Closing this session discards the environment setting. The successful replay's manifest reported complete coverage, and its JSONL matched the earlier fixture snapshot byte for byte.
+
+## Decision before study collection
+
+The student still needs to confirm the two proposed repositories, the two 56-day windows, the volume baseline and the ARI sparse-sample rules. Consult Sergey about the industrial user, use case, reviewer and whether the literature-based discussion adequately covers expertise and subjective characteristics. The [evaluation contract](docs/research_questions.md) records these decisions for review.
 
 ## Student deliverables
 

@@ -51,9 +51,9 @@ Important: the university's admonition about **Git commit history** refers to au
 - Control temporal, developer and repository leakage; do not construct a ground-truth label from the same features and then claim independent validation.
 - Predefine a relevant comparison and measurement before reporting improvements. No empirical results or evaluated clustering exist yet.
 
-## 5. Current status · 29 November 2026
+## 5. Current status · 1 December 2026
 
-The GitHub repository and initial commit exist. [PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) contains the [six-paper review](literature_review.md) and the [proposed activity comparison](research_questions.md). The [sampling protocol](data_sampling_protocol.md) awaits a scope decision before study collection. Industrial use, reviewer and Stage 5 evidence requirements remain open with Sergey. See the [dated log](research_log.md) for checks performed.
+[PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) merged the [six-paper review](literature_review.md) and [proposed activity comparison](research_questions.md) into main. [PR #3](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/3) implements the collector and documents the technical fixture replay. The [sampling protocol](data_sampling_protocol.md) awaits a scope decision before study collection. Industrial use, reviewer and Stage 5 evidence requirements remain open with Sergey. See the [dated log](research_log.md) for checks performed.
 
 ### Historical snapshot · 22 November 2026 (superseded)
 

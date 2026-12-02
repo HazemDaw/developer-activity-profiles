@@ -1,59 +1,59 @@
-"""Pure descriptive features from already collected public commit metadata."""
+"""Descriptive features of one collected window and identity matching across windows."""
 from __future__ import annotations
 
-from collections import defaultdict
-from datetime import datetime, timezone
+from dataclasses import dataclass, field
+from datetime import date
+
+from .github_api import positive_id, utc_instant
+
+
+FEATURE_FIELDS = ("repo_id", "author_id", "observed_commit_count", "observed_active_days",
+                  "observed_merge_commit_count")
+
+
+@dataclass
+class Activity:
+    commits: int = 0
+    days: set[date] = field(default_factory=set)
+    merges: int = 0
 
 
 def build_developer_features(records: list[dict]) -> tuple[list[dict], dict]:
-    """Aggregate activity without producing inferred expertise labels.
-
-    Each output row describes activity *in the selected sample*, not general
-    ability or professional level. Null-account and Bot commits are excluded.
-    """
-    grouped: dict[tuple[str, str], dict] = defaultdict(
-        lambda: {"commits": set(), "days": set(), "merge_shas": set()}
-    )
-    excluded_unknown, excluded_bot, excluded_bad_date = 0, 0, 0
+    """Aggregate minimized v2 records for a single window in deterministic ID order."""
+    seen = set()
+    groups = {}
     for record in records:
-        login = record.get("author_login")
-        if not login:
-            excluded_unknown += 1
+        if not positive_id(record.get("repo_id")) or not positive_id(record.get("author_id")):
+            raise ValueError("Numeric repo_id and author_id required. Recollect legacy snapshots.")
+        commit = (record["repo_id"], record["sha"])
+        if commit in seen:
             continue
-        if record.get("author_type") == "Bot" or login.endswith("[bot]"):
-            excluded_bot += 1
-            continue
-        raw_date = record.get("authored_at")
-        try:
-            date = datetime.fromisoformat(raw_date.replace("Z", "+00:00"))
-            if date.tzinfo is None:
-                raise ValueError("Timezone required")
-            day = date.astimezone(timezone.utc).date().isoformat()
-        except (AttributeError, ValueError):
-            excluded_bad_date += 1
-            continue
-        sha = record.get("sha")
-        if not sha:
-            continue
-        group = grouped[(record["repo"], login)]
-        group["commits"].add(sha)
-        group["days"].add(day)
-        if record.get("is_merge"):
-            group["merge_shas"].add(sha)
-    output = [
-        {
-            "repo": repo, "author_login": login,
-            "observed_commit_count": len(value["commits"]),
-            "observed_active_days": len(value["days"]),
-            "observed_merge_commit_count": len(value["merge_shas"]),
-        }
-        for (repo, login), value in sorted(grouped.items())
-    ]
-    audit = {
-        "input_records": len(records),
-        "contributors_output": len(output),
-        "excluded_unknown_account": excluded_unknown,
-        "excluded_bot": excluded_bot,
-        "excluded_unparseable_date": excluded_bad_date,
-    }
-    return output, audit
+        seen.add(commit)
+        day = utc_instant(record["committed_at"]).date()
+        group = groups.setdefault((record["repo_id"], record["author_id"]), Activity())
+        group.commits += 1
+        group.days.add(day)
+        group.merges += record["parent_count"] > 1
+    rows = []
+    for (repo_id, author_id), group in sorted(groups.items()):
+        rows.append({
+            "repo_id": repo_id, "author_id": author_id, "observed_commit_count": group.commits,
+            "observed_active_days": len(group.days), "observed_merge_commit_count": group.merges,
+        })
+    return rows, {"input_records": len(records), "duplicate": len(records) - len(seen),
+                  "unique_commits": len(seen), "contributors_output": len(rows)}
+
+
+def pair_windows(first: list[dict], second: list[dict]) -> list[tuple[dict, dict]]:
+    """Align two build_developer_features outputs on returning repository/account IDs."""
+    def index(rows):
+        indexed = {}
+        for row in rows:
+            key = row["repo_id"], row["author_id"]
+            if key in indexed:
+                raise ValueError("Expected one feature row per repository/account per window")
+            indexed[key] = row
+        return indexed
+
+    left, right = index(first), index(second)
+    return [(left[key], right[key]) for key in sorted(left.keys() & right.keys())]

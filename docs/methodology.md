@@ -28,12 +28,12 @@ The [Stage 2 research question](research_questions.md) specifies the proposed ba
 7. **Circular validity:** do not define "expertise" using commit count and then claim a model predicts expertise because it correlates with count.
 8. **Privacy:** public usernames are personal data, not anonymized identifiers. Follow ITMO guidance before sharing raw data or survey data.
 
-## Baseline and evaluation (not yet chosen)
+## Proposed baseline and evaluation
 
-Candidate: interpretable descriptive feature summaries or pre-specified rule-based grouping vs. a clustering approach. Use held-out periods or repository-level sensitivity checks for profile stability as appropriate. Internal cluster scores alone do not establish expertise validity or industrial utility. Define relevant industrial outcome/metric with Sergey before claiming measurable impact.
+The reviewed proposal compares a W1-fitted commit-volume cutoff with two-cluster k-means, then applies both to W2. One versus repeated commits remains a descriptive reference. The [evaluation contract](research_questions.md) specifies the returning-account comparison, reporting thresholds and sensitivity checks. Industrial usefulness requires a separate outcome agreed with the client and Sergey.
 
 **No evaluation results or experimental superiority claims exist at repository initialization.**
 
-## Timestamp semantics to validate before empirical reporting
+## Timestamp semantics checked on the fixture
 
-The first collector saves Git commit **author date**, while API date filtering may follow commit timestamp semantics that differ from author date. Validate the endpoint behavior against a small known commit set and choose a consistent timestamp definition before interpreting activity by calendar day. No empirical claim should rely on this without validation.
+The version 2 collector retains both clocks and assigns a commit to a half-open window using its UTC committer timestamp. The linked author ID supplies attribution. Integration can occur after authorship, so the recorded date can differ from the date the author wrote the change. The [preflight instructions](../README.md#replay-the-stage-3-collector-preflight) and [research log](research_log.md) describe the known-history check. Its result applies to the technical fixture.
