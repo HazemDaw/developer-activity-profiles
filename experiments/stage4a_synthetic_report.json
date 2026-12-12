@@ -1,0 +1,82 @@
+{
+  "comparator_status": "available",
+  "coverage": {
+    "returning": 2,
+    "returning_fraction_w1": 0.4,
+    "returning_fraction_w2": 0.4,
+    "w1_only": 3,
+    "w2_only": 3
+  },
+  "data_kind": "synthetic",
+  "pinned_sha": "ffffffffffffffffffffffffffffffffffffffff",
+  "repo_id": 1,
+  "w1": {
+    "accounts": 5,
+    "at_cutoff": 1,
+    "end_utc": "2000-01-10T00:00:00Z",
+    "groups": {
+      "above": {
+        "accounts": 3,
+        "medians": {
+          "C": 4,
+          "C/D": 2.0,
+          "D": 2,
+          "M": 1
+        }
+      },
+      "at_or_below": {
+        "accounts": 2,
+        "medians": {
+          "C": 1.5,
+          "C/D": 1.0,
+          "D": 1.5,
+          "M": 0.0
+        }
+      }
+    },
+    "medians": {
+      "C": 3,
+      "C/D": 1.6666666666666667,
+      "D": 2,
+      "M": 1
+    },
+    "one_commit": 1,
+    "repeat_commits": 4,
+    "start_utc": "2000-01-03T00:00:00Z"
+  },
+  "w1_cutoff": 2,
+  "w2": {
+    "accounts": 5,
+    "at_cutoff": 1,
+    "end_utc": "2000-01-17T00:00:00Z",
+    "groups": {
+      "above": {
+        "accounts": 4,
+        "medians": {
+          "C": 11.0,
+          "C/D": 2.0,
+          "D": 5.0,
+          "M": 1.5
+        }
+      },
+      "at_or_below": {
+        "accounts": 1,
+        "medians": {
+          "C": 2,
+          "C/D": 2.0,
+          "D": 1,
+          "M": 0
+        }
+      }
+    },
+    "medians": {
+      "C": 10,
+      "C/D": 2.0,
+      "D": 4,
+      "M": 1
+    },
+    "one_commit": 0,
+    "repeat_commits": 5,
+    "start_utc": "2000-01-10T00:00:00Z"
+  }
+}

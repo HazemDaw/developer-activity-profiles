@@ -16,7 +16,8 @@ class FeatureTests(unittest.TestCase):
             record(3, date="2026-01-02T02:00:00Z"),
         ])
         self.assertEqual(rows[0], {"repo_id": 12, "author_id": 7, "observed_commit_count": 3,
-                                   "observed_active_days": 2, "observed_merge_commit_count": 1})
+                                   "observed_active_days": 2, "observed_merge_commit_count": 1,
+                                   "commits_per_observed_date": 1.5})
         self.assertEqual(len(rows), 2)
         self.assertEqual(rows[1]["observed_commit_count"], 1)
         self.assertEqual(audit, {"input_records": 5, "duplicate": 1, "unique_commits": 4, "contributors_output": 2})

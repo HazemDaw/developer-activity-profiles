@@ -8,7 +8,7 @@ from .github_api import positive_id, utc_instant
 
 
 FEATURE_FIELDS = ("repo_id", "author_id", "observed_commit_count", "observed_active_days",
-                  "observed_merge_commit_count")
+                  "observed_merge_commit_count", "commits_per_observed_date")
 
 
 @dataclass
@@ -30,15 +30,19 @@ def build_developer_features(records: list[dict]) -> tuple[list[dict], dict]:
             continue
         seen.add(commit)
         day = utc_instant(record["committed_at"]).date()
+        parents = record.get("parent_count")
+        if type(parents) is not int or parents < 0:
+            raise ValueError("Expected a nonnegative integer parent_count")
         group = groups.setdefault((record["repo_id"], record["author_id"]), Activity())
         group.commits += 1
         group.days.add(day)
-        group.merges += record["parent_count"] > 1
+        group.merges += parents > 1
     rows = []
     for (repo_id, author_id), group in sorted(groups.items()):
         rows.append({
             "repo_id": repo_id, "author_id": author_id, "observed_commit_count": group.commits,
             "observed_active_days": len(group.days), "observed_merge_commit_count": group.merges,
+            "commits_per_observed_date": group.commits / len(group.days),
         })
     return rows, {"input_records": len(records), "duplicate": len(records) - len(seen),
                   "unique_commits": len(seen), "contributors_output": len(rows)}
