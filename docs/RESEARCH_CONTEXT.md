@@ -51,9 +51,15 @@ Important: the university's admonition about **Git commit history** refers to au
 - Control temporal, developer and repository leakage; do not construct a ground-truth label from the same features and then claim independent validation.
 - Predefine a relevant comparison and measurement before reporting improvements. No empirical results or evaluated clustering exist yet.
 
-## 5. Current status · 1 December 2026
+## 5. Current status · 12 December 2026
 
-[PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) merged the [six-paper review](literature_review.md) and [proposed activity comparison](research_questions.md) into main. [PR #3](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/3) implements the collector and documents the technical fixture replay. The [sampling protocol](data_sampling_protocol.md) awaits a scope decision before study collection. Industrial use, reviewer and Stage 5 evidence requirements remain open with Sergey. See the [dated log](research_log.md) for checks performed.
+The student reported that Sergey accepted GitHub activity analysis as a starting point. The university administration is discussing a possible change to Research Project. The official classification is still **Industrial Project**. Record any formal decision here before revising the project requirements.
+
+Stage 4A uses synthetic fixtures to verify the feature table and frozen volume comparator. Before empirical collection, record the student's choice of repositories, two 56-day windows, timestamp and coverage rules, baseline and inconclusive-evaluation thresholds. Consult Sergey on the intended industrial user, use case, reviewer and treatment of expertise and subjective characteristics. The starting-point confirmation leaves these decisions open.
+
+### Integration history
+
+[PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) merged the [six-paper review](literature_review.md) and [proposed activity comparison](research_questions.md) into main. [PR #3](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/3) integrated the collector and technical fixture replay. See the [sampling protocol](data_sampling_protocol.md) and [dated log](research_log.md) for the proposed study and checks performed.
 
 ### Historical snapshot · 22 November 2026 (superseded)
 

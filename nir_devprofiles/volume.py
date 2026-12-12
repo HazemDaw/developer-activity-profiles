@@ -10,7 +10,7 @@ from .github_api import SHA, positive_id, query_bounds, utc_instant, utc_text
 
 def window_provenance(manifest):
     """Identify a complete v2 window, including empty windows with no account rows."""
-    if manifest.get("schema_version") != 2 or manifest.get("coverage") != "complete":
+    if not isinstance(manifest, dict) or manifest.get("schema_version") != 2 or manifest.get("coverage") != "complete":
         raise ValueError("Expected a complete v2 window")
     repo_id = manifest.get("repo_id")
     query = manifest.get("query")
@@ -23,14 +23,33 @@ def window_provenance(manifest):
         raise ValueError("Window start must precede its end")
     if any(query.get(key) != value for key, value in query_bounds(start, end).items()):
         raise ValueError("Saved API query bounds disagree with the v2 analysis window")
+    counts = manifest.get("counts")
+    received = manifest.get("received")
+    if (not isinstance(counts, dict) or "retained" not in counts
+            or any(type(n) is not int or n < 0 for n in counts.values())
+            or type(received) is not int or sum(counts.values()) != received):
+        raise ValueError("Manifest counts do not reconcile")
+    pages = manifest.get("pages_fetched")
+    limit = manifest.get("page_limit")
+    size = query.get("per_page")
+    if not all(type(n) is int and 1 <= n <= 100 for n in (pages, limit, size)):
+        raise ValueError("Invalid pagination metadata")
+    # The collector stops on the first short page, including a final empty page.
+    if (pages > limit or pages != received // size + 1
+            or counts.get("invalid_record") or "error" in manifest):
+        raise ValueError("Coverage evidence contradicts the complete status")
     return repo_id, pin.lower(), start, end
 
 
 def account_measures(rows, repo_id, retained):
     """Validate Stage 3 account counts and derive the four proposed measures."""
+    if not positive_id(repo_id):
+        raise ValueError("Expected a positive numeric repository ID")
     table = []
     seen = set()
     for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError("Expected a per-account feature row")
         author = row.get("author_id")
         if not positive_id(author) or not positive_id(row.get("repo_id")) or row["repo_id"] != repo_id:
             raise ValueError("Invalid or mismatched account/repository ID")
@@ -48,7 +67,7 @@ def account_measures(rows, repo_id, retained):
         table.append({"repo_id": repo_id, "author_id": author, "C": c, "D": d, "C/D": ratio, "M": m})
     if type(retained) is not int or sum(row["C"] for row in table) != retained:
         raise ValueError("Account commit counts must sum to retained snapshot records")
-    return table
+    return sorted(table, key=lambda row: row["author_id"])
 
 
 def fit_volume_cutoff(w1):

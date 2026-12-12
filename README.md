@@ -4,7 +4,9 @@
 
 **Project type:** Industrial Project. **Semester artifact deadline:** 11 January 2027, 23:59 (university announcement). **Individual Assignment:** seven stages, 36 days, approved by Sergey according to the student's 20 November 2026 confirmation.
 
-## Status (2 December 2026)
+## Status (12 December 2026)
+
+Sergey confirmed that analysing GitHub activity is an acceptable starting point. The official classification is **Industrial Project**. A possible change to Research Project is under discussion with university administration. The [decision register](docs/RESEARCH_CONTEXT.md) records the current scope.
 
 The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. The Stage 3 collector reproduced the expected commits in three technical fixture windows. Stage 4A implements the proposed volume comparator and demonstrates it on two synthetic windows. Study-window collection and experiments await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
 
@@ -71,7 +73,7 @@ python -m nir_devprofiles features --input data/stage4a-synthetic/w1.jsonl --out
 python -m nir_devprofiles volume-baseline --w1 data/stage4a-synthetic/w1.jsonl --w2 data/stage4a-synthetic/w2.jsonl --out data/stage4a-synthetic/volume-report.json
 ```
 
-The CSV exposes the four measures per account, including `commits_per_observed_date`. The comparison rebuilds its tables from the checksummed snapshots and their complete v2 manifests. Run it once per repository with adjacent, equal-duration windows from the same pinned tip. It verifies record dates, account and repository keys, unique commits and reconciled counts. The two seven-day fixture windows are deliberately short for replay.
+The CSV exposes the four measures per account, including `commits_per_observed_date`. The comparison rebuilds its tables from the checksummed snapshots and their complete v2 manifests. Run it once per repository with adjacent, equal-duration windows from the same pinned tip. It verifies record dates, account and repository keys, unique commits and reconciled counts. The page count must also show a final short or empty page within the cap. The two seven-day fixture windows are deliberately short for replay.
 
 All W1 accounts contribute to the cutoff. Of the observed counts below the W1 maximum, choose the cutoff that brings the two group sizes closest. On a tie, choose the smaller cutoff. Assign each account in either window by comparing C with that frozen value. The report gives the number at the cutoff, sizes and medians for both groups, one-commit versus repeat-commit counts, and the number of returning and single-window accounts. Medians of C/D are taken over individual account ratios. Empty groups have null medians. An empty or uniform W1 yields an unavailable comparator and preserves the descriptive counts.
 

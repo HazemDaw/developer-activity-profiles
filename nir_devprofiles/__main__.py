@@ -60,22 +60,19 @@ def read_snapshot(path: Path) -> tuple[list[dict], dict]:
     if not manifest_path.is_file():
         raise ValueError("Missing v2 manifest. Legacy files require recollection with --sha.")
     manifest = json.loads(manifest_path.read_bytes())
-    if not isinstance(manifest, dict):
-        raise ValueError("Expected a snapshot manifest")
     repo_id, _, start, end = window_provenance(manifest)
     content = path.read_bytes()
     if hashlib.sha256(content).hexdigest() != manifest["snapshot_sha256"]:
         raise ValueError("Snapshot checksum differs from manifest")
     records = [json.loads(line) for line in content.splitlines() if line]
-    counts = manifest.get("counts")
-    if (not isinstance(counts, dict) or any(type(n) is not int or n < 0 for n in counts.values())
-            or type(manifest.get("received")) is not int or len(records) != counts.get("retained")
-            or sum(counts.values()) != manifest["received"]):
-        raise ValueError("Manifest counts do not reconcile")
+    if len(records) != manifest["counts"]["retained"]:
+        raise ValueError("Snapshot size differs from the retained count")
     seen = set()
     for row in records:
         if not isinstance(row, dict) or not positive_id(row.get("repo_id")) or row["repo_id"] != repo_id:
             raise ValueError("Retained record has a different or invalid repository ID")
+        if row.get("author_type") == "Bot":
+            raise ValueError("Retained snapshot contains a bot")
         sha = row.get("sha")
         if not isinstance(sha, str) or not SHA.fullmatch(sha) or sha.lower() in seen:
             raise ValueError("Expected a unique full SHA for each retained commit")
@@ -143,7 +140,7 @@ def main(argv=None) -> int:
             path.parent.mkdir(parents=True, exist_ok=True)
             with path.open("xb") as handle:
                 handle.write(content)
-            print(f"Saved aggregate volume comparison to {path}")
+            print("Saved aggregate volume comparison")
     except (OSError, ValueError, OverflowError, KeyError) as exc:
         parser.exit(1, f"Error: {exc}\n")
     return 0

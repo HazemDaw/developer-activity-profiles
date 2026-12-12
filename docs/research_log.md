@@ -56,6 +56,13 @@
 - Two CLI runs on the same fixtures produced byte-identical [aggregate JSON](../experiments/stage4a_synthetic_report.json), SHA-256 `c9a702523431f0e56f2c0cd29c9acddace9ac13605a3bf0e50f85c4181b9a7f6`. Ran `python -m unittest discover -s tests -v`. All 33 offline tests passed, including shifted W2 counts, imbalanced and uniform W1 counts, invalid rows, provenance mismatches and empty groups.
 - The reported values are fixture expectations and replay results. Before empirical collection the student must record the proposed repositories and windows, timestamp/coverage rules, baseline and inconclusive-evaluation thresholds, and consult Sergey about the industrial user, use case, reviewer and treatment of expertise and subjective characteristics.
 
+## 2026-12-12 · Stage 4A verification and scope update
+
+- Continued the existing Stage 4A implementation at `6e546ba` on a separate review branch. Added checks for contradictory pagination and coverage records, retained bot rows and input ordering. Verified the proposed cutoff against an exhaustive search over 791 small synthetic count distributions, including uniform samples.
+- Fixed a Windows CLI error when printing a Cyrillic output path to a restricted console after saving the report. Added a regression test with an ASCII output stream and reran the CLI successfully.
+- Ran `python -m unittest discover -s tests -v` with Python 3.12.14. All 37 offline tests passed. Replayed the [synthetic example](../README.md#replay-the-synthetic-stage-4a-volume-comparison), checked the four measures in both five-row feature tables and verified that two JSON outputs matched the checked-in synthetic report byte for byte. The SHA-256 matched the 2 December entry.
+- The student reported Sergey's acceptance of GitHub analysis as a starting point. Industrial Project remains the official classification while a possible change to Research Project is under discussion. The [decision register](RESEARCH_CONTEXT.md) records the outstanding decisions before any study collection. Only synthetic data were used for this increment.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title

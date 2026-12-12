@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
+from itertools import combinations_with_replacement
 from pathlib import Path
 from unittest.mock import patch
 
@@ -20,11 +21,13 @@ def account(author, commits, days=1, merges=0):
 
 
 def manifest(rows, start, end):
+    received = sum(row["observed_commit_count"] for row in rows)
     return {
         "schema_version": 2, "coverage": "complete", "repo_id": 17,
-        "query": {"sha": "a" * 40, **query_bounds(utc_instant(start), utc_instant(end))},
+        "query": {"sha": "a" * 40, "per_page": 100, **query_bounds(utc_instant(start), utc_instant(end))},
         "start_utc": start, "end_utc": end, "data_kind": "synthetic",
-        "counts": {"retained": sum(row["observed_commit_count"] for row in rows)},
+        "pages_fetched": received // 100 + 1, "page_limit": 10,
+        "received": received, "counts": {"retained": received},
     }
 
 
@@ -35,6 +38,33 @@ def inputs(first, second):
 
 
 class VolumeTests(unittest.TestCase):
+    def test_cutoff_matches_exhaustive_search_on_small_distributions(self):
+        for size in range(1, 8):
+            for counts in combinations_with_replacement(range(1, 6), size):
+                candidates = set(counts) - {max(counts)}
+                scores = [(abs(sum(c <= t for c in counts) - sum(c > t for c in counts)), t)
+                          for t in candidates]
+                expected = min(scores)[1] if scores else None
+                self.assertEqual(fit_volume_cutoff([{"C": c} for c in counts]), expected, counts)
+
+    def test_account_table_and_report_are_invariant_to_row_order(self):
+        first = [account(3, 5, 2, 1), account(1, 1), account(2, 4, 3)]
+        second = [account(1, 2), account(4, 9, 3)]
+        rows = account_measures(first, 17, 10)
+        self.assertEqual([row["author_id"] for row in rows], [1, 2, 3])
+        self.assertEqual(rows[-1], {"repo_id": 17, "author_id": 3, "C": 5, "D": 2, "C/D": 2.5, "M": 1})
+        self.assertEqual(rows, account_measures(first[::-1], 17, 10))
+        self.assertEqual(volume_report(*inputs(first, second)),
+                         volume_report(*inputs(first[::-1], second[::-1])))
+
+    def test_reject_contradictory_complete_manifests(self):
+        first, m1, second, m2 = inputs([account(1, 2)], [])
+        for changes in ({"pages_fetched": 2}, {"page_limit": 0}, {"received": 1},
+                        {"counts": {"retained": 2, "duplicate": False}},
+                        {"error": "failed"}, {"query": {**m1["query"], "per_page": 2}}):
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                volume_report(first, {**m1, **changes}, second, m2)
+
     def test_cutoff_uses_distinct_counts_and_lower_tie_break(self):
         for counts, expected in (([8, 4, 1], 1), ([1, 1, 5, 5, 9, 9], 1),
                                  ([1, 1, 3, 7, 7, 10], 3), ([7] * 20 + [9, 10], 7)):
@@ -138,6 +168,13 @@ class VolumeCliTests(unittest.TestCase):
         self.args = ["volume-baseline", "--w1", str(self.directory / "w1.jsonl"),
                      "--w2", str(self.directory / "w2.jsonl"), "--out"]
 
+    def test_non_ascii_path_with_restricted_console_encoding(self):
+        destination = self.directory / "НИР" / "report.json"
+        with io.TextIOWrapper(io.BytesIO(), encoding="ascii") as console:
+            with redirect_stdout(console):
+                self.assertEqual(main([*self.args, str(destination)]), 0)
+        self.assertEqual(json.loads(destination.read_bytes())["data_kind"], "synthetic")
+
     def test_synthetic_replay_has_expected_medians_and_identical_bytes(self):
         self.assertEqual(main([*self.args, str(self.output)]), 0)
         content = self.output.read_bytes()
@@ -171,6 +208,7 @@ class VolumeCliTests(unittest.TestCase):
         original = [json.loads(line) for line in path.read_bytes().splitlines()]
         w1_sha = json.loads((self.directory / "w1.jsonl").read_bytes().splitlines()[0])["sha"]
         for update in ({"repo_id": 5}, {"repo_id": True}, {"committed_at": manifest["end_utc"]},
+                       {"author_type": "Bot"}, {"author_id": None},
                        {"parent_count": -1}, {"sha": original[1]["sha"]}, {"sha": w1_sha}):
             records = deepcopy(original)
             records[0].update(update)
