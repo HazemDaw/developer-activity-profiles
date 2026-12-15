@@ -1,6 +1,6 @@
 # Literature review and analysis of existing approaches
 
-Stage 2 of the [approved Individual Assignment](research_plan.md) asks for a review of existing approaches. The six studies below inform a proposed empirical component of the official topic. Their findings belong to their respective samples.
+Stage 2 of the [approved Individual Assignment](research_plan.md) asks for a review of existing approaches. The six studies below inform the [student-approved empirical design](empirical_study_design.md) within the official topic. Their findings belong to their respective samples.
 
 ## How the papers were selected
 
@@ -54,6 +54,6 @@ Jiayun Zhang, Qingyuan Gong, Yang Chen, Yu Xiao, Xin Wang and Aaron Yi Ding. IET
 - **Finding.** They identified four developer rhythms and three repository rhythms. The distributions varied with work region and collaboration role.
 - **Limit and application.** The activity threshold excluded occasional contributors, and the selection favoured work visible through organization accounts. Our proposal retains one-commit accounts, reports how many recur, and avoids transferring the published cluster labels or performance interpretations to a smaller sample.
 
-## Implication for the Industrial НИР
+## Implications for the Research Project
 
-A count can establish that an account appears repeatedly. Counting distinct UTC dates further distinguishes eight commits on one date from one commit on each of eight dates, regardless of the gaps between those dates. The proposed study asks how consistently each grouping describes returning accounts across windows. Joblin et al. and Montandon et al. illustrate the independent evidence needed to interpret a role or domain-specific expertise. The [research question and comparison](research_questions.md) and [sampling protocol](data_sampling_protocol.md) translate these distinctions into decisions the student can review.
+A count can establish that an account appears repeatedly. Counting distinct UTC dates further distinguishes eight commits on one date from one commit on each of eight dates, regardless of the gaps between those dates. The study asks how consistently each grouping describes returning accounts across windows. Joblin et al. and Montandon et al. illustrate the independent evidence needed to interpret a role or domain-specific expertise. The [research question and comparison](research_questions.md) and [sampling protocol](data_sampling_protocol.md) explain how the study uses these distinctions. Expertise and subjective characteristics are reserved for literature-based and theoretical discussion. Supervisor confirmation of the sufficiency of this approach is pending.

@@ -1,16 +1,16 @@
 # Research context and decision register for Codex
 
-**Last consolidated:** 2026-11-22. This file condenses the user's ChatGPT/Notion research discussions for *coding context*, not as evidence of completed research. Read it together with `AGENTS.md`, `README.md`, and the official university requirements.
+**Updated 2026-12-15.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
 
 ## 1. Formal academic facts (confirmed by the student)
 
 - Institution: ITMO University, Master's programme in Big Data and Machine Learning.
 - Official topic assigned by Sergey: **«Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».** Preserve it verbatim. Do **not** silently replace the official title with a narrower GitHub study.
-- Project classification: **Industrial Project** (not Scientific Project).
+- The student confirms that the official classification changed from Industrial Project to **Research Project**. This update records that confirmation without assigning an administrative effective date.
+- The student confirmed three required submission artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**.
 - The **Individual Assignment is submitted and approved by Sergey on my.itmo**, as the student confirmed on 20 November 2026. The exact approval timestamp is not recorded.
 - The individual assignment includes seven registered stages totalling **36 days**; days are planned allocations rather than a claim of completed execution.
-- Official artifact-submission deadline: **11 January 2027, 23:59**, per the university announcement. The time zone was not specified in the announcement provided. Other working dates below are planning targets, not requirements in that announcement.
-- An initial presentation to the supervisor by **25 December 2026**, defense window **18–28 January 2027**, and final presentation placement by **28 January 2027** were recorded from internship instructions. Confirm details with the programme if necessary.
+- Official artifact-submission deadline: **11 January 2027, 23:59**, per the university announcement. The time zone was not specified in the announcement provided.
 
 ## 2. Approved seven stages (registered allocation)
 
@@ -25,49 +25,29 @@
 | 7. Preparation of Reporting Materials | 6 |
 | **Total** | **36** |
 
-## 3. Industrial-project assessment and required artifacts
+## 3. Decision history
 
-The university's official document calls for:
+| Record | Authority and scope |
+| --- | --- |
+| 20 November 2026 | The student reported Sergey's approval of the Individual Assignment on my.itmo. The seven stages and allocations above remain registered. |
+| 12 December 2026 | The student reported that Sergey accepted GitHub activity analysis as a starting point. At that time the project was still classified as Industrial Project and a change was under discussion. |
+| Stage 5A update | The student confirms the official Research Project classification and the three artifacts in section 1. The [former industrial checklist](industrial_requirements.md), including the external industry review and industrial reporting formats, is retained as history. It does not govern the current submission. |
+| 15 December 2026 | Following methodological review with ChatGPT, the student approved [study design v1.0](empirical_study_design.md) before study data access. This decision covers the cases, windows, eligibility, fits, evaluation gates and secondary analyses. |
+| Pending | Sergey has yet to confirm the narrowed empirical scope and whether literature and theoretical discussion sufficiently address expertise and subjective characteristics. |
 
-1. A substantive **industry representative's review**, sent by the reviewer personally through the university submission channel under the university's stated process.
-2. A project description as an allowed **technical article / full technical report / popular-science article**, in Russian or English.
-3. A **presentation** explaining the problem, process, outcome and practical relevance.
-4. A **verifiable technical result** for the practical project; reproducible code, experiments and a well documented repository support evaluation.
+The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline confirmed by the student is 11 January 2027 at 23:59.
 
-For the highest grade, the documented rubric emphasizes a real industrial problem/client, practical value, a defensible baseline or existing process, **quantitative comparison**, reproducibility, authentic development commits, and the student's ability to explain decisions and limitations. Neither an industry reviewer nor a real client is confirmed yet. The user and Sergey must resolve this early.
+## 4. Boundaries of the study
 
-Important: the university's admonition about **Git commit history** refers to authentic, incremental commits in **this research project's own repository** as evidence of development. GitHub commits gathered **from other open-source repositories** are a **separate research dataset** and do not substitute for our own repository history.
+The [primary question](empirical_study_design.md#primary-research-question) concerns temporal agreement in observable account activity. The two selected repositories are separate retrospective cases. Apply the full W1 fits before matching returners and retain inconclusive comparisons. There are no independent expertise labels or measurements of subjective traits. Never infer them from activity groups.
 
-## 4. Our working approach: proposals, not approved results
+The project's own Git history documents development. Commit records from external repositories would constitute a separate study dataset. Neither synthetic examples nor the collector's public technical fixture supply observations for the two cases.
 
-**Question under consideration:** Can observable contributions in a preselected sample of GitHub repositories describe reproducible developer activity profiles, and what *can and cannot* those profiles establish about expertise?
+## 5. Status at design freeze · 15 December 2026
 
-**Proposed empirical path:** choose a small sample and fixed UTC windows → literature matrix → collect public commit metadata (possibly PRs/reviews later if approved) → define objective features and missingness → implement an interpretable baseline → test clustering/other profiling if justified → evaluate stability and practical utility using independent evidence → report limitations.
+[PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) integrated the literature review and proposed comparison. [PR #3](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/3) added the collector and technical replay. [PR #5](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/5) implemented features and the volume baseline. [PR #7](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/7) merged the synthetic W1 K-Means and temporal evaluation into main at `ccda5e563e03b86254c3ff5159e04b549e1ec351`.
 
-- Objective observables include selected repository activity, active days, observed commits and possibly reviewed PRs; these are not validated skill labels.
-- Subjective traits (motivation, teamwork, self-rated skills) cannot be inferred directly from public GitHub metadata; a separate validated source would be necessary to claim them.
-- Expertise is context-dependent; avoid claiming a model measures expertise merely because it groups commit counts.
-- Define the unit of analysis, bot policy, developer IDs, repos and time windows before analysis.
-- Control temporal, developer and repository leakage; do not construct a ground-truth label from the same features and then claim independent validation.
-- Predefine a relevant comparison and measurement before reporting improvements. No empirical results or evaluated clustering exist yet.
-
-## 5. Current status · 15 December 2026
-
-The student reported that Sergey accepted GitHub activity analysis as a starting point. The university administration is discussing a possible change to Research Project. The official classification is still **Industrial Project**. Record any formal decision here before revising the project requirements.
-
-[Stage 4A](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/5) merged the feature table and volume comparator. [Issue #6](https://github.com/HazemDaw/itmo-nir-developer-profiles/issues/6) adds synthetic checks of frozen W1 K-Means and temporal agreement. The [replay](../README.md#replay-synthetic-stage-4b-stability) supplies software checks only. No study-window data have been collected.
-
-**Pending student decision before collection.** Approve or revise the following together and record the date. Running synthetic checks grants no empirical approval.
-
-- Use `pallets/flask` and `pytest-dev/pytest` separately. Use the UTC committer clock for W1 [2026-06-01, 2026-07-27) and W2 [2026-07-27, 2026-09-21), all boundaries at midnight.
-- Record one observed default-branch tip per repository for both windows. Cap each query at 10 pages of 100 rows. Treat failed or potentially truncated windows as inconclusive under the [sampling protocol](data_sampling_protocol.md).
-- Fit the volume cutoff and two clusters on all eligible W1 accounts. Require at least 10 returners and at least two per group per window for each ARI. Keep the [evaluation rules](research_questions.md) fixed after seeing outcomes.
-
-Consult Sergey on the industrial user, use case, reviewer and acceptable evidence for expertise and subjective characteristics. Seed and merge-exclusion sensitivity checks, the industrial evaluation and the final report remain separate tasks.
-
-### Integration history
-
-[PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) merged the [six-paper review](literature_review.md) and [proposed activity comparison](research_questions.md) into main. [PR #3](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/3) integrated the collector and technical fixture replay. See the [sampling protocol](data_sampling_protocol.md) and [dated log](research_log.md) for the proposed study and checks performed.
+No study-window data have been collected, inspected or analyzed. Stage 5A freezes the design only. A later authorized collection task must first establish the [per-repository provenance records](data_sampling_protocol.md#record-the-default-branch-tip). Initialization and merge-exclusion sensitivity analyses await separate implementation. Preserve the frozen version and document any [amendment and data access](empirical_study_design.md#amendments-and-data-access).
 
 ### Historical snapshot · 22 November 2026 (superseded)
 
@@ -83,23 +63,25 @@ The completion statements and setup instructions below describe what was known o
 
 ## 6. Roles, tools and safeguards
 
-- **Student:** owns research decisions, supervisor and industry communications, understanding/defense of code and results; authorizes publishing and merges.
+- **Student:** owns research decisions, supervisor communications, understanding/defense of code and results; authorizes publishing and merges.
 - **ChatGPT research project:** explanations, plan, methodology, papers, experiment design, result interpretation, and report drafting.
 - **Codex:** implementation, real tests, reproducibility, meaningful commits, reviewable PRs. It cannot assume it automatically sees the ChatGPT research project's chat history.
 - **GitHub:** authoritative source of code, authentic commits, branches, PRs and CI checks.
-- **Notion:** canonical progress/decision log.
+- **Notion:** earlier project notes.
 
-**Commit policy:** commit real verified increments only; never fabricate commit history or backdate. Working on an automatic daily schedule does not imply that a commit must be produced every day. Test first and work on a branch for subsequent changes.
+**Commit policy:** commit real verified increments only; never fabricate commit history or backdate. Test first and work on a branch for subsequent changes.
 
 ## 7. Scope of the repository
 
 Keep the registered assignment and its approved research scope separate from other work.
 
-## 8. Reliable source links
+## 8. Historical references and project notes
 
-- University project requirements: https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit
+The first three links were recorded for the superseded Industrial Project classification. Use section 1 for the current student-confirmed submission requirements.
+
+- Former Industrial Project requirements: https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit
 - Industry review template: https://docs.google.com/document/d/12tEaJ2NDj3OHqitxXPnE99OIz9yLAVBq/edit
 - Industrial slides template: https://docs.google.com/presentation/d/1L1gKf6V96eXrpdG1wL2tztWXA9wdmVCP/edit
 - Notion project hub (private).
 
-Treat the linked documents and student-approved assignment as sources, not as permission to invent missing facts. When uncertain, mark items as proposed or unresolved.
+Record future confirmations with their source and date. Keep the approved assignment, student decisions and supervisor responses separate.

@@ -1,17 +1,12 @@
-# Proposed Codex scheduled task (configure in Codex, not yet activated)
+# Guidance for an authorized research task
 
-Read `AGENTS.md`, `docs/RESEARCH_CONTEXT.md`, `README.md`, `docs/research_plan.md`, `docs/methodology.md`, and `docs/research_log.md` before choosing a task.
+This is a manual checklist for the ITMO Research Project. It does not configure or authorize scheduled work.
 
-Work on **one small, meaningful research or implementation increment** toward the formally assigned Industrial НИР. Run tests; record precisely what changed, commands executed, and any quantitative results only when genuine. Work on a dedicated branch and commit only verified changes; if authorized and possible, publish a reviewable PR. Do not manufacture commits, dates, citations, GitHub datasets, clustering quality scores or industry outcomes.
+Read [AGENTS.md](AGENTS.md), the [decision register](docs/RESEARCH_CONTEXT.md), [README](README.md), [registered plan](docs/research_plan.md), [study protocol v1.0](docs/empirical_study_design.md), [methods](docs/methodology.md) and [research log](docs/research_log.md) before selecting a bounded task.
 
-Keep this sequence unless the student/supervisor changes it:
-1. Confirm scope, industrial user/reviewer, sampling and privacy plan before large-scale collection.
-2. Improve robust data collection and provenance; then add PR/review metadata if approved.
-3. Define objective features, missingness and bot handling; test thoroughly.
-4. Design and implement an interpretable baseline before clustering.
-5. Evaluate robustness and practical impact; document limitations.
-6. Prepare technical report and evidence for the 11 Jan 2027 submission.
-
-Important: GitHub activity patterns are not direct measures of professional expertise. Subjective variables require independent evidence. Avoid temporal, repository, and developer leakage.
-
-End each run with: (a) work completed; (b) commit SHA or PR link if created; (c) tests/results; (d) blockers; (e) next recommended task. If there is no justified modification, do not create a commit.
+- Keep the official title and seven registered stages unchanged. The student confirmed the Research Paper Draft, Presentation and GitHub Repository are due 11 January 2027 at 23:59. The former Industrial Project checklist is historical.
+- The student approved the design on 2026-12-15. Record Sergey's response on the narrowed empirical component and literature-based discussion when received. Never infer supervisor approval from the student's decision.
+- Use offline synthetic checks for technical changes. Study access requires a separate collection task under the [sampling procedure](docs/data_sampling_protocol.md). Do not inspect outcomes to select cases, dates, models or feasibility rules.
+- Follow the fixed W1-only fits and common pairing rules. Distinguish account activity from expertise and subjective traits. Report missing evidence and inconclusive outcomes. Preserve the original protocol and document any amendment and its timing relative to access.
+- Work on a dedicated branch. Run `python -m unittest discover -s tests -v` and applicable replays. Record actual commands, results, limitations and next steps. Keep private data under ignored `data/`.
+- Commit only meaningful, validated work. Report the PR or commit, checks and blockers. Do not manufacture activity, fabricate findings, schedule jobs or merge automatically.

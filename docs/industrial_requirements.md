@@ -1,4 +1,8 @@
-# ITMO Industrial Project submission checklist
+# Historical Industrial Project submission checklist · Superseded
+
+**Archive only.** The student confirmed the official change to **Research Project**. The current submission consists of the Research Paper Draft, Presentation and GitHub Repository, due 11 January 2027 at 23:59. See the [decision register](RESEARCH_CONTEXT.md). The former rubric, review procedure and templates below describe the earlier classification only.
+
+## Original Industrial Project checklist
 
 Source: [official ITMO requirements](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit).
 
