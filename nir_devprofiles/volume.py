@@ -10,8 +10,10 @@ from .github_api import SHA, positive_id, query_bounds, utc_instant, utc_text
 
 def window_provenance(manifest):
     """Identify a complete v2 window, including empty windows with no account rows."""
-    if not isinstance(manifest, dict) or manifest.get("schema_version") != 2 or manifest.get("coverage") != "complete":
+    if not isinstance(manifest, dict) or manifest.get("schema_version") != 2:
         raise ValueError("Expected a complete v2 window")
+    if manifest.get("coverage") != "complete":
+        raise ValueError(f"Expected complete v2 coverage, got {manifest.get('coverage')!r}")
     repo_id = manifest.get("repo_id")
     query = manifest.get("query")
     pin = query.get("sha") if isinstance(query, dict) else None
@@ -105,8 +107,8 @@ def window_summary(rows, cutoff, start, end):
     return result
 
 
-def volume_report(w1_rows, w1_manifest, w2_rows, w2_manifest):
-    """Build aggregate output from per-account rows for one verified snapshot pair."""
+def prepare_windows(w1_rows, w1_manifest, w2_rows, w2_manifest):
+    """Validate one repository and summarize its volume split before matching accounts."""
     repo_id, tip, start1, end1 = window_provenance(w1_manifest)
     repo2, tip2, start2, end2 = window_provenance(w2_manifest)
     if (repo_id, tip) != (repo2, tip2):
@@ -116,16 +118,25 @@ def volume_report(w1_rows, w1_manifest, w2_rows, w2_manifest):
     w1 = account_measures(w1_rows, repo_id, w1_manifest["counts"]["retained"])
     cutoff = fit_volume_cutoff(w1)
     w2 = account_measures(w2_rows, repo_id, w2_manifest["counts"]["retained"])
-    returning = len(pair_windows(w1, w2))
     kind = w1_manifest.get("data_kind", "collected")
     if kind not in ("collected", "synthetic") or kind != w2_manifest.get("data_kind", "collected"):
         raise ValueError("Both windows must have the same recognized data kind")
-    return {
+    return w1, w2, {
         "data_kind": kind, "repo_id": repo_id, "pinned_sha": tip, "w1_cutoff": cutoff,
         "comparator_status": "available" if cutoff is not None else "unavailable",
-        "coverage": {"w1_only": len(w1) - returning, "returning": returning, "w2_only": len(w2) - returning,
-                     "returning_fraction_w1": returning / len(w1) if w1 else None,
-                     "returning_fraction_w2": returning / len(w2) if w2 else None},
         "w1": window_summary(w1, cutoff, start1, end1),
         "w2": window_summary(w2, cutoff, start2, end2),
     }
+
+
+def coverage(w1, w2, returning):
+    return {"w1_only": len(w1) - returning, "returning": returning, "w2_only": len(w2) - returning,
+            "returning_fraction_w1": returning / len(w1) if w1 else None,
+            "returning_fraction_w2": returning / len(w2) if w2 else None}
+
+
+def volume_report(w1_rows, w1_manifest, w2_rows, w2_manifest):
+    """Build aggregate output from per-account rows for one verified snapshot pair."""
+    w1, w2, report = prepare_windows(w1_rows, w1_manifest, w2_rows, w2_manifest)
+    report["coverage"] = coverage(w1, w2, len(pair_windows(w1, w2)))
+    return report
