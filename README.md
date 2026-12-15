@@ -2,21 +2,21 @@
 
 **Official assigned topic (unchanged):** «Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».
 
-**Project type:** Industrial Project. **Semester artifact deadline:** 11 January 2027, 23:59 (university announcement). **Individual Assignment:** seven stages, 36 days, approved by Sergey according to the student's 20 November 2026 confirmation.
+**Research Project** · Submission due **11 January 2027 at 23:59**. The student confirmed three required artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**. The [seven-stage Individual Assignment](docs/research_plan.md) approved by Sergey remains unchanged.
 
-## Status (15 December 2026)
+## Study status · 15 December 2026
 
-Sergey confirmed that analysing GitHub activity is an acceptable starting point. The official classification is **Industrial Project**. A possible change to Research Project is under discussion with university administration. The [decision register](docs/RESEARCH_CONTEXT.md) records the current scope.
+The student approved [empirical study design v1.0](docs/empirical_study_design.md) before study data access. This is the authoritative protocol for two independent retrospective cases. The earlier Industrial Project classification and [industrial checklist](docs/industrial_requirements.md) are historical.
 
-The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. Stage 3 checked the collector on a technical fixture. Stage 4A implemented the volume comparator. Stage 4B compares that baseline with frozen K-Means on synthetic examples. Study-window collection and empirical analysis await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
+Among linked GitHub accounts with recorded commits in two selected public Python repositories, how stable are activity profiles based on the number of recorded dates and commits per recorded date across two consecutive eight-week windows, compared with grouping accounts by commit count alone?
 
-## Industrial research goal (working proposal)
+The selected cases are `pallets/flask` and `pytest-dev/pytest`. Each uses two consecutive 56-day UTC windows. The comparison fits both methods on all eligible W1 accounts and applies their frozen rules in W2. The [research questions](docs/research_questions.md) explain what observable activity can establish. The [literature review](docs/literature_review.md) informs the theoretical treatment of expertise and subjective characteristics.
 
-Investigate whether **observable** open-source GitHub contribution patterns can be summarized as interpretable developer activity profiles, and identify the limits of using those patterns to discuss expertise. The intended industrial user and precise industry problem **must be confirmed with Sergey**. This work does not equate commit count with competence and does not claim subjective characteristics can be recovered from public activity.
+Sergey accepted GitHub activity analysis as a starting point. His confirmation of this narrowed scope and the sufficiency of the theoretical treatment remains pending. Stage 3 checked a separate technical fixture. Stages 4A and 4B passed synthetic validation. No real study windows have been collected, inspected or analyzed.
 
 ## Codex onboarding
 
-Read the [project context](docs/RESEARCH_CONTEXT.md) and the latest entry in the [research log](docs/research_log.md) when continuing work in this repository.
+Read the [project context](docs/RESEARCH_CONTEXT.md), [frozen protocol](docs/empirical_study_design.md) and the latest entry in the [research log](docs/research_log.md) when continuing work in this repository.
 
 ## Current code
 
@@ -93,22 +93,20 @@ The [synthetic example](experiments/stage4b_synthetic_report.json) has 12 W1 acc
 
 The report keeps group sizes and medians even when a fitted method cannot be scored. Each ARI requires at least ten paired accounts with at least two in each group in each window. If either method is inconclusive, the difference is omitted. Invalid input pairs stop the command with a reason and no report. See the [table conventions and interpretation](docs/methodology.md#stage-4b-synthetic-stability-check). ARI describes agreement between partitions of returning accounts. It cannot establish expertise, subjective traits, work quality or industrial value.
 
-## Decision before study collection
+## Before collecting study data
 
-The student still needs to record the choice of repositories, the two 56-day windows, timestamp and coverage rules, the volume baseline, the two-cluster method and the ARI sparse-sample rules. Consult Sergey about the industrial user, use case, reviewer and whether the literature-based discussion adequately covers expertise and subjective characteristics. The [evaluation contract](docs/research_questions.md) records the proposals for review.
+Review the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md). In a separately authorized collection step, record each repository's identity and default-branch tip before requesting either study window. Pass the frozen page settings explicitly. Check both manifests against the recorded tip and exact dates before analysis. Preserve incomplete coverage and explain any inconclusive comparison.
 
-## Student deliverables
-
-Industrial project evaluation requires a technical artifact, project description / technical report or article, presentation, and an industry representative's review. Industrial value and quantitative comparison with relevant existing methods/processes are important for a high assessment. See [requirements](docs/industrial_requirements.md) and [methodology notes](docs/methodology.md).
+Initialization and merge-exclusion sensitivity checks are specified in [protocol v1.0](docs/empirical_study_design.md#prespecified-secondary-analyses) for separate implementation. The current CLI covers the primary comparison. Keep the approved design and any later amendments distinguishable.
 
 ## Repository workflow
 
 - Make **authentic, incremental changes**. Explain what each commit implements or documents. Do not create commits merely to simulate activity or backdate them.
 - Codex works on a branch, runs tests, and opens reviewable PRs. Ask the student to approve important scientific decisions and the official submission materials.
 - Do not modify the official topic without the supervisor's approval. Record genuine limitations and blockers.
-- The main defense focus is a small **reproducible and interpretable result**, not an overbuilt web application.
+- Keep analyses reproducible and explain the assumptions and limitations in the Research Paper Draft and Presentation.
 
 ## Sources
 
-- [ITMO research-project requirements](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit)
+- [Current academic requirements and decision history](docs/RESEARCH_CONTEXT.md)
 - [GitHub REST: list commits](https://docs.github.com/en/rest/commits/commits#list-commits)

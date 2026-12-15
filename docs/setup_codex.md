@@ -1,4 +1,8 @@
-# Publish this starter repository using Codex Desktop
+# Archived starter setup · Superseded
+
+The repository already exists. The setup and scheduling suggestions below are historical and provide no current authorization. Continue the **Research Project** from [AGENTS.md](../AGENTS.md) and the [decision register](RESEARCH_CONTEXT.md). Use [the manual checklist](../CODEX_DAILY_TASK.md) for an authorized task.
+
+## Original instructions for publishing the starter
 
 The starter files were prepared in ChatGPT and tested locally. No GitHub repository, Git commit, or remotely scheduled Codex job has been created yet.
 

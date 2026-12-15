@@ -1,4 +1,8 @@
-# First Codex action: publish the initial repository
+# Archived first Codex prompt · Superseded
+
+This setup prompt predates repository publication and the change to **Research Project**. Preserve it as history. Do not execute it. Use [AGENTS.md](../AGENTS.md), the [decision register](RESEARCH_CONTEXT.md) and [protocol v1.0](empirical_study_design.md) for current work.
+
+## Original prompt for publishing the initial repository
 
 You are operating inside my extracted local ITMO Master's NIR starter folder. This is the formal *Industrial Project* supervised by Sergey. First read `AGENTS.md`, `docs/RESEARCH_CONTEXT.md`, `README.md`, `docs/research_plan.md`, `docs/methodology.md`, and `docs/research_log.md`. The approved topic and seven-stage my.itmo plan must not be altered.
 
