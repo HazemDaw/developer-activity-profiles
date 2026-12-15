@@ -51,11 +51,19 @@ Important: the university's admonition about **Git commit history** refers to au
 - Control temporal, developer and repository leakage; do not construct a ground-truth label from the same features and then claim independent validation.
 - Predefine a relevant comparison and measurement before reporting improvements. No empirical results or evaluated clustering exist yet.
 
-## 5. Current status · 12 December 2026
+## 5. Current status · 15 December 2026
 
 The student reported that Sergey accepted GitHub activity analysis as a starting point. The university administration is discussing a possible change to Research Project. The official classification is still **Industrial Project**. Record any formal decision here before revising the project requirements.
 
-Stage 4A uses synthetic fixtures to verify the feature table and frozen volume comparator. Before empirical collection, record the student's choice of repositories, two 56-day windows, timestamp and coverage rules, baseline and inconclusive-evaluation thresholds. Consult Sergey on the intended industrial user, use case, reviewer and treatment of expertise and subjective characteristics. The starting-point confirmation leaves these decisions open.
+[Stage 4A](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/5) merged the feature table and volume comparator. [Issue #6](https://github.com/HazemDaw/itmo-nir-developer-profiles/issues/6) adds synthetic checks of frozen W1 K-Means and temporal agreement. The [replay](../README.md#replay-synthetic-stage-4b-stability) supplies software checks only. No study-window data have been collected.
+
+**Pending student decision before collection.** Approve or revise the following together and record the date. Running synthetic checks grants no empirical approval.
+
+- Use `pallets/flask` and `pytest-dev/pytest` separately. Use the UTC committer clock for W1 [2026-06-01, 2026-07-27) and W2 [2026-07-27, 2026-09-21), all boundaries at midnight.
+- Record one observed default-branch tip per repository for both windows. Cap each query at 10 pages of 100 rows. Treat failed or potentially truncated windows as inconclusive under the [sampling protocol](data_sampling_protocol.md).
+- Fit the volume cutoff and two clusters on all eligible W1 accounts. Require at least 10 returners and at least two per group per window for each ARI. Keep the [evaluation rules](research_questions.md) fixed after seeing outcomes.
+
+Consult Sergey on the industrial user, use case, reviewer and acceptable evidence for expertise and subjective characteristics. Seed and merge-exclusion sensitivity checks, the industrial evaluation and the final report remain separate tasks.
 
 ### Integration history
 

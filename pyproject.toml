@@ -3,6 +3,13 @@ name = "itmo-nir-developer-profiles"
 version = "0.1.0"
 description = "Reproducible initial data collection and descriptive profiling for ITMO research"
 requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.3.5",
+    "scipy==1.16.3",
+    "scikit-learn==1.7.2",
+    "joblib==1.5.2",
+    "threadpoolctl==3.6.0",
+]
 
 [tool.setuptools]
 packages = ["nir_devprofiles"]

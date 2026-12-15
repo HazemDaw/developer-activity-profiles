@@ -1,0 +1,229 @@
+{
+  "ari_gate": {
+    "min_per_group_per_window": 2,
+    "min_returning": 10
+  },
+  "comparator_status": "available",
+  "coverage": {
+    "returning": 10,
+    "returning_fraction_w1": 0.8333333333333334,
+    "returning_fraction_w2": 0.9090909090909091,
+    "w1_only": 2,
+    "w2_only": 1
+  },
+  "data_kind": "synthetic",
+  "kmeans": {
+    "algorithm": "lloyd",
+    "init": "k-means++",
+    "n_clusters": 2,
+    "n_init": 20,
+    "random_state": 42,
+    "sklearn": "1.7.2",
+    "status": "available",
+    "w1_fit": {
+      "dropped": [],
+      "log_features": [
+        "D",
+        "C/D"
+      ],
+      "means": [
+        0.553649144429,
+        0.553649144429
+      ],
+      "population_sd": [
+        0.59546638963,
+        0.633578240837
+      ],
+      "standardized_centroids": [
+        [
+          -0.929773962176,
+          0.873844947228
+        ],
+        [
+          0.929773962176,
+          -0.873844947228
+        ]
+      ]
+    }
+  },
+  "temporal": {
+    "kmeans": {
+      "ari": 0.5970149253731343,
+      "paired_totals": {
+        "w1": [
+          5,
+          5
+        ],
+        "w2": [
+          4,
+          6
+        ]
+      },
+      "status": "evaluated",
+      "transitions": [
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "kmeans_minus_volume": 0.30289727831431074,
+    "volume": {
+      "ari": 0.29411764705882354,
+      "paired_totals": {
+        "w1": [
+          5,
+          5
+        ],
+        "w2": [
+          3,
+          7
+        ]
+      },
+      "status": "evaluated",
+      "transitions": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "w1": {
+    "accounts": 12,
+    "at_cutoff": 1,
+    "end_utc": "2000-01-10T00:00:00Z",
+    "groups": {
+      "above": {
+        "accounts": 6,
+        "medians": {
+          "C": 4.0,
+          "C/D": 2.5,
+          "D": 2.5,
+          "M": 0.0
+        }
+      },
+      "at_or_below": {
+        "accounts": 6,
+        "medians": {
+          "C": 2.0,
+          "C/D": 1.5,
+          "D": 1.5,
+          "M": 0.0
+        }
+      }
+    },
+    "kmeans_groups": [
+      {
+        "accounts": 6,
+        "medians": {
+          "C": 3.0,
+          "C/D": 3.0,
+          "D": 1.0,
+          "M": 0.0
+        }
+      },
+      {
+        "accounts": 6,
+        "medians": {
+          "C": 3.5,
+          "C/D": 1.0,
+          "D": 3.5,
+          "M": 0.0
+        }
+      }
+    ],
+    "medians": {
+      "C": 3.5,
+      "C/D": 1.5,
+      "D": 1.5,
+      "M": 0.0
+    },
+    "one_commit": 0,
+    "repeat_commits": 12,
+    "start_utc": "2000-01-03T00:00:00Z",
+    "volume_by_kmeans": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "w1_cutoff": 3,
+  "w2": {
+    "accounts": 11,
+    "at_cutoff": 0,
+    "end_utc": "2000-01-17T00:00:00Z",
+    "groups": {
+      "above": {
+        "accounts": 7,
+        "medians": {
+          "C": 4,
+          "C/D": 1.0,
+          "D": 4,
+          "M": 0
+        }
+      },
+      "at_or_below": {
+        "accounts": 4,
+        "medians": {
+          "C": 2.0,
+          "C/D": 1.5,
+          "D": 1.0,
+          "M": 0.0
+        }
+      }
+    },
+    "kmeans_groups": [
+      {
+        "accounts": 5,
+        "medians": {
+          "C": 2,
+          "C/D": 2.0,
+          "D": 1,
+          "M": 0
+        }
+      },
+      {
+        "accounts": 6,
+        "medians": {
+          "C": 4.0,
+          "C/D": 1.0,
+          "D": 4.0,
+          "M": 0.0
+        }
+      }
+    ],
+    "medians": {
+      "C": 4,
+      "C/D": 1.0,
+      "D": 2,
+      "M": 0
+    },
+    "one_commit": 1,
+    "repeat_commits": 10,
+    "start_utc": "2000-01-10T00:00:00Z",
+    "volume_by_kmeans": [
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        5
+      ]
+    ]
+  }
+}

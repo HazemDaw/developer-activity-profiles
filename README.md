@@ -4,11 +4,11 @@
 
 **Project type:** Industrial Project. **Semester artifact deadline:** 11 January 2027, 23:59 (university announcement). **Individual Assignment:** seven stages, 36 days, approved by Sergey according to the student's 20 November 2026 confirmation.
 
-## Status (12 December 2026)
+## Status (15 December 2026)
 
 Sergey confirmed that analysing GitHub activity is an acceptable starting point. The official classification is **Industrial Project**. A possible change to Research Project is under discussion with university administration. The [decision register](docs/RESEARCH_CONTEXT.md) records the current scope.
 
-The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. The Stage 3 collector reproduced the expected commits in three technical fixture windows. Stage 4A implements the proposed volume comparator and demonstrates it on two synthetic windows. Study-window collection and experiments await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
+The [six-paper literature review](docs/literature_review.md), [proposed comparison](docs/research_questions.md) and [sampling protocol](docs/data_sampling_protocol.md) are on main. Stage 3 checked the collector on a technical fixture. Stage 4A implemented the volume comparator. Stage 4B compares that baseline with frozen K-Means on synthetic examples. Study-window collection and empirical analysis await a scope decision. See the [approved stage plan](docs/research_plan.md) and [research log](docs/research_log.md).
 
 ## Industrial research goal (working proposal)
 
@@ -23,13 +23,14 @@ Read the [project context](docs/RESEARCH_CONTEXT.md) and the latest entry in the
 - A bounded GitHub REST collector for one public repository, pinned branch-tip SHA and half-open UTC committer-date window.
 - Per-account features for a complete window: commit count (C), distinct UTC committer dates (D), commits per recorded date (C/D) and multi-parent commit count (M).
 - An offline unit test suite and GitHub Actions workflow.
-- A documented baseline/evaluation plan **to be finalized before any modeling**.
+- A per-repository comparison of two W1 fits with guarded temporal adjusted Rand indices (ARI).
 
 ### Requirements
 
-Python 3.11+; standard library only. You can run tests without an API token or Internet.
+Use Python 3.11 (CI) or 3.12 in a fresh virtual environment. From the repository root, install the [pinned dependencies](pyproject.toml) once. All tests and both Stage 4 replays then run offline without a GitHub token. The collector, features and standalone volume command still use only the standard library.
 
-```bash
+```text
+python -m pip install -e .
 python -m unittest discover -s tests -v
 ```
 
@@ -79,9 +80,22 @@ All W1 accounts contribute to the cutoff. Of the observed counts below the W1 ma
 
 In this fixture the frozen cutoff is 2. Two of five W1 accounts and one of five W2 accounts fall at or below it. Two accounts return. Generated account-level files stay under ignored `data/`. The checked-in output contains only aggregates and repository/window provenance and is labeled synthetic. [Synthetic report](experiments/stage4a_synthetic_report.json) · [Fixture generator](experiments/stage4a_synthetic.py)
 
+### Replay synthetic Stage 4B stability
+
+Run the generator once. Reuse its snapshots with a fresh output filename for each replay.
+
+```text
+python -m experiments.stage4b_synthetic
+python -m nir_devprofiles stability --w1 data/stage4b-synthetic/w1.jsonl --w2 data/stage4b-synthetic/w2.jsonl --out data/stage4b-synthetic/stability.json
+```
+
+The [synthetic example](experiments/stage4b_synthetic_report.json) has 12 W1 accounts and 11 W2 accounts. Ten return. Equal commit counts can occupy different numbers of dates. All 12 W1 accounts determine both fits, including the two absent from W2. The command applies the same cutoff, log transformation, W1 scaling and centroids to W2. Only the transition tables and ARIs use paired accounts.
+
+The report keeps group sizes and medians even when a fitted method cannot be scored. Each ARI requires at least ten paired accounts with at least two in each group in each window. If either method is inconclusive, the difference is omitted. Invalid input pairs stop the command with a reason and no report. See the [table conventions and interpretation](docs/methodology.md#stage-4b-synthetic-stability-check). ARI describes agreement between partitions of returning accounts. It cannot establish expertise, subjective traits, work quality or industrial value.
+
 ## Decision before study collection
 
-The student still needs to record the choice of repositories, the two 56-day windows, timestamp and coverage rules, the volume baseline and the ARI sparse-sample rules. Consult Sergey about the industrial user, use case, reviewer and whether the literature-based discussion adequately covers expertise and subjective characteristics. The [evaluation contract](docs/research_questions.md) records these decisions for review.
+The student still needs to record the choice of repositories, the two 56-day windows, timestamp and coverage rules, the volume baseline, the two-cluster method and the ARI sparse-sample rules. Consult Sergey about the industrial user, use case, reviewer and whether the literature-based discussion adequately covers expertise and subjective characteristics. The [evaluation contract](docs/research_questions.md) records the proposals for review.
 
 ## Student deliverables
 

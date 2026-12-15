@@ -12,6 +12,11 @@ def write_windows(directory: Path) -> None:
         [(1, 1, 1, 0), (2, 2, 2, 0), (3, 3, 1, 1), (4, 4, 2, 1), (5, 5, 3, 2)],
         [(2, 2, 1, 0), (4, 8, 4, 1), (6, 10, 2, 2), (7, 12, 6, 1), (8, 14, 7, 3)],
     ]
+    write_synthetic_pair(directory, windows)
+
+
+def write_synthetic_pair(directory: Path, windows) -> None:
+    """Create short synthetic snapshots through the injected, offline collector."""
     start = datetime(2000, 1, 3, tzinfo=timezone.utc)
     commit_number = 0
     for number, accounts in enumerate(windows, start=1):

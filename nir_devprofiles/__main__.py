@@ -82,6 +82,23 @@ def read_snapshot(path: Path) -> tuple[list[dict], dict]:
     return records, manifest
 
 
+def compare_snapshots(w1, w2, reporter):
+    """Use the same checked inputs for both offline comparisons."""
+    def window(name, path):
+        try:
+            records, manifest = read_snapshot(data_path(path, ".jsonl"))
+            rows, _ = build_developer_features(records)
+            return rows, manifest, {row["sha"].lower() for row in records}
+        except (OSError, ValueError, OverflowError, KeyError) as exc:
+            raise ValueError(f"{name}: {exc}") from exc
+
+    first, first_manifest, first_shas = window("W1", w1)
+    second, second_manifest, second_shas = window("W2", w2)
+    if first_shas & second_shas:
+        raise ValueError("A commit appears in both windows")
+    return reporter(first, first_manifest, second, second_manifest)
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description="ITMO NIR public commit metadata preflight")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -96,10 +113,14 @@ def main(argv=None) -> int:
     feats = commands.add_parser("features", help="Aggregate one complete v2 snapshot")
     feats.add_argument("--input", type=Path, required=True)
     feats.add_argument("--out", type=Path, required=True)
-    compare = commands.add_parser("volume-baseline", help="Compare one repository's W1 and W2 snapshots")
-    compare.add_argument("--w1", type=Path, required=True)
-    compare.add_argument("--w2", type=Path, required=True)
-    compare.add_argument("--out", type=Path, required=True, help="Fresh aggregate JSON path under data/")
+    for name, description in (
+        ("volume-baseline", "Compare one repository's W1 and W2 snapshots"),
+        ("stability", "Evaluate frozen W1 K-Means and volume groups on complete snapshots"),
+    ):
+        compare = commands.add_parser(name, help=description)
+        compare.add_argument("--w1", type=Path, required=True)
+        compare.add_argument("--w2", type=Path, required=True)
+        compare.add_argument("--out", type=Path, required=True, help="Fresh aggregate JSON path under data/")
     args = parser.parse_args(argv)
 
     try:
@@ -129,20 +150,20 @@ def main(argv=None) -> int:
             print(f"Saved {len(output)} account rows")
         else:
             path = data_path(args.out, ".json")
-            first, first_manifest = read_snapshot(data_path(args.w1, ".jsonl"))
-            second, second_manifest = read_snapshot(data_path(args.w2, ".jsonl"))
-            if {row["sha"].lower() for row in first}.intersection(row["sha"].lower() for row in second):
-                raise ValueError("A commit appears in both windows")
-            w1, _ = build_developer_features(first)
-            w2, _ = build_developer_features(second)
-            report = volume_report(w1, first_manifest, w2, second_manifest)
+            compare_windows = volume_report
+            if args.command == "stability":
+                from .stability import stability_report
+                compare_windows = stability_report
+            report = compare_snapshots(args.w1, args.w2, compare_windows)
             content = (json.dumps(report, sort_keys=True, indent=2, allow_nan=False) + "\n").encode()
             path.parent.mkdir(parents=True, exist_ok=True)
             with path.open("xb") as handle:
                 handle.write(content)
-            print("Saved aggregate volume comparison")
+            method = "stability" if args.command == "stability" else "volume"
+            print(f"Saved aggregate {method} comparison")
     except (OSError, ValueError, OverflowError, KeyError) as exc:
-        parser.exit(1, f"Error: {exc}\n")
+        status = "inconclusive comparison" if args.command == "stability" else "Error"
+        parser.exit(1, f"{status}: {exc}\n")
     return 0
 
 
