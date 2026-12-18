@@ -1,0 +1,66 @@
+{
+  "flask": {
+    "completed_at": "2026-12-18T18:05:07.799471Z",
+    "shallow": false,
+    "started_at": "2026-12-18T18:05:02.761284Z",
+    "total_reachable_commits": 5566,
+    "unresolved_parents": 0,
+    "w1": {
+      "api_only": 0,
+      "bot": 0,
+      "commits_before_identity_filter": 1,
+      "counts_match": true,
+      "evidence": "original_no_exclusions",
+      "git_only": 0,
+      "retained": 1,
+      "retained_symmetric_difference": 0,
+      "timestamp_disagreements": 0,
+      "unlinked_author": 0
+    },
+    "w2": {
+      "api_only": 0,
+      "bot": 0,
+      "commits_before_identity_filter": 17,
+      "counts_match": true,
+      "evidence": "original_no_exclusions",
+      "git_only": 0,
+      "retained": 17,
+      "retained_symmetric_difference": 0,
+      "timestamp_disagreements": 0,
+      "unlinked_author": 0
+    }
+  },
+  "pytest": {
+    "completed_at": "2026-12-18T18:05:19.706801Z",
+    "shallow": false,
+    "started_at": "2026-12-18T18:05:07.837050Z",
+    "total_reachable_commits": 18027,
+    "unresolved_parents": 0,
+    "w1": {
+      "api_only": 0,
+      "bot": 24,
+      "checked_at": "2026-12-18T18:05:55.276795Z",
+      "commits_before_identity_filter": 171,
+      "counts_match": true,
+      "evidence": "pinned_api_verification",
+      "git_only": 0,
+      "retained": 143,
+      "retained_symmetric_difference": 0,
+      "timestamp_disagreements": 0,
+      "unlinked_author": 4
+    },
+    "w2": {
+      "api_only": 0,
+      "bot": 28,
+      "checked_at": "2026-12-18T18:06:00.000397Z",
+      "commits_before_identity_filter": 207,
+      "counts_match": true,
+      "evidence": "pinned_api_verification",
+      "git_only": 0,
+      "retained": 177,
+      "retained_symmetric_difference": 0,
+      "timestamp_disagreements": 0,
+      "unlinked_author": 2
+    }
+  }
+}

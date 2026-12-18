@@ -1,8 +1,12 @@
 # Study data and offline checks
 
+## Stage 5C · Primary experiment · 18 December 2026
+
+The [scientific summary](stage5c/README.md) reports the independent history check, W1 fits, W2 assignments and paired comparisons. Flask was inconclusive. The ten pytest returners met both methods' gates. See the machine-readable [Flask](stage5c/flask.json), [pytest](stage5c/pytest.json) and [coverage](stage5c/coverage.json) reports. The [replay instructions](stage5c/README.md#implementation-limits-and-reproducibility) use the unchanged private Stage 5B inputs. Sensitivity analyses remain deferred.
+
 ## Stage 5B · Dataset v1 · 18 December 2026
 
-All four queries completed under [protocol v1.0](../docs/empirical_study_design.md). The [aggregate JSON](stage5b_v1.json) records the cases, pins, UTC retrieval times, padded API queries, exclusion counts and account coverage. The counts below describe linked GitHub accounts within each case. No empirical model, ARI or sensitivity analysis was run.
+All four queries completed under [protocol v1.0](../docs/empirical_study_design.md). The [aggregate JSON](stage5b_v1.json) records the cases, pins, UTC retrieval times, padded API queries, exclusion counts and account coverage. The counts below describe linked GitHub accounts within each case. Stage 5B covered collection and validation only.
 
 | Case | Window | Coverage | Pages | Received | Bot | Unlinked | Retained | Accounts | Multi-parent commits | One commit | Repeat |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -18,7 +22,7 @@ All other exclusion categories were zero in every window (missing SHA, duplicate
 | Flask | 0 | 2 | 1 | 1/1 (100%) | 1/3 (33.33%) |
 | pytest | 22 | 20 | 10 | 10/32 (31.25%) | 10/30 (33.33%) |
 
-Flask W1 has one eligible account. This leaves too little variation for either W1 fit and too few returners for temporal scoring. Keep this case in the report. Pytest reaches the minimum of ten returners exactly. Whether either method passes all group-size and partition checks remains unknown. These intersections are descriptive counts only. No account was selected for training based on its return in W2.
+Flask W1 has one eligible account. This leaves too little variation for either W1 fit and too few returners for temporal scoring. Pytest reaches the minimum of ten returners exactly. The Stage 5B intersections were descriptive counts only. Stage 5C checked the group-size and partition conditions after fitting on all eligible W1 rows.
 
 Complete coverage means the pinned query reached a short page within the cap. Public reachable commits omit other work. An account may be shared or one person may have multiple accounts. Recorded dates cannot establish actual working days or expertise. Small groups, especially Flask W1, can be identifiable by linking to public history. Avoid attaching individual examples or further breakdowns to the counts.
 
