@@ -1,6 +1,6 @@
 # Research context and decision register for Codex
 
-**Updated 2026-12-15.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
+**Updated 2026-12-18.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
 
 ## 1. Formal academic facts (confirmed by the student)
 
@@ -33,7 +33,8 @@
 | 12 December 2026 | The student reported that Sergey accepted GitHub activity analysis as a starting point. At that time the project was still classified as Industrial Project and a change was under discussion. |
 | Stage 5A update | The student confirms the official Research Project classification and the three artifacts in section 1. The [former industrial checklist](industrial_requirements.md), including the external industry review and industrial reporting formats, is retained as history. It does not govern the current submission. |
 | 15 December 2026 | Following methodological review with ChatGPT, the student approved [study design v1.0](empirical_study_design.md) before study data access. This decision covers the cases, windows, eligibility, fits, evaluation gates and secondary analyses. |
-| Pending | Sergey has yet to confirm the narrowed empirical scope and whether literature and theoretical discussion sufficiently address expertise and subjective characteristics. |
+| 18 December 2026 | The student authorized real collection and validation under v1.0 and reported positive feedback from Sergey. He requested quantitative results for review and the presentation. See the [student's account](research_log.md). |
+| Pending | The response does not confirm every design choice or establish that the proposed theoretical coverage of expertise and subjective characteristics is sufficient. |
 
 The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline confirmed by the student is 11 January 2027 at 23:59.
 
@@ -41,13 +42,19 @@ The earlier internship planning notes recorded 25 December for an initial presen
 
 The [primary question](empirical_study_design.md#primary-research-question) concerns temporal agreement in observable account activity. The two selected repositories are separate retrospective cases. Apply the full W1 fits before matching returners and retain inconclusive comparisons. There are no independent expertise labels or measurements of subjective traits. Never infer them from activity groups.
 
-The project's own Git history documents development. Commit records from external repositories would constitute a separate study dataset. Neither synthetic examples nor the collector's public technical fixture supply observations for the two cases.
+The project's own Git history documents development. Commit records from external repositories constitute a separate study dataset. Neither synthetic examples nor the collector's public technical fixture supply observations for the two cases.
 
-## 5. Status at design freeze · 15 December 2026
+## 5. Collection status · 18 December 2026
+
+[PR #10](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/10) merged the frozen design into main. Stage 5B used that unchanged protocol to collect and validate four complete windows. The [aggregate report and replay instructions](../experiments/README.md) record the coverage and private storage layout. Account-level material stays in ignored `data/stage5b-v1/` on the collection machine. A clone alone cannot restore these inputs.
+
+Flask has one returning account and is ineligible for temporal scoring. Pytest has ten returners. Its group sizes and score eligibility are unknown. Retain all eligible W1 accounts for any later authorized fits. No empirical models, ARIs or sensitivity checks were run. No protocol amendment was made.
+
+### Status at design freeze · 15 December 2026
 
 [PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1) integrated the literature review and proposed comparison. [PR #3](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/3) added the collector and technical replay. [PR #5](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/5) implemented features and the volume baseline. [PR #7](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/7) merged the synthetic W1 K-Means and temporal evaluation into main at `ccda5e563e03b86254c3ff5159e04b549e1ec351`.
 
-No study-window data have been collected, inspected or analyzed. Stage 5A freezes the design only. A later authorized collection task must first establish the [per-repository provenance records](data_sampling_protocol.md#record-the-default-branch-tip). Initialization and merge-exclusion sensitivity analyses await separate implementation. Preserve the frozen version and document any [amendment and data access](empirical_study_design.md#amendments-and-data-access).
+At the Stage 5A freeze no study-window data had been collected, inspected or analyzed. Collection required [per-repository provenance records](data_sampling_protocol.md#record-the-default-branch-tip). Initialization and merge-exclusion sensitivity analyses await separate implementation. Preserve the frozen version and document any [amendment and data access](empirical_study_design.md#amendments-and-data-access).
 
 ### Historical snapshot · 22 November 2026 (superseded)
 

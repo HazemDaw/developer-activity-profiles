@@ -1,0 +1,150 @@
+{
+  "api_version": "2022-11-28",
+  "cases": [
+    {
+      "accounts": {
+        "returning": 1,
+        "returning_fraction_w1": 1.0,
+        "returning_fraction_w2": 0.3333333333333333,
+        "w1_only": 0,
+        "w2_only": 2
+      },
+      "default_branch": "main",
+      "fork": false,
+      "metadata_retrieved_at": "2026-12-18T17:48:10.127356Z",
+      "observed_at": "2026-12-18T17:48:11.127962Z",
+      "repo": "pallets/flask",
+      "repo_id": 596892,
+      "sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "visibility": "public",
+      "windows": {
+        "w1": {
+          "coverage": "complete",
+          "eligible_accounts": 1,
+          "excluded": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "unlinked_author": 0
+          },
+          "multi_parent_commits": 0,
+          "one_commit": 1,
+          "pages_fetched": 1,
+          "received": 1,
+          "repeat_commits": 0,
+          "retained": 1,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "retrieved_at": "2026-12-18T17:48:42.163230Z"
+        },
+        "w2": {
+          "coverage": "complete",
+          "eligible_accounts": 3,
+          "excluded": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "unlinked_author": 0
+          },
+          "multi_parent_commits": 5,
+          "one_commit": 1,
+          "pages_fetched": 1,
+          "received": 17,
+          "repeat_commits": 2,
+          "retained": 17,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "retrieved_at": "2026-12-18T17:48:43.530043Z"
+        }
+      }
+    },
+    {
+      "accounts": {
+        "returning": 10,
+        "returning_fraction_w1": 0.3125,
+        "returning_fraction_w2": 0.3333333333333333,
+        "w1_only": 22,
+        "w2_only": 20
+      },
+      "default_branch": "main",
+      "fork": false,
+      "metadata_retrieved_at": "2026-12-18T17:48:12.195824Z",
+      "observed_at": "2026-12-18T17:48:13.372354Z",
+      "repo": "pytest-dev/pytest",
+      "repo_id": 37489525,
+      "sha": "8b0f186316f578f82ccc844a5202e94817b1a5ae",
+      "visibility": "public",
+      "windows": {
+        "w1": {
+          "coverage": "complete",
+          "eligible_accounts": 32,
+          "excluded": {
+            "bot": 24,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "unlinked_author": 4
+          },
+          "multi_parent_commits": 36,
+          "one_commit": 19,
+          "pages_fetched": 2,
+          "received": 171,
+          "repeat_commits": 13,
+          "retained": 143,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "retrieved_at": "2026-12-18T17:48:46.433891Z"
+        },
+        "w2": {
+          "coverage": "complete",
+          "eligible_accounts": 30,
+          "excluded": {
+            "bot": 28,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "unlinked_author": 2
+          },
+          "multi_parent_commits": 56,
+          "one_commit": 19,
+          "pages_fetched": 3,
+          "received": 207,
+          "repeat_commits": 11,
+          "retained": 177,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "retrieved_at": "2026-12-18T17:48:53.575538Z"
+        }
+      }
+    }
+  ],
+  "dataset_version": "stage5b-v1",
+  "max_pages": 10,
+  "per_page": 100,
+  "protocol_version": "1.0",
+  "schema_version": 2,
+  "windows": {
+    "w1": {
+      "end_utc": "2026-07-27T00:00:00Z",
+      "since": "2026-05-31T23:59:59Z",
+      "start_utc": "2026-06-01T00:00:00Z",
+      "until": "2026-07-27T00:00:01Z"
+    },
+    "w2": {
+      "end_utc": "2026-09-21T00:00:00Z",
+      "since": "2026-07-26T23:59:59Z",
+      "start_utc": "2026-07-27T00:00:00Z",
+      "until": "2026-09-21T00:00:01Z"
+    }
+  }
+}
