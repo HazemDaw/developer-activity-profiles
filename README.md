@@ -12,7 +12,9 @@ Among linked GitHub accounts with recorded commits in two selected public Python
 
 The selected cases are `pallets/flask` and `pytest-dev/pytest`. Each uses two consecutive 56-day UTC windows. The comparison fits both methods on all eligible W1 accounts and applies their frozen rules in W2. The [research questions](docs/research_questions.md) explain what observable activity can establish. The [literature review](docs/literature_review.md) informs the theoretical treatment of expertise and subjective characteristics.
 
-Stage 5B collected and verified [four complete snapshots](experiments/README.md) with the unchanged v2 collector. Flask had one returning account, below the required ten. Pytest had exactly ten. Eligibility for scoring also depends on the fitted partitions and paired group sizes. The [aggregate data](experiments/stage5b_v1.json) describe coverage only. No empirical fitting, temporal ARI or sensitivity analysis has been performed.
+**[Primary results and reproducibility report](experiments/stage5c/README.md).** The frozen two-cluster method showed higher temporal agreement than the volume split among ten returning pytest accounts. The adjusted Rand indices were 0.2941 and −0.1329 respectively, a difference of +0.4270. Both methods met the feasibility rules. Flask had only one eligible W1 account and yielded no usable fit or temporal score.
+
+Independent checks of both pinned Git histories confirmed the [four study windows](experiments/stage5b_v1.json), including the single Flask W1 commit. The same-seed offline runs reproduced both reports byte for byte. Only one case supported comparison, at the exact minimum sample size. These results concern observable activity among returners and cannot establish expertise, productivity or a general advantage for either method.
 
 The student reports that Sergey responded positively and requested quantitative results for review and the presentation. Confirmation of every methodological detail and of the sufficiency of the theoretical discussion remains open.
 
@@ -97,7 +99,7 @@ The report keeps group sizes and medians even when a fitted method cannot be sco
 
 ## Reproduce the Stage 5B coverage report
 
-Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. The GitHub repository contains only the aggregate report, code and documentation for the study. A fresh clone can run the synthetic tests. Reproducing the original account tables requires the local archive. See the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md).
+Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. A fresh clone can run the synthetic tests. Reproducing the original account tables or the [Stage 5C primary analysis](experiments/stage5c/README.md#implementation-limits-and-reproducibility) requires the local archive. See the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md).
 
 Initialization and merge-exclusion sensitivity checks are specified in [protocol v1.0](docs/empirical_study_design.md#prespecified-secondary-analyses) for separate implementation. The current CLI covers the primary comparison. Keep the approved design and any later amendments distinguishable.
 

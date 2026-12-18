@@ -44,11 +44,17 @@ The [primary question](empirical_study_design.md#primary-research-question) conc
 
 The project's own Git history documents development. Commit records from external repositories constitute a separate study dataset. Neither synthetic examples nor the collector's public technical fixture supply observations for the two cases.
 
-## 5. Collection status · 18 December 2026
+## 5. Primary experiment · 18 December 2026
+
+The student authorized Stage 5C using the frozen snapshots from [PR #11](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/11). Both complete pinned Git histories agreed with the window audits. The [primary results](../experiments/stage5c/README.md) preserve the unavailable Flask fits and inconclusive temporal comparison. Both methods qualified for pytest with ten paired accounts. Volume ARI was −0.132931, K-Means ARI was 0.294118 and the difference was +0.427048 using unrounded scores.
+
+Report the paired margins and transitions with these scores. The result is descriptive for one small sample. Preserve the original protocol, four private inputs and both cases. No empirical sensitivity analysis has been run. The next step is student and supervisor review of the results and limits before the separately planned secondary analyses.
+
+### Collection status · 18 December 2026
 
 [PR #10](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/10) merged the frozen design into main. Stage 5B used that unchanged protocol to collect and validate four complete windows. The [aggregate report and replay instructions](../experiments/README.md) record the coverage and private storage layout. Account-level material stays in ignored `data/stage5b-v1/` on the collection machine. A clone alone cannot restore these inputs.
 
-Flask has one returning account and is ineligible for temporal scoring. Pytest has ten returners. Its group sizes and score eligibility are unknown. Retain all eligible W1 accounts for any later authorized fits. No empirical models, ARIs or sensitivity checks were run. No protocol amendment was made.
+Flask had one returning account and pytest had ten. At the end of Stage 5B no empirical fits or scores had been computed. No protocol amendment was made.
 
 ### Status at design freeze · 15 December 2026
 
