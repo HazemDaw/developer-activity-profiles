@@ -4,7 +4,7 @@
 
 **Research Project** · Submission due **11 January 2027 at 23:59**. The student confirmed three required artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**. The [seven-stage Individual Assignment](docs/research_plan.md) approved by Sergey remains unchanged.
 
-## Study status · 15 December 2026
+## Study status · 18 December 2026
 
 The student approved [empirical study design v1.0](docs/empirical_study_design.md) before study data access. This is the authoritative protocol for two independent retrospective cases. The earlier Industrial Project classification and [industrial checklist](docs/industrial_requirements.md) are historical.
 
@@ -12,7 +12,9 @@ Among linked GitHub accounts with recorded commits in two selected public Python
 
 The selected cases are `pallets/flask` and `pytest-dev/pytest`. Each uses two consecutive 56-day UTC windows. The comparison fits both methods on all eligible W1 accounts and applies their frozen rules in W2. The [research questions](docs/research_questions.md) explain what observable activity can establish. The [literature review](docs/literature_review.md) informs the theoretical treatment of expertise and subjective characteristics.
 
-Sergey accepted GitHub activity analysis as a starting point. His confirmation of this narrowed scope and the sufficiency of the theoretical treatment remains pending. Stage 3 checked a separate technical fixture. Stages 4A and 4B passed synthetic validation. No real study windows have been collected, inspected or analyzed.
+Stage 5B collected and verified [four complete snapshots](experiments/README.md) with the unchanged v2 collector. Flask had one returning account, below the required ten. Pytest had exactly ten. Eligibility for scoring also depends on the fitted partitions and paired group sizes. The [aggregate data](experiments/stage5b_v1.json) describe coverage only. No empirical fitting, temporal ARI or sensitivity analysis has been performed.
+
+The student reports that Sergey responded positively and requested quantitative results for review and the presentation. Confirmation of every methodological detail and of the sufficiency of the theoretical discussion remains open.
 
 ## Codex onboarding
 
@@ -93,9 +95,9 @@ The [synthetic example](experiments/stage4b_synthetic_report.json) has 12 W1 acc
 
 The report keeps group sizes and medians even when a fitted method cannot be scored. Each ARI requires at least ten paired accounts with at least two in each group in each window. If either method is inconclusive, the difference is omitted. Invalid input pairs stop the command with a reason and no report. See the [table conventions and interpretation](docs/methodology.md#stage-4b-synthetic-stability-check). ARI describes agreement between partitions of returning accounts. It cannot establish expertise, subjective traits, work quality or industrial value.
 
-## Before collecting study data
+## Reproduce the Stage 5B coverage report
 
-Review the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md). In a separately authorized collection step, record each repository's identity and default-branch tip before requesting either study window. Pass the frozen page settings explicitly. Check both manifests against the recorded tip and exact dates before analysis. Preserve incomplete coverage and explain any inconclusive comparison.
+Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. The GitHub repository contains only the aggregate report, code and documentation for the study. A fresh clone can run the synthetic tests. Reproducing the original account tables requires the local archive. See the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md).
 
 Initialization and merge-exclusion sensitivity checks are specified in [protocol v1.0](docs/empirical_study_design.md#prespecified-secondary-analyses) for separate implementation. The current CLI covers the primary comparison. Keep the approved design and any later amendments distinguishable.
 
