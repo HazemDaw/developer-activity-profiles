@@ -1,6 +1,7 @@
 """Protocol v1.0 sensitivities for one pair of verified repository windows."""
 from dataclasses import dataclass, replace
 from statistics import mean, pstdev
+from typing import Callable
 
 import numpy as np
 import sklearn
@@ -36,6 +37,7 @@ class Run:
     model: FrozenKMeans | None
     failures: dict
     report: dict
+    agreement: Callable = checked_agreement
 
     @property
     def returning(self):
@@ -53,14 +55,14 @@ class Run:
                 results[method] = {"status": "inconclusive", "transitions": None,
                                    "reasons": [self.failures[method]]}
             else:
-                results[method] = checked_agreement(
+                results[method] = self.agreement(
                     self.labels("w1", method, keys), self.labels("w2", method, keys))
         if all("ari" in results[m] for m in METHODS):
             results["kmeans_minus_volume"] = results["kmeans"]["ari"] - results["volume"]["ari"]
         return results
 
 
-def fit_run(repo_id, windows, *, exclude_merges):
+def fit_run(repo_id, windows, *, exclude_merges, agreement=checked_agreement):
     """Filter commits before rebuilding C, D, C/D and M. Never edit a source manifest."""
     def measures(window):
         records = [r for r in windows[window] if not exclude_merges or r["parent_count"] <= 1]
@@ -88,13 +90,13 @@ def fit_run(repo_id, windows, *, exclude_merges):
                    "status": "available" if model else "unavailable",
                    "w1_fit": model.summary() if model else None},
         "ari_gate": {"min_returning": MIN_RETURNING, "min_per_group_per_window": MIN_GROUP},
-    })
+    }, agreement)
     run.report["coverage"] = coverage(tables["w1"], tables["w2"], len(run.returning))
     run.report["temporal"] = run.evaluate(run.returning)
     return run
 
 
-def seed_comparison(rows, primary, x, seed):
+def seed_comparison(rows, primary, x, seed, agreement=checked_agreement):
     """Reuse the seed-42 W1 scaling. Only the random state changes."""
     with threadpool_limits(limits=1):
         fit = KMeans(**{**OPTIONS, "random_state": seed}).fit(x)
@@ -103,7 +105,7 @@ def seed_comparison(rows, primary, x, seed):
         return {"seed": seed, "status": "inconclusive",
                 "reasons": ["K-Means returned degenerate W1 groups or centroids"]}
     labels = replace(primary, centroids=centers).predict(rows)
-    result = checked_agreement([row["kmeans"] for row in rows], labels)
+    result = agreement([row["kmeans"] for row in rows], labels)
     # These are two W1 partitions. Never describe them as successive windows.
     entry = {"seed": seed, "status": result["status"], "primary_by_seed": result["transitions"]}
     if "ari" in result:
@@ -127,7 +129,7 @@ def initialization(run):
     if run.model is None:
         return {**report, "status": "inconclusive", "reasons": [run.failures["kmeans"]]}
     x = (_logs(rows, run.model.columns) - run.model.means) / run.model.scales
-    runs = [seed_comparison(rows, run.model, x, seed) for seed in range(10)]
+    runs = [seed_comparison(rows, run.model, x, seed, run.agreement) for seed in range(10)]
     scores = [entry["ari"] for entry in runs if "ari" in entry]
     report.update(runs=runs, valid=len(scores), status="evaluated" if scores else "inconclusive")
     if scores:
