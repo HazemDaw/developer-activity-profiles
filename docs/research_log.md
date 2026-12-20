@@ -131,6 +131,12 @@
 - **Validation.** Fixed an attempted rewrite of a sealed test fixture and isolated temporary Git tests from inherited configuration. Final `python -m unittest discover -s tests -v` passed all 109 tests including 31 new ones. Checked exact ARI against independent pair counting and scikit-learn on synthetic partitions of sizes 10 through 50, plus sparse and large cases. Dependency, compilation, internal Markdown links and Git whitespace checks passed. Verified 27 protected files against the PR #14 merge, including both protocols and all published results. The E1.0 file also matches the reviewed revision. No amendment.
 - **Limits and next step.** Live quota behavior, metadata, history transfer cost and actual coverage remain unknown. Review the infrastructure and obtain separate student authorization before Stage 6B.3. Preserve any future incomplete cases and keep private archives outside Git.
 
+## 2026-12-20 · Stage 6B.3 authorization and preflight
+
+- **Student authorization before acquisition.** The student explicitly authorized real collection, independent coverage verification and descriptive counts for Django, pandas, NumPy and scikit-learn under [E1.0](extended_empirical_study_design.md), reviewed at `95b0fe3c269d107026da29501b7c6141444381df`. Stop after validation for review. Empirical fitting, temporal scoring and sensitivity analysis remain outside this authorization.
+- **Starting revision.** Waited for [PR #15](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/15) to merge. Verified the merge at `5e458fc741da302889cf95242b6d10c0c6448145`, refreshed main and created `codex/stage-6b3-replication-collection`. Verified a clean checkout, the protocol digest, Python 3.11.5 and all five package pins. All 109 offline tests passed. The destination was fresh and ignored, with approximately 31.7 GiB free.
+- **Network preflight.** One authenticated quota probe returned HTTP 200 with 4,991 of 5,000 core requests available. The private project required credentials. Verified credential-free Git transport on the public technical fixture before accessing any study case. No study requests or target tip observations during preflight.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title
