@@ -34,13 +34,16 @@
 | Stage 5A update | The student confirms the official Research Project classification and the three artifacts in section 1. The [former industrial checklist](industrial_requirements.md), including the external industry review and industrial reporting formats, is retained as history. It does not govern the current submission. |
 | 15 December 2026 | Following methodological review with ChatGPT, the student approved [study design v1.0](empirical_study_design.md) before study data access. This decision covers the cases, windows, eligibility, fits, evaluation gates and secondary analyses. |
 | 18 December 2026 | The student authorized real collection and validation under v1.0 and reported positive feedback from Sergey. He requested quantitative results for review and the presentation. See the [student's account](research_log.md). |
+| 20 December 2026 | After reviewing the limited v1.0 coverage, the student requested a separate four-case replication design. [Protocol E1.0](extended_empirical_study_design.md) is proposed for review. The request covers eligibility metadata and offline preparation only. |
 | Pending | The response does not confirm every design choice or establish that the proposed theoretical coverage of expertise and subjective characteristics is sufficient. |
 
 The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline confirmed by the student is 11 January 2027 at 23:59.
 
 ## 4. Boundaries of the study
 
-The [primary question](empirical_study_design.md#primary-research-question) concerns temporal agreement in observable account activity. The two selected repositories are separate retrospective cases. Apply the full W1 fits before matching returners and retain inconclusive comparisons. There are no independent expertise labels or measurements of subjective traits. Never infer them from activity groups.
+The [primary question](empirical_study_design.md#primary-research-question) concerns temporal agreement in observable account activity. The two original repositories are separate retrospective cases. Apply the full W1 fits before matching returners and retain inconclusive comparisons. There are no independent expertise labels or measurements of subjective traits. Never infer them from activity groups.
+
+Stage 6B.1 plans a distinct replication in Django, pandas, NumPy and scikit-learn. Preserve v1.0 and its published findings. The [proposed larger cap](extended_empirical_study_design.md#proposed-collection-budget) applies only to the new cases. Record student approval and the reviewed revision before observing any replication branch tips or study windows. Do not infer approval to collect from a documentation merge.
 
 The project's own Git history documents development. Commit records from external repositories constitute a separate study dataset. Neither synthetic examples nor the collector's public technical fixture supply observations for the two cases.
 

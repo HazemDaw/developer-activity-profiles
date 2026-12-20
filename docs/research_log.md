@@ -113,6 +113,15 @@
 - **Validation.** `python -m unittest discover -s tests -v` passed all 78 tests, including 13 new synthetic regressions. `python -m pip check`, `python -m compileall -q nir_devprofiles tests experiments`, internal Markdown link checks and `git diff --check` passed.
 - **Next step.** Show Sergey the primary comparison with its paired margins and the loss of eligibility under merge exclusion. Confirm the theoretical treatment of expertise and subjective characteristics. Keep any future multi-repository replication separate and obtain prior student approval for its design.
 
+## 2026-12-20 · Stage 6B.1 extended empirical study design
+
+- **Decision and baseline.** The student requested a prospective plan for four additional retrospective cases after seeing the limited temporal coverage in Stages 5B, 5C and 6A. Verified [PR #13](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/13) merged into main at `e76cedc6daa7767f100fc0138a4fbc84f718ed1f`. Created `codex/stage-6b-replication-protocol` from that commit.
+- **Access boundary.** Checked only repository eligibility metadata for Django, pandas, NumPy and scikit-learn, including the published NumPy license where GitHub did not identify an SPDX license. All four were public, unarchived, non-fork Python projects. No new case tips, commit listings, study-window counts, contributor distributions or empirical fits were accessed. No private inputs were needed.
+- **Plan.** Drafted [Extended Empirical Study Protocol E1.0](extended_empirical_study_design.md) for review. Kept the original windows, exclusions, W1 fits, paired gates and sensitivities. Specified a separate four-case directional tally, including ties and inconclusive outcomes. Proposed 100 pages of 100 rows per new window, 812 REST requests in one pass including metadata, and a ceiling of 1,624 with one bounded restart per failed check or window. No collector, API or pagination behavior changed.
+- **Offline feasibility.** Injected synthetic responses into the current collector with network calls blocked. Totals of 0, 9,900 and 9,999 rows produced complete windows in 1, 100 and 100 pages respectively. At 10,000 rows the collector reported `possibly_truncated` and the generic validator refused the window. Actual coverage for the four cases remains unknown.
+- **Checks.** All 78 tests passed with `python -m unittest discover -s tests -v`. Dependency, compilation, internal Markdown links, consistency and whitespace checks passed. Compared 35 protected files including v1.0 and all published experiment artifacts against the merge commit with Git line endings. All matched. Only `data/.gitkeep` is tracked under data.
+- **Next step.** Review the proposed budget, failure rules and coverage evidence. Prepare an E1.0 driver and validators with synthetic tests in a separate implementation task. Record the approved revision and separate authorization before any new collection or empirical replication. Supervisor confirmation remains open.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title
