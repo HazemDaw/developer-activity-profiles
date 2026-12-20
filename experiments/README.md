@@ -1,8 +1,12 @@
 # Study data and offline checks
 
+## Stage 6A · Sensitivity analyses · 20 December 2026
+
+The [comparison and replay instructions](stage6a/README.md) and [aggregate results](stage6a/results.json) cover initialization, merge exclusion and the common returning population. All ten pytest W1 refits matched the primary partition. Nine pytest accounts returned after exclusion, below the temporal minimum. Flask remained inconclusive.
+
 ## Stage 5C · Primary experiment · 18 December 2026
 
-The [scientific summary](stage5c/README.md) reports the independent history check, W1 fits, W2 assignments and paired comparisons. Flask was inconclusive. The ten pytest returners met both methods' gates. See the machine-readable [Flask](stage5c/flask.json), [pytest](stage5c/pytest.json) and [coverage](stage5c/coverage.json) reports. The [replay instructions](stage5c/README.md#implementation-limits-and-reproducibility) use the unchanged private Stage 5B inputs. Sensitivity analyses remain deferred.
+The [scientific summary](stage5c/README.md) reports the independent history check, W1 fits, W2 assignments and paired comparisons. Flask was inconclusive. The ten pytest returners met both methods' gates. See the machine-readable [Flask](stage5c/flask.json), [pytest](stage5c/pytest.json) and [coverage](stage5c/coverage.json) reports. The [replay instructions](stage5c/README.md#implementation-limits-and-reproducibility) use the unchanged private Stage 5B inputs.
 
 ## Stage 5B · Dataset v1 · 18 December 2026
 
@@ -92,4 +96,4 @@ The student froze [study protocol v1.0](../docs/empirical_study_design.md) on 20
 
 Run from the repository root with the pinned dependencies. Reuse each generated pair with a fresh output name for the second run. Compare the JSON bytes to each other and to the corresponding example. The full offline suite checks these replays. The synthetic seven-day windows are independent of the two 56-day study windows.
 
-Keep generated snapshots, manifests and account-level tables under ignored `data/`. Publish only reviewed, non-identifying aggregates. The initialization and merge-exclusion analyses in the protocol await separate implementation. No empirical analysis is implied by these checks.
+Keep generated snapshots, manifests and account-level tables under ignored `data/`. Publish only reviewed, non-identifying aggregates. No empirical analysis is implied by these synthetic checks.
