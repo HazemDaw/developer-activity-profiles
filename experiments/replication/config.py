@@ -50,6 +50,8 @@ CASES = (
     Case("scikit-learn/scikit-learn", 843222, "machine learning"),
 )
 REQUEST_LIMIT = len(CASES) * CASE_LIMIT
+FAILED_CAPTURE = "e1-stage6b3-20261220"
+RECOVERY_CAPTURE = "e1-stage6b3-r1"
 
 
 def utc_now():

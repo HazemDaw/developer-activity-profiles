@@ -2,13 +2,13 @@
 import argparse
 import sys
 
-from experiments.stage5b_validate import require
 from .acquire import capture
 from .config import private_path, provenance
 from .history import fetch_history, observe_head
+from .recovery import prepare
 from .replay import replay
 from .synthetic import Synthetic
-from .transport import Client, github_get
+from .transport import Client, recovery_get
 
 
 def main(argv=None):
@@ -20,6 +20,8 @@ def main(argv=None):
         if mode == "capture":
             sub.add_argument("--collection-authorized", action="store_true", required=True,
                              help="Only after separate student authorization for real data collection")
+            sub.add_argument("--recovery-authorized", action="store_true", required=True,
+                             help="Only after approval of the one-shot E1.0-R1 amendment")
         if mode == "replay":
             sub.add_argument("output", help="Fresh private output name")
             sub.add_argument("--synthetic", action="store_true")
@@ -28,10 +30,12 @@ def main(argv=None):
     path = private_path(args.archive)
     command = ["python", "-m", "experiments.replication", args.mode, args.archive]
     if args.mode == "capture":
-        source = provenance(command + ["--collection-authorized"])
-        require(not source["dirty"], "Capture requires a clean revision")
-        run = capture(path, Client(github_get), observe_head, fetch_history, source, synthetic=False)
-        print("REST requests", run["requests"], "capture exit", run["exit_code"])
+        source = provenance(command + ["--collection-authorized", "--recovery-authorized"])
+        recovery = prepare(path, source)
+        run = capture(path, Client(recovery_get), observe_head, fetch_history, source,
+                      synthetic=False, recovery=recovery)
+        print("New REST requests", run["requests"], "cumulative", run["requests"] + recovery["prior_requests"],
+              "capture exit", run["exit_code"])
         return run["exit_code"]
     if args.mode == "synthetic":
         source = provenance(command)

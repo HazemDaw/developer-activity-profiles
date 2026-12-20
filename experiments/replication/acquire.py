@@ -7,7 +7,8 @@ from nir_devprofiles.github_api import (
     GitHubAPIError, classify_commit, collect_commit_records, utc_instant,
 )
 from .config import (
-    ATTEMPTS, CASES, CASE_LIMIT, PAGE_LIMIT, PAGE_SIZE, WINDOWS, encode, read, save, seal, utc_now,
+    ATTEMPTS, CASES, CASE_LIMIT, PAGE_LIMIT, PAGE_SIZE, RECOVERY_CAPTURE, WINDOWS,
+    encode, private_path, read, save, seal, utc_now,
 )
 from .history import inspect_history, sha_digest, tip_record
 
@@ -60,9 +61,10 @@ def collect_window(case, window, pin, client, events, folder):
     return records, error
 
 
-def attempts(case, client, folder, kind, pin=None):
+def attempts(case, client, folder, kind, pin=None, *, prior=0):
     """A fresh v2 collector call resets page, seen SHAs, audit counts and retained rows."""
-    for attempt in range(1, ATTEMPTS + 1):
+    require(0 <= prior < ATTEMPTS, "Invalid prior attempt count")
+    for attempt in range(1, ATTEMPTS + 1 - prior):
         path = folder / f"{kind}-{attempt}"
         path.mkdir()
         events = []
@@ -86,11 +88,11 @@ def attempts(case, client, folder, kind, pin=None):
     return attempt, None
 
 
-def capture_case(case, client, folder, observe, history):
+def capture_case(case, client, folder, observe, history, *, prior_eligibility=0):
     folder.mkdir()
     status = {"repo": case.repo, "repo_id": case.repo_id, "attempts": {}, "start": utc_now()}
     before = client.total
-    n, eligible = attempts(case, client, folder, "eligibility")
+    n, eligible = attempts(case, client, folder, "eligibility", prior=prior_eligibility)
     status["attempts"]["eligibility"] = n
     if eligible is None:
         status["error"] = "Eligibility failed"
@@ -120,20 +122,33 @@ def capture_case(case, client, folder, observe, history):
             if len(retained) < len(WINDOWS):
                 status.setdefault("error", "Incomplete window acquisition")
     status.update(requests=client.total - before, end=utc_now(), exit_code=int("error" in status))
-    require(status["requests"] <= CASE_LIMIT, "Case budget exceeded")
+    require(prior_eligibility + status["requests"] <= CASE_LIMIT, "Case budget exceeded")
     save(folder / "status.json", status)
     return seal(folder)
 
 
-def capture(root, client, observe, history, source, *, synthetic):
+def capture(root, client, observe, history, source, *, synthetic, recovery=None):
     """Write all four cases once. Archive independent evidence even on partial failure."""
-    root.mkdir(parents=True, exist_ok=False)
     require(client.total == 0, "Start with a fresh request ledger")
+    if synthetic:
+        require(recovery is None, "Synthetic capture cannot use a recovery ledger")
+    else:
+        require(root == private_path(RECOVERY_CAPTURE) and recovery is not None
+                and recovery["amendment"] == "E1.0-R1" and recovery["prior_requests"] == len(CASES),
+                "Real capture requires the fixed destination and recovery ledger")
+    root.mkdir(parents=True, exist_ok=False)
     run = {"source": source, "synthetic": synthetic, "start": utc_now(), "cases": {}}
+    if recovery is not None:
+        # Reserve the original requests before sending. Keep the offset even on early exit.
+        save(root / "recovery.json", recovery)
+        run["recovery"] = recovery
+        client.total = recovery["prior_requests"]
+    prior = client.total
     for case in CASES:
-        run["cases"][case.repo] = capture_case(case, client, root / case.name, observe, history)
+        run["cases"][case.repo] = capture_case(
+            case, client, root / case.name, observe, history, prior_eligibility=int(not synthetic))
     failed = any(read(root / c.name / "status.json")["exit_code"] for c in CASES)
-    run.update(requests=client.total, end=utc_now(), exit_code=int(failed))
+    run.update(requests=client.total - prior, end=utc_now(), exit_code=int(failed))
     save(root / "run.json", run)
     save(root / "run.sha256", sha256(encode(run)).hexdigest().encode())
     return run

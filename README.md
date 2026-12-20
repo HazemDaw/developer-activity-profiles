@@ -24,7 +24,11 @@ The student reports that Sergey responded positively and requested quantitative 
 
 The student approved [Extended Empirical Study Protocol E1.0](docs/extended_empirical_study_design.md) at [revision 95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/95b0fe3c269d107026da29501b7c6141444381df). Limited temporal coverage motivated four additional cases, Django, pandas, NumPy and scikit-learn. The plan retains the original windows, W1 fits, paired thresholds and sensitivities. Each new window has a cap of 100 pages of 100 records. The [six-case reporting plan](docs/extended_empirical_study_design.md#six-case-reporting-plan) keeps the original results separate and counts directions and ties only among eligible replications.
 
-The [Stage 6B.2 offline procedure](experiments/replication/README.md) exercises the acquisition, coverage, integrity and replication checks with synthetic inputs. Real tip observation, collection and empirical analysis await separate authorization.
+The [Stage 6B.2 offline procedure](experiments/replication/README.md) exercises the acquisition, coverage, integrity and replication checks with synthetic inputs.
+
+### Stage 6B.3a · Acquisition paused for review
+
+The [authorized collection](experiments/stage6b3/README.md) spent four requests on terminal TLS failures before any tip or window was observed. [Non-study diagnostics](experiments/stage6b3a/README.md) reproduced intermittent issuer verification errors. A checksum-verified CA bundle passed five consecutive collector checks. The [proposed recovery amendment](docs/replication_recovery_r1.md) reserves the four spent requests and requires fresh approval before any new collection. All eight replication windows remain unobserved.
 
 ## Codex onboarding
 
