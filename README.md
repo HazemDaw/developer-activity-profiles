@@ -10,7 +10,7 @@ The student approved [empirical study design v1.0](docs/empirical_study_design.m
 
 Among linked GitHub accounts with recorded commits in two selected public Python repositories, how stable are activity profiles based on the number of recorded dates and commits per recorded date across two consecutive eight-week windows, compared with grouping accounts by commit count alone?
 
-The selected cases are `pallets/flask` and `pytest-dev/pytest`. Each uses two consecutive 56-day UTC windows. The comparison fits both methods on all eligible W1 accounts and applies their frozen rules in W2. The [research questions](docs/research_questions.md) explain what observable activity can establish. The [literature review](docs/literature_review.md) informs the theoretical treatment of expertise and subjective characteristics.
+The original cases are `pallets/flask` and `pytest-dev/pytest`. Each uses two consecutive 56-day UTC windows. The comparison fits both methods on all eligible W1 accounts and applies their frozen rules in W2. The [research questions](docs/research_questions.md) explain what observable activity can establish. The [literature review](docs/literature_review.md) informs the theoretical treatment of expertise and subjective characteristics.
 
 **[Primary results and reproducibility report](experiments/stage5c/README.md).** The frozen two-cluster method showed higher temporal agreement than the volume split among ten returning pytest accounts. The adjusted Rand indices were 0.2941 and −0.1329 respectively, a difference of +0.4270. Both methods met the feasibility rules. Flask had only one eligible W1 account and yielded no usable fit or temporal score.
 
@@ -19,6 +19,12 @@ Independent checks of both pinned Git histories confirmed the [four study window
 **[Stage 6A sensitivity results](experiments/stage6a/README.md).** All ten alternative initializations reproduced the seed-42 groups on the 32 pytest W1 accounts (ARI 1 each). Excluding multi-parent commits reduced pytest returners from ten to nine. Both the filtered and common-returner comparisons fell below the minimum of ten, so robustness of the temporal difference remains unresolved. Flask remained inconclusive.
 
 The student reports that Sergey responded positively and requested quantitative results for review and the presentation. Confirmation of every methodological detail and of the sufficiency of the theoretical discussion remains open.
+
+### Stage 6B.1 · Replication design for review
+
+The limited temporal coverage motivated the student's decision to extend the study. [Extended Empirical Study Protocol E1.0](docs/extended_empirical_study_design.md) proposes four additional cases, Django, pandas, NumPy and scikit-learn. The plan retains the original windows, W1 fits, paired thresholds and sensitivities. It proposes up to 100 pages of 100 records per new window. The [six-case reporting plan](docs/extended_empirical_study_design.md#six-case-reporting-plan) keeps the original results separate and counts directions and ties only among eligible replications.
+
+Only repository eligibility metadata was checked. Collection and empirical analysis await separate authorization. Review the [implementation requirements](docs/extended_empirical_study_design.md#implementation-review-before-collection) before using the larger budget.
 
 ## Codex onboarding
 
