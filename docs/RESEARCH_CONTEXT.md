@@ -1,6 +1,6 @@
 # Research context and decision register for Codex
 
-**Updated 2026-12-18.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
+**Updated 2026-12-20.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
 
 ## 1. Formal academic facts (confirmed by the student)
 
@@ -48,7 +48,11 @@ The project's own Git history documents development. Commit records from externa
 
 The student authorized Stage 5C using the frozen snapshots from [PR #11](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/11). Both complete pinned Git histories agreed with the window audits. The [primary results](../experiments/stage5c/README.md) preserve the unavailable Flask fits and inconclusive temporal comparison. Both methods qualified for pytest with ten paired accounts. Volume ARI was −0.132931, K-Means ARI was 0.294118 and the difference was +0.427048 using unrounded scores.
 
-Report the paired margins and transitions with these scores. The result is descriptive for one small sample. Preserve the original protocol, four private inputs and both cases. No empirical sensitivity analysis has been run. The next step is student and supervisor review of the results and limits before the separately planned secondary analyses.
+Report the paired margins and transitions with these scores. The result is descriptive for one small sample. Preserve the original protocol, four private inputs and both cases.
+
+### Stage 6A · 20 December 2026
+
+The student authorized the [prespecified sensitivity analyses](../experiments/stage6a/README.md). Seeds 0–9 reproduced the pytest W1 partition exactly. Removing multi-parent commits reduced the returning population from ten to nine. Both rules on the common nine also failed the sample gate. Flask remained inconclusive. Keep seed 42 and the original primary estimates. Temporal robustness remains unresolved. Review the small denominators and theoretical coverage with Sergey before finalizing the paper and presentation. Additional cases would require a separately approved study.
 
 ### Collection status · 18 December 2026
 

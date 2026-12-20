@@ -4,7 +4,7 @@
 
 **Research Project** · Submission due **11 January 2027 at 23:59**. The student confirmed three required artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**. The [seven-stage Individual Assignment](docs/research_plan.md) approved by Sergey remains unchanged.
 
-## Study status · 18 December 2026
+## Study status · 20 December 2026
 
 The student approved [empirical study design v1.0](docs/empirical_study_design.md) before study data access. This is the authoritative protocol for two independent retrospective cases. The earlier Industrial Project classification and [industrial checklist](docs/industrial_requirements.md) are historical.
 
@@ -15,6 +15,8 @@ The selected cases are `pallets/flask` and `pytest-dev/pytest`. Each uses two co
 **[Primary results and reproducibility report](experiments/stage5c/README.md).** The frozen two-cluster method showed higher temporal agreement than the volume split among ten returning pytest accounts. The adjusted Rand indices were 0.2941 and −0.1329 respectively, a difference of +0.4270. Both methods met the feasibility rules. Flask had only one eligible W1 account and yielded no usable fit or temporal score.
 
 Independent checks of both pinned Git histories confirmed the [four study windows](experiments/stage5b_v1.json), including the single Flask W1 commit. The same-seed offline runs reproduced both reports byte for byte. Only one case supported comparison, at the exact minimum sample size. These results concern observable activity among returners and cannot establish expertise, productivity or a general advantage for either method.
+
+**[Stage 6A sensitivity results](experiments/stage6a/README.md).** All ten alternative initializations reproduced the seed-42 groups on the 32 pytest W1 accounts (ARI 1 each). Excluding multi-parent commits reduced pytest returners from ten to nine. Both the filtered and common-returner comparisons fell below the minimum of ten, so robustness of the temporal difference remains unresolved. Flask remained inconclusive.
 
 The student reports that Sergey responded positively and requested quantitative results for review and the presentation. Confirmation of every methodological detail and of the sufficiency of the theoretical discussion remains open.
 
@@ -101,7 +103,7 @@ The report keeps group sizes and medians even when a fitted method cannot be sco
 
 Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. A fresh clone can run the synthetic tests. Reproducing the original account tables or the [Stage 5C primary analysis](experiments/stage5c/README.md#implementation-limits-and-reproducibility) requires the local archive. See the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md).
 
-Initialization and merge-exclusion sensitivity checks are specified in [protocol v1.0](docs/empirical_study_design.md#prespecified-secondary-analyses) for separate implementation. The current CLI covers the primary comparison. Keep the approved design and any later amendments distinguishable.
+Follow the [Stage 6A offline replay](experiments/stage6a/README.md#offline-reproduction) for the [prespecified secondary analyses](docs/empirical_study_design.md#prespecified-secondary-analyses). The [aggregate JSON](experiments/stage6a/results.json) includes the primary comparison, seed checks, merge exclusion and common returners. The original snapshots stay private.
 
 ## Repository workflow
 
