@@ -1,0 +1,166 @@
+{
+  "protocol": "E1.0",
+  "source_revision": "28096083cbd2d0d521ed5c1b8267e64b526b9638",
+  "start_utc": "2026-12-20T16:20:29.566046Z",
+  "end_utc": "2026-12-20T16:20:30.084228Z",
+  "acquisition_requests": 4,
+  "cases": {
+    "django/django": {
+      "eligibility": "TLS failure",
+      "requests": 1,
+      "retries": 0,
+      "windows": {
+        "w1": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        },
+        "w2": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        }
+      },
+      "sha_overlap": null,
+      "w1_only": null,
+      "w2_only": null,
+      "returning": null,
+      "returning_percent_w1": null,
+      "returning_percent_w2": null,
+      "sample_feasibility": "unknown"
+    },
+    "pandas-dev/pandas": {
+      "eligibility": "TLS failure",
+      "requests": 1,
+      "retries": 0,
+      "windows": {
+        "w1": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        },
+        "w2": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        }
+      },
+      "sha_overlap": null,
+      "w1_only": null,
+      "w2_only": null,
+      "returning": null,
+      "returning_percent_w1": null,
+      "returning_percent_w2": null,
+      "sample_feasibility": "unknown"
+    },
+    "numpy/numpy": {
+      "eligibility": "TLS failure",
+      "requests": 1,
+      "retries": 0,
+      "windows": {
+        "w1": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        },
+        "w2": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        }
+      },
+      "sha_overlap": null,
+      "w1_only": null,
+      "w2_only": null,
+      "returning": null,
+      "returning_percent_w1": null,
+      "returning_percent_w2": null,
+      "sample_feasibility": "unknown"
+    },
+    "scikit-learn/scikit-learn": {
+      "eligibility": "TLS failure",
+      "requests": 1,
+      "retries": 0,
+      "windows": {
+        "w1": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        },
+        "w2": {
+          "coverage": "not_attempted",
+          "pages": 0,
+          "received": 0,
+          "verified": false,
+          "exclusions": null,
+          "retained": null,
+          "accounts": null,
+          "single": null,
+          "repeat": null,
+          "multi_parent": null
+        }
+      },
+      "sha_overlap": null,
+      "w1_only": null,
+      "w2_only": null,
+      "returning": null,
+      "returning_percent_w1": null,
+      "returning_percent_w2": null,
+      "sample_feasibility": "unknown"
+    }
+  },
+  "archive": {
+    "files": 14,
+    "bytes": 5790,
+    "checksums_verified": 13
+  }
+}
