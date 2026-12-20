@@ -145,6 +145,14 @@
 - **Local checks.** All 109 offline tests passed again after capture. Ran the documented validation twice without loading the model library. Both passes matched the aggregate JSON. Dependency, compilation, 203 relative Markdown link, privacy and whitespace checks passed. Verified 48 existing protocol, plan, experiment, source, test and settings files unchanged against the PR #15 merge.
 - **Next decision.** Stop for student review of the acquisition failure. Stage 6B.4 lacks verified inputs. Keep the failed cases and budget accounting intact. Resolve transport diagnostics and record any approved recovery decision before further study access.
 
+## 2026-12-20 · Stage 6B.3a · TLS diagnostics and recovery preparation
+
+- **Authority and starting point.** Verified [PR #16](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/16) merged at `6909d04d4496522ee5281d247ec3228334e4cc06` and branched `codex/stage-6b3a-tls-recovery` from that clean main. The student authorized diagnostics and preparation only. No replication endpoints, tips, histories or new empirical outcomes were accessed before planning or during this work. No empirical fitting or scoring took place.
+- **Evidence.** [Non-study comparisons](../experiments/stage6b3a/README.md) reproduced intermittent OpenSSL issuer verification failure (code 2) on the Python default path. In six paired processes the Windows-loaded context passed three times and the installed Git CA bundle passed six. The original four terminal failures lack detailed codes. Their exact causes remain unknown.
+- **Changes and live checks.** Added sanitized TLS diagnostics and a fixed, digest-checked Windows trust profile. Five fresh processes running `python -m experiments.replication.tls_check --profile git-windows` returned five consecutive authenticated HTTP 200 responses from the GitHub quota endpoint, with zero retries. Kept TLS and hostname verification enabled. No system settings or certificate stores changed.
+- **Integrity and tests.** Verified all 13 original checks before and after the work. The same 14 files and 5,790 bytes matched the original fingerprint and [published audit](../experiments/stage6b3/README.md). Independently matched the 22 source hashes to the original Git revision. All 121 offline tests passed with `python -m unittest discover -s tests -v`, including 12 new TLS and recovery tests. Compilation, dependency, relative documentation link and whitespace checks passed.
+- **Decision pending.** [Proposed E1.0-R1](replication_recovery_r1.md) would permit one controlled campaign after explicit approval and renewed authorization. Four spent requests leave 1,620 at most, with one final eligibility call per case. The recovery directory has not been created. All eight replication windows remain unobserved. Keep v1.0 and E1.0 frozen and stop for review.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title

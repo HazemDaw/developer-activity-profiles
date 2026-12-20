@@ -2,9 +2,12 @@
 from dataclasses import dataclass
 import errno
 from email.utils import parsedate_to_datetime
+from functools import partial
+from hashlib import sha256
 import http.client
 import json
 import os
+from pathlib import Path
 import socket
 import ssl
 import time
@@ -12,6 +15,53 @@ from urllib.parse import urlsplit
 
 from nir_devprofiles.github_api import API_VERSION, GitHubAPIError
 from .config import REQUEST_LIMIT
+
+
+GIT_CA = Path(r"C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt")
+GIT_CA_SHA256 = "3e68a959493625de324485c7e0314e68688af96b6efdfd80fb7f99e804493459"
+
+
+class TrustConfigurationError(Exception):
+    """Local configuration failure, never a transient network error."""
+
+
+def verified_context(profile):
+    """Select exactly one trust source before connecting. Never retry with another."""
+    if os.environ.get("SSLKEYLOGFILE"):
+        raise TrustConfigurationError("TLS key logging must be unset")
+    if profile == "system":
+        return ssl.create_default_context()
+    if profile != "git-windows" or os.name != "nt":
+        raise TrustConfigurationError("Unsupported TLS profile")
+    try:
+        pem = GIT_CA.read_bytes()
+        if sha256(pem).hexdigest() != GIT_CA_SHA256:
+            raise TrustConfigurationError("Unexpected Git CA bundle digest")
+        # Load the bytes just checked, without merging the Windows CA and ROOT stores.
+        # One descriptive label outside the ASCII PEM blocks contains Unicode.
+        context = ssl.create_default_context(cadata=pem.decode("ascii", "backslashreplace"))
+        if context.cert_store_stats()["x509_ca"] != 150:
+            raise TrustConfigurationError("Incomplete Git CA bundle")
+        return context
+    except (OSError, UnicodeError, ValueError):
+        raise TrustConfigurationError("Git CA bundle unavailable or invalid") from None
+
+
+def tls_details(exc):
+    """Keep only standard types, known OpenSSL symbols and bounded verification codes."""
+    known = (ssl.SSLCertVerificationError, ssl.SSLEOFError, ssl.SSLZeroReturnError,
+             ssl.SSLWantReadError, ssl.SSLWantWriteError)
+    name = next((cls.__name__ for cls in known if isinstance(exc, cls)), "SSLError")
+    details = {"type": name}
+    reason = getattr(exc, "reason", None)
+    # CPython exposes its OpenSSL symbol table. Fail closed on other runtimes.
+    symbols = getattr(getattr(ssl, "_ssl", None), "err_names_to_codes", ())
+    if type(reason) is str and (reason == "CERTIFICATE_VERIFY_FAILED" or reason in symbols):
+        details["reason"] = reason
+    code = getattr(exc, "verify_code", None)
+    if type(code) is int and 0 <= code <= 65535:
+        details["verify_code"] = code
+    return details
 
 
 @dataclass
@@ -22,7 +72,7 @@ class Response:
     limited: bool = False
 
 
-def github_get(url):
+def github_get(url, *, profile="system"):
     """One verified HTTPS request. Never follow redirects or persist headers/body."""
     parts = urlsplit(url)
     if parts.scheme != "https" or parts.netloc != "api.github.com":
@@ -32,7 +82,7 @@ def github_get(url):
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     if token:
         headers["Authorization"] = "Bearer " + token
-    conn = http.client.HTTPSConnection(parts.netloc, timeout=30, context=ssl.create_default_context())
+    conn = http.client.HTTPSConnection(parts.netloc, timeout=30, context=verified_context(profile))
     try:
         conn.request("GET", parts.path + ("?" + parts.query if parts.query else ""), headers=headers)
         response = conn.getresponse()
@@ -51,6 +101,9 @@ def github_get(url):
         return result
     finally:
         conn.close()
+
+
+recovery_get = partial(github_get, profile="git-windows")
 
 
 def number(value):
@@ -101,13 +154,16 @@ class Client:
             if retryable:
                 self.not_before = max(self.not_before, self.clock() + 60)
                 event["not_before"] = self.not_before
-            raise GitHubAPIError(reason)
+            raise GitHubAPIError(reason) from None
 
         try:
             response = self.send(url)
-        except ssl.SSLEOFError:
-            stop("Interrupted connection", True)
-        except ssl.SSLError:
+        except TrustConfigurationError:
+            stop("TLS trust configuration failure")
+        except ssl.SSLError as exc:
+            event["tls"] = tls_details(exc)
+            if isinstance(exc, ssl.SSLEOFError):
+                stop("Interrupted connection", True)
             stop("TLS failure")
         except (ConnectionError, TimeoutError, http.client.IncompleteRead):
             stop("Transient network interruption", True)

@@ -8,9 +8,41 @@ from nir_devprofiles.volume import window_provenance
 
 from .acquire import metadata
 from .config import (
-    ATTEMPTS, CASES, CASE_LIMIT, PAGE_LIMIT, PAGE_SIZE, REQUEST_LIMIT, WINDOWS, read, verify,
+    ATTEMPTS, CASES, CASE_LIMIT, FAILED_CAPTURE, PAGE_LIMIT, PAGE_SIZE, REQUEST_LIMIT, WINDOWS,
+    private_path, read, verify,
 )
 from .history import tip_record
+from .transport import GIT_CA_SHA256
+
+
+def check_recovery(root, run):
+    """Reconcile the cumulative request IDs as well as each new case's local counts."""
+    ledger = run["recovery"]
+    prior = private_path(FAILED_CAPTURE)
+    require(not run["synthetic"] and ledger == read(root / "recovery.json")
+            and ledger["amendment"] == "E1.0-R1" and ledger["prior_requests"] == len(CASES)
+            and ledger["prior_run_sha256"] == sha256((prior / "run.json").read_bytes()).hexdigest()
+            == (prior / "run.sha256").read_text("ascii")
+            and ledger["profile"] == "git-windows" and ledger["ca_sha256"] == GIT_CA_SHA256
+            and len(CASES) + run["requests"] <= REQUEST_LIMIT, "Invalid recovery ledger")
+    total = len(CASES)
+    for case in CASES:
+        folder = root / case.name
+        status = read(folder / "status.json")
+        counts = status["attempts"]
+        require(counts["eligibility"] == 1 and status["requests"] < CASE_LIMIT,
+                "Recovery case budget exceeded")
+        before = total
+        for kind in ("eligibility", *WINDOWS):
+            n = counts.get(kind, 0)
+            require(0 <= n <= ATTEMPTS, "Invalid recovery attempt count")
+            for attempt in range(1, n + 1):
+                receipt = read(folder / f"{kind}-{attempt}" / "attempt.json")
+                for event in receipt["events"]:
+                    total += 1
+                    require(event["request"] == total, "Recovery request sequence differs")
+        require(total - before == status["requests"], "Recovery request count differs")
+    require(total == len(CASES) + run["requests"], "Recovery total differs")
 
 
 def checked_run(root, source, synthetic):
@@ -24,6 +56,9 @@ def checked_run(root, source, synthetic):
         require(run["source"][field] == source[field], "Protocol, code or package mismatch")
     require(utc_instant(run["start"]) <= utc_instant(run["end"])
             and 0 <= run["requests"] <= REQUEST_LIMIT, "Invalid run totals")
+    require(("recovery" in run) == (root / "recovery.json").exists(), "Missing recovery receipt")
+    if "recovery" in run:
+        check_recovery(root, run)
     return run
 
 

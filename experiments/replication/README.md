@@ -33,7 +33,9 @@ All outputs stay in ignored `data/extended-e1/`. The example above writes `fixtu
 
 ## Collection controls for a later authorized stage
 
-The [driver](__main__.py) separates synthetic, capture and replay modes. Real capture requires a clean revision, a fresh destination and an explicit authorization switch. That switch is an operator acknowledgement. It cannot confer permission. Stage 6B.2 did not run live capture. A future acquisition must remain separate from empirical analysis.
+**Update after Stage 6B.3.** The [failed collection](../stage6b3/README.md) spent four eligibility requests. The limits below describe the original full campaign. The current driver reserves those four, requires the [proposed R1 controls](../../docs/replication_recovery_r1.md) and rejects a fresh full-budget run. Follow the [fixed non-study diagnostic](../stage6b3a/README.md#reproduce-the-safe-check) for TLS checks only. Recovery awaits approval.
+
+The [driver](__main__.py) separates synthetic, capture and replay modes. Real capture now requires a clean revision, a fixed unused destination and both explicit authorization switches. These switches record operator acknowledgements. They cannot confer permission. Stage 6B.2 did not run live capture. A future acquisition must remain separate from empirical analysis.
 
 - The [transport](transport.py) uses serial verified HTTPS, no redirect following and a 30-second connection timeout. Optional authentication comes from the local environment. A metadata change, including an unexpected branch, license identifier or project-description change affecting the purpose check, stops the affected acquisition for review.
 - Use 100 rows per page and 100 pages per window. A full page 100 is terminal and possibly truncated. The first pass allows 812 REST requests including eligibility and repository lookups. The hard ceiling is 1,624 across all attempts. The separate Git operations permit one HEAD observation and one history fetch per case, each with a 900-second subprocess timeout. Transfer sizes remain unknown.
