@@ -28,7 +28,13 @@ The [Stage 6B.2 offline procedure](experiments/replication/README.md) exercises 
 
 ### Stage 6B.3b · Replication coverage verified
 
-The [first attempt](experiments/stage6b3/README.md) stopped after four TLS failures. Following [diagnostics](experiments/stage6b3a/README.md), the student approved [E1.0-R1](docs/replication_recovery_r1.md) and authorized one controlled campaign. The [collection and coverage report](experiments/stage6b3b/README.md) verifies all eight windows against independently fetched pinned Git histories. Returning accounts numbered 17 for Django, 13 for pandas, 21 for NumPy and 19 for scikit-learn. All four meet the sample minimum. Fit availability and group-size gates remain untested. Empirical analysis awaits separate authorization.
+The [first attempt](experiments/stage6b3/README.md) stopped after four TLS failures. Following [diagnostics](experiments/stage6b3a/README.md), the student approved [E1.0-R1](docs/replication_recovery_r1.md) and authorized one controlled campaign. The [collection and coverage report](experiments/stage6b3b/README.md) verifies all eight windows against independently fetched pinned Git histories. Returning accounts numbered 17 for Django, 13 for pandas, 21 for NumPy and 19 for scikit-learn. All four met the sample minimum.
+
+### Stage 6B.4 · Offline replication results
+
+The [six-case report](experiments/stage6b4/README.md#six-repository-comparison) keeps the original study separate. Of four replications, three supported both temporal scores. Volume agreement was higher for Django and scikit-learn. K-Means was slightly higher for NumPy, where the direction reversed on common returners. The pandas W1 K-Means group of one failed the minimum of two. No exact ties occurred. The results show mixed directions across projects.
+
+[Numerical tables](experiments/stage6b4/tables.md) · [Aggregate JSON](experiments/stage6b4/results.json) · [Offline reproduction and checks](experiments/stage6b4/reproduction.md)
 
 ## Codex onboarding
 
