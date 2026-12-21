@@ -169,6 +169,11 @@
 - **Offline reproducibility.** `python -m scripts.verify_stage6b3b` matched the aggregate JSON. Separate runs against the original and backup archives produced byte-identical JSON. A second calculation using in-memory SQL confirmed the account and commit statistics. All 124 offline tests passed after adding three synthetic reporting checks.
 - **Stop for review.** Each case meets the sample minimum only. No replication fits, scores or sensitivity analyses were run. Await separate Stage 6B.4 authorization. Preserve the earlier failed campaign and both protocols.
 
+## 2026-12-21 · Stage 6B.4 · Authorization before offline analysis
+
+- The student explicitly authorized the complete [E1.0](extended_empirical_study_design.md) offline experiment on the verified [Stage 6B.3b](../experiments/stage6b3b/README.md) private archive `e1-stage6b3-r1` for Django, pandas, NumPy and scikit-learn. The published counts and coverage are already known. This decision covers the primary comparisons, all three prespecified sensitivities, independent checks and aggregate reporting.
+- Verified [PR #18](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/18) merged into main at `6dc9f49f28d092170dd33063f581788620c398cc`. Created `codex/stage-6b4-empirical-replication` from that tree. Preserve the acquisition source fingerprints, both ledgers and all original results. No additional study access, parameter changes, case expansion or post-hoc testing. Stop after scientific reporting for student review.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title
