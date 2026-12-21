@@ -1,5 +1,9 @@
 # Study data and offline checks
 
+## Stage 6B.3b · Controlled acquisition recovery · 21 December 2026
+
+The [coverage audit and offline instructions](stage6b3b/README.md) and [aggregate JSON](stage6b3b/coverage.json) record eight verified windows. The [four original failures](stage6b3/README.md) and [non-study diagnostics](stage6b3a/README.md) remain separate. The authorized acquisition is complete. Do not restart or run empirical replay without a new decision.
+
 ## Stage 6A · Sensitivity analyses · 20 December 2026
 
 The [comparison and replay instructions](stage6a/README.md) and [aggregate results](stage6a/results.json) cover initialization, merge exclusion and the common returning population. All ten pytest W1 refits matched the primary partition. Nine pytest accounts returned after exclusion, below the temporal minimum. Flask remained inconclusive.
