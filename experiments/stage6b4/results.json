@@ -1,0 +1,3310 @@
+{
+  "cases": {
+    "django/django": {
+      "audits": {
+        "w1": {
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 171,
+            "unlinked_author": 2
+          },
+          "coverage": "complete",
+          "pages_fetched": 2,
+          "received": 173,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        },
+        "w2": {
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 133,
+            "unlinked_author": 3
+          },
+          "coverage": "complete",
+          "pages_fetched": 2,
+          "received": 136,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        }
+      },
+      "common_returners": {
+        "accounts": 17,
+        "lost_from_excluded": 0,
+        "lost_from_primary": 0,
+        "merge_excluded": {
+          "kmeans": {
+            "ari": 0.38128249566724437,
+            "paired_totals": {
+              "w1": [
+                9,
+                8
+              ],
+              "w2": [
+                10,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                1
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.1516845372997886,
+          "volume": {
+            "ari": 0.532967032967033,
+            "paired_totals": {
+              "w1": [
+                4,
+                13
+              ],
+              "w2": [
+                4,
+                13
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                12
+              ]
+            ]
+          }
+        },
+        "primary": {
+          "kmeans": {
+            "ari": 0.38128249566724437,
+            "paired_totals": {
+              "w1": [
+                9,
+                8
+              ],
+              "w2": [
+                10,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                1
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.1516845372997886,
+          "volume": {
+            "ari": 0.532967032967033,
+            "paired_totals": {
+              "w1": [
+                4,
+                13
+              ],
+              "w2": [
+                4,
+                13
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                12
+              ]
+            ]
+          }
+        },
+        "primary_by_merge_excluded": {
+          "kmeans": {
+            "w1": [
+              [
+                9,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "w2": [
+              [
+                10,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ]
+          },
+          "volume": {
+            "w1": [
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "w2": [
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ]
+          }
+        }
+      },
+      "initialization": {
+        "accounts": 54,
+        "ari": {
+          "max": 1,
+          "mean": 1,
+          "min": 1,
+          "population_sd": 0
+        },
+        "planned": 10,
+        "reference_seed": 42,
+        "runs": [
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 0,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 1,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 2,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 3,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 4,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 5,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 6,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 7,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 8,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                42,
+                0
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "seed": 9,
+            "status": "evaluated"
+          }
+        ],
+        "status": "evaluated",
+        "valid": 10
+      },
+      "merge_excluded": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 17,
+          "returning_fraction_w1": 0.3148148148148148,
+          "returning_fraction_w2": 0.3541666666666667,
+          "w1_only": 37,
+          "w2_only": 31
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.385782263102,
+              0.133814058921
+            ],
+            "population_sd": [
+              0.731790765458,
+              0.285403104381
+            ],
+            "standardized_centroids": [
+              [
+                -0.243356829266,
+                -0.46885985775
+              ],
+              [
+                0.851748902432,
+                1.641009502126
+              ]
+            ]
+          }
+        },
+        "retained": {
+          "w1": 171,
+          "w2": 133
+        },
+        "temporal": {
+          "kmeans": {
+            "ari": 0.38128249566724437,
+            "paired_totals": {
+              "w1": [
+                9,
+                8
+              ],
+              "w2": [
+                10,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                1
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.1516845372997886,
+          "volume": {
+            "ari": 0.532967032967033,
+            "paired_totals": {
+              "w1": [
+                4,
+                13
+              ],
+              "w2": [
+                4,
+                13
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                12
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 54,
+          "at_cutoff": 33,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 21,
+              "medians": {
+                "C": 3,
+                "C/D": 1.2727272727272727,
+                "D": 2,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 33,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 42,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 12,
+              "medians": {
+                "C": 3.5,
+                "C/D": 2,
+                "D": 2,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 33,
+          "repeat_commits": 21,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              33,
+              0
+            ],
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 48,
+          "at_cutoff": 29,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 19,
+              "medians": {
+                "C": 2,
+                "C/D": 1.25,
+                "D": 2,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 29,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 38,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 10,
+              "medians": {
+                "C": 4.5,
+                "C/D": 1.8599999999999999,
+                "D": 3.5,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 29,
+          "repeat_commits": 19,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              29,
+              0
+            ],
+            [
+              9,
+              10
+            ]
+          ]
+        }
+      },
+      "primary": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 17,
+          "returning_fraction_w1": 0.3148148148148148,
+          "returning_fraction_w2": 0.3541666666666667,
+          "w1_only": 37,
+          "w2_only": 31
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.385782263102,
+              0.133814058921
+            ],
+            "population_sd": [
+              0.731790765458,
+              0.285403104381
+            ],
+            "standardized_centroids": [
+              [
+                -0.243356829266,
+                -0.46885985775
+              ],
+              [
+                0.851748902432,
+                1.641009502126
+              ]
+            ]
+          }
+        },
+        "retained": {
+          "w1": 171,
+          "w2": 133
+        },
+        "temporal": {
+          "kmeans": {
+            "ari": 0.38128249566724437,
+            "paired_totals": {
+              "w1": [
+                9,
+                8
+              ],
+              "w2": [
+                10,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                1
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.1516845372997886,
+          "volume": {
+            "ari": 0.532967032967033,
+            "paired_totals": {
+              "w1": [
+                4,
+                13
+              ],
+              "w2": [
+                4,
+                13
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                12
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 54,
+          "at_cutoff": 33,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 21,
+              "medians": {
+                "C": 3,
+                "C/D": 1.2727272727272727,
+                "D": 2,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 33,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 42,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 12,
+              "medians": {
+                "C": 3.5,
+                "C/D": 2,
+                "D": 2,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 33,
+          "repeat_commits": 21,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              33,
+              0
+            ],
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 48,
+          "at_cutoff": 29,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 19,
+              "medians": {
+                "C": 2,
+                "C/D": 1.25,
+                "D": 2,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 29,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 38,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 10,
+              "medians": {
+                "C": 4.5,
+                "C/D": 1.8599999999999999,
+                "D": 3.5,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 29,
+          "repeat_commits": 19,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              29,
+              0
+            ],
+            [
+              9,
+              10
+            ]
+          ]
+        }
+      },
+      "status": "evaluated"
+    },
+    "numpy/numpy": {
+      "audits": {
+        "w1": {
+          "counts": {
+            "bot": 32,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 349,
+            "unlinked_author": 4
+          },
+          "coverage": "complete",
+          "pages_fetched": 4,
+          "received": 385,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        },
+        "w2": {
+          "counts": {
+            "bot": 32,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 486,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "pages_fetched": 6,
+          "received": 518,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        }
+      },
+      "common_returners": {
+        "accounts": 19,
+        "lost_from_excluded": 0,
+        "lost_from_primary": 2,
+        "merge_excluded": {
+          "kmeans": {
+            "ari": 0.1856034834671384,
+            "paired_totals": {
+              "w1": [
+                14,
+                5
+              ],
+              "w2": [
+                11,
+                8
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                10,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.4060526480120019,
+          "volume": {
+            "ari": 0.5916561314791403,
+            "paired_totals": {
+              "w1": [
+                4,
+                15
+              ],
+              "w2": [
+                6,
+                13
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                4,
+                0
+              ],
+              [
+                2,
+                13
+              ]
+            ]
+          }
+        },
+        "primary": {
+          "kmeans": {
+            "ari": 0.17901234567901234,
+            "paired_totals": {
+              "w1": [
+                10,
+                9
+              ],
+              "w2": [
+                9,
+                10
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                7,
+                3
+              ],
+              [
+                2,
+                7
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.058615830870252045,
+          "volume": {
+            "ari": 0.23762817654926438,
+            "paired_totals": {
+              "w1": [
+                3,
+                16
+              ],
+              "w2": [
+                5,
+                14
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                13
+              ]
+            ]
+          }
+        },
+        "primary_by_merge_excluded": {
+          "kmeans": {
+            "w1": [
+              [
+                10,
+                0
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "w2": [
+              [
+                9,
+                0
+              ],
+              [
+                2,
+                8
+              ]
+            ]
+          },
+          "volume": {
+            "w1": [
+              [
+                3,
+                0
+              ],
+              [
+                1,
+                15
+              ]
+            ],
+            "w2": [
+              [
+                5,
+                0
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          }
+        }
+      },
+      "initialization": {
+        "accounts": 63,
+        "ari": {
+          "max": 1,
+          "mean": 0.934352332447012,
+          "min": 0.6717616622350598,
+          "population_sd": 0.13129533510597607
+        },
+        "planned": 10,
+        "reference_seed": 42,
+        "runs": [
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 0,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 1,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 2,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 3,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 4,
+            "status": "evaluated"
+          },
+          {
+            "ari": 0.6717616622350598,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "seed": 5,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 6,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 7,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ],
+            "seed": 8,
+            "status": "evaluated"
+          },
+          {
+            "ari": 0.6717616622350598,
+            "primary_by_seed": [
+              [
+                47,
+                0
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "seed": 9,
+            "status": "evaluated"
+          }
+        ],
+        "status": "evaluated",
+        "valid": 10
+      },
+      "merge_excluded": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 19,
+          "returning_fraction_w1": 0.3114754098360656,
+          "returning_fraction_w2": 0.3584905660377358,
+          "w1_only": 42,
+          "w2_only": 34
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.640051064881,
+              0.133799717275
+            ],
+            "population_sd": [
+              0.800009408317,
+              0.285144695473
+            ],
+            "standardized_centroids": [
+              [
+                -0.202045446015,
+                -0.376417614368
+              ],
+              [
+                1.167373688086,
+                2.174857327462
+              ]
+            ]
+          }
+        },
+        "retained": {
+          "w1": 273,
+          "w2": 406
+        },
+        "temporal": {
+          "kmeans": {
+            "ari": 0.1856034834671384,
+            "paired_totals": {
+              "w1": [
+                14,
+                5
+              ],
+              "w2": [
+                11,
+                8
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                10,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.4060526480120019,
+          "volume": {
+            "ari": 0.5916561314791403,
+            "paired_totals": {
+              "w1": [
+                4,
+                15
+              ],
+              "w2": [
+                6,
+                13
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                4,
+                0
+              ],
+              [
+                2,
+                13
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 61,
+          "at_cutoff": 28,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 33,
+              "medians": {
+                "C": 3,
+                "C/D": 1,
+                "D": 2,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 28,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 52,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 9,
+              "medians": {
+                "C": 13,
+                "C/D": 2.1666666666666665,
+                "D": 6,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 2,
+            "C/D": 1,
+            "D": 2,
+            "M": 0
+          },
+          "one_commit": 28,
+          "repeat_commits": 33,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              28,
+              0
+            ],
+            [
+              24,
+              9
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 53,
+          "at_cutoff": 26,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 27,
+              "medians": {
+                "C": 5,
+                "C/D": 1.5,
+                "D": 4,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 26,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 38,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 15,
+              "medians": {
+                "C": 9,
+                "C/D": 2,
+                "D": 4,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 2,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 26,
+          "repeat_commits": 27,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              26,
+              0
+            ],
+            [
+              12,
+              15
+            ]
+          ]
+        }
+      },
+      "primary": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 21,
+          "returning_fraction_w1": 0.3333333333333333,
+          "returning_fraction_w2": 0.3888888888888889,
+          "w1_only": 42,
+          "w2_only": 33
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.683606713932,
+              0.145413252189
+            ],
+            "population_sd": [
+              0.882693973954,
+              0.284193002237
+            ],
+            "standardized_centroids": [
+              [
+                -0.352639227481,
+                -0.511670769669
+              ],
+              [
+                1.035877730725,
+                1.503032885904
+              ]
+            ]
+          }
+        },
+        "retained": {
+          "w1": 349,
+          "w2": 486
+        },
+        "temporal": {
+          "kmeans": {
+            "ari": 0.23705722070844687,
+            "paired_totals": {
+              "w1": [
+                12,
+                9
+              ],
+              "w2": [
+                11,
+                10
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                9,
+                3
+              ],
+              [
+                2,
+                7
+              ]
+            ]
+          },
+          "kmeans_minus_volume": 0.025789615074644057,
+          "volume": {
+            "ari": 0.2112676056338028,
+            "paired_totals": {
+              "w1": [
+                5,
+                16
+              ],
+              "w2": [
+                6,
+                15
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                13
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 63,
+          "at_cutoff": 29,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 34,
+              "medians": {
+                "C": 3,
+                "C/D": 1,
+                "D": 3,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 29,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 47,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 16,
+              "medians": {
+                "C": 8,
+                "C/D": 1.6933333333333334,
+                "D": 4.5,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 2,
+            "C/D": 1,
+            "D": 2,
+            "M": 0
+          },
+          "one_commit": 29,
+          "repeat_commits": 34,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              29,
+              0
+            ],
+            [
+              18,
+              16
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 54,
+          "at_cutoff": 26,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 28,
+              "medians": {
+                "C": 5.5,
+                "C/D": 1.5357142857142856,
+                "D": 4,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 26,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 36,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 18,
+              "medians": {
+                "C": 9.5,
+                "C/D": 2,
+                "D": 4.5,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 2,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 26,
+          "repeat_commits": 28,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              26,
+              0
+            ],
+            [
+              10,
+              18
+            ]
+          ]
+        }
+      },
+      "status": "evaluated"
+    },
+    "pandas-dev/pandas": {
+      "audits": {
+        "w1": {
+          "counts": {
+            "bot": 28,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 377,
+            "unlinked_author": 4
+          },
+          "coverage": "complete",
+          "pages_fetched": 5,
+          "received": 409,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        },
+        "w2": {
+          "counts": {
+            "bot": 29,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 547,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "pages_fetched": 6,
+          "received": 576,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        }
+      },
+      "common_returners": {
+        "accounts": 13,
+        "lost_from_excluded": 0,
+        "lost_from_primary": 0,
+        "merge_excluded": {
+          "kmeans": {
+            "paired_totals": {
+              "w1": [
+                12,
+                1
+              ],
+              "w2": [
+                11,
+                2
+              ]
+            },
+            "reasons": [
+              "w1 group 1 has 1 returners, minimum 2"
+            ],
+            "status": "inconclusive",
+            "transitions": [
+              [
+                11,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "volume": {
+            "ari": 0.07631578947368421,
+            "paired_totals": {
+              "w1": [
+                5,
+                8
+              ],
+              "w2": [
+                5,
+                8
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          }
+        },
+        "primary": {
+          "kmeans": {
+            "paired_totals": {
+              "w1": [
+                12,
+                1
+              ],
+              "w2": [
+                11,
+                2
+              ]
+            },
+            "reasons": [
+              "w1 group 1 has 1 returners, minimum 2"
+            ],
+            "status": "inconclusive",
+            "transitions": [
+              [
+                11,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "volume": {
+            "ari": 0.07631578947368421,
+            "paired_totals": {
+              "w1": [
+                5,
+                8
+              ],
+              "w2": [
+                5,
+                8
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          }
+        },
+        "primary_by_merge_excluded": {
+          "kmeans": {
+            "w1": [
+              [
+                12,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "w2": [
+              [
+                11,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          "volume": {
+            "w1": [
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "w2": [
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          }
+        }
+      },
+      "initialization": {
+        "accounts": 62,
+        "planned": 10,
+        "reference_seed": 42,
+        "runs": [
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 0,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 1,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 2,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 3,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 4,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 5,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 6,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 7,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 8,
+            "status": "inconclusive"
+          },
+          {
+            "primary_by_seed": [
+              [
+                61,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "reasons": [
+              "Reference group 1 has 1 W1 accounts, minimum 2",
+              "Refit group 1 has 1 W1 accounts, minimum 2"
+            ],
+            "seed": 9,
+            "status": "inconclusive"
+          }
+        ],
+        "status": "inconclusive",
+        "valid": 0
+      },
+      "merge_excluded": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 13,
+          "returning_fraction_w1": 0.20967741935483872,
+          "returning_fraction_w2": 0.1780821917808219,
+          "w1_only": 49,
+          "w2_only": 60
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.292978763996,
+              0.08316526149
+            ],
+            "population_sd": [
+              0.726418758158,
+              0.274748846448
+            ],
+            "standardized_centroids": null,
+            "withheld": "Singleton and complementary center"
+          }
+        },
+        "retained": {
+          "w1": 377,
+          "w2": 547
+        },
+        "temporal": {
+          "kmeans": {
+            "paired_totals": {
+              "w1": [
+                12,
+                1
+              ],
+              "w2": [
+                11,
+                2
+              ]
+            },
+            "reasons": [
+              "w1 group 1 has 1 returners, minimum 2"
+            ],
+            "status": "inconclusive",
+            "transitions": [
+              [
+                11,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "volume": {
+            "ari": 0.07631578947368421,
+            "paired_totals": {
+              "w1": [
+                5,
+                8
+              ],
+              "w2": [
+                5,
+                8
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 62,
+          "at_cutoff": 48,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 14,
+              "medians": {
+                "C": 4,
+                "C/D": 1.25,
+                "D": 3.5,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 48,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 61,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 1,
+              "medians": null,
+              "withheld": "Singleton"
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 48,
+          "repeat_commits": 14,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              48,
+              0
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 73,
+          "at_cutoff": 53,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 20,
+              "medians": {
+                "C": 2.5,
+                "C/D": 1,
+                "D": 2,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 53,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 71,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 2,
+              "medians": {
+                "C": 207.5,
+                "C/D": 4.541083916083917,
+                "D": 37,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 53,
+          "repeat_commits": 20,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              53,
+              0
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        }
+      },
+      "primary": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 13,
+          "returning_fraction_w1": 0.20967741935483872,
+          "returning_fraction_w2": 0.1780821917808219,
+          "w1_only": 49,
+          "w2_only": 60
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.292978763996,
+              0.08316526149
+            ],
+            "population_sd": [
+              0.726418758158,
+              0.274748846448
+            ],
+            "standardized_centroids": null,
+            "withheld": "Singleton and complementary center"
+          }
+        },
+        "retained": {
+          "w1": 377,
+          "w2": 547
+        },
+        "temporal": {
+          "kmeans": {
+            "paired_totals": {
+              "w1": [
+                12,
+                1
+              ],
+              "w2": [
+                11,
+                2
+              ]
+            },
+            "reasons": [
+              "w1 group 1 has 1 returners, minimum 2"
+            ],
+            "status": "inconclusive",
+            "transitions": [
+              [
+                11,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "volume": {
+            "ari": 0.07631578947368421,
+            "paired_totals": {
+              "w1": [
+                5,
+                8
+              ],
+              "w2": [
+                5,
+                8
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 62,
+          "at_cutoff": 48,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 14,
+              "medians": {
+                "C": 4,
+                "C/D": 1.25,
+                "D": 3.5,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 48,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 61,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 1,
+              "medians": null,
+              "withheld": "Singleton"
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 48,
+          "repeat_commits": 14,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              48,
+              0
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 73,
+          "at_cutoff": 53,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 20,
+              "medians": {
+                "C": 2.5,
+                "C/D": 1,
+                "D": 2,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 53,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 71,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 2,
+              "medians": {
+                "C": 207.5,
+                "C/D": 4.541083916083917,
+                "D": 37,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 53,
+          "repeat_commits": 20,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              53,
+              0
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        }
+      },
+      "status": "inconclusive"
+    },
+    "scikit-learn/scikit-learn": {
+      "audits": {
+        "w1": {
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 169,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "pages_fetched": 2,
+          "received": 169,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        },
+        "w2": {
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 142,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "pages_fetched": 2,
+          "received": 142,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "verified": true
+        }
+      },
+      "common_returners": {
+        "accounts": 19,
+        "lost_from_excluded": 0,
+        "lost_from_primary": 0,
+        "merge_excluded": {
+          "kmeans": {
+            "ari": 0.29860541427399506,
+            "paired_totals": {
+              "w1": [
+                8,
+                11
+              ],
+              "w2": [
+                12,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                0
+              ],
+              [
+                4,
+                7
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.2902206111856938,
+          "volume": {
+            "ari": 0.5888260254596889,
+            "paired_totals": {
+              "w1": [
+                5,
+                14
+              ],
+              "w2": [
+                5,
+                14
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                4,
+                1
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          }
+        },
+        "primary": {
+          "kmeans": {
+            "ari": 0.29860541427399506,
+            "paired_totals": {
+              "w1": [
+                8,
+                11
+              ],
+              "w2": [
+                12,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                0
+              ],
+              [
+                4,
+                7
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.2902206111856938,
+          "volume": {
+            "ari": 0.5888260254596889,
+            "paired_totals": {
+              "w1": [
+                5,
+                14
+              ],
+              "w2": [
+                5,
+                14
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                4,
+                1
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          }
+        },
+        "primary_by_merge_excluded": {
+          "kmeans": {
+            "w1": [
+              [
+                8,
+                0
+              ],
+              [
+                0,
+                11
+              ]
+            ],
+            "w2": [
+              [
+                12,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ]
+          },
+          "volume": {
+            "w1": [
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                14
+              ]
+            ],
+            "w2": [
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                14
+              ]
+            ]
+          }
+        }
+      },
+      "initialization": {
+        "accounts": 52,
+        "ari": {
+          "max": 1,
+          "mean": 1,
+          "min": 1,
+          "population_sd": 0
+        },
+        "planned": 10,
+        "reference_seed": 42,
+        "runs": [
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 0,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 1,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 2,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 3,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 4,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 5,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 6,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 7,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 8,
+            "status": "evaluated"
+          },
+          {
+            "ari": 1,
+            "primary_by_seed": [
+              [
+                39,
+                0
+              ],
+              [
+                0,
+                13
+              ]
+            ],
+            "seed": 9,
+            "status": "evaluated"
+          }
+        ],
+        "status": "evaluated",
+        "valid": 10
+      },
+      "merge_excluded": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 19,
+          "returning_fraction_w1": 0.36538461538461536,
+          "returning_fraction_w2": 0.4418604651162791,
+          "w1_only": 33,
+          "w2_only": 24
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.560859635438,
+              0.083559056311
+            ],
+            "population_sd": [
+              0.83049642384,
+              0.202130624464
+            ],
+            "standardized_centroids": [
+              [
+                -0.457689522064,
+                -0.413391372693
+              ],
+              [
+                1.373068566191,
+                1.240174118079
+              ]
+            ]
+          }
+        },
+        "retained": {
+          "w1": 169,
+          "w2": 142
+        },
+        "temporal": {
+          "kmeans": {
+            "ari": 0.29860541427399506,
+            "paired_totals": {
+              "w1": [
+                8,
+                11
+              ],
+              "w2": [
+                12,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                0
+              ],
+              [
+                4,
+                7
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.2902206111856938,
+          "volume": {
+            "ari": 0.5888260254596889,
+            "paired_totals": {
+              "w1": [
+                5,
+                14
+              ],
+              "w2": [
+                5,
+                14
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                4,
+                1
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 52,
+          "at_cutoff": 31,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 21,
+              "medians": {
+                "C": 4,
+                "C/D": 1.1,
+                "D": 3,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 31,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 39,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 13,
+              "medians": {
+                "C": 9,
+                "C/D": 1.25,
+                "D": 8,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 31,
+          "repeat_commits": 21,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              31,
+              0
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 43,
+          "at_cutoff": 25,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 18,
+              "medians": {
+                "C": 3.5,
+                "C/D": 1,
+                "D": 3.5,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 25,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 34,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 9,
+              "medians": {
+                "C": 6,
+                "C/D": 1.4545454545454546,
+                "D": 5,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 25,
+          "repeat_commits": 18,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              25,
+              0
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        }
+      },
+      "primary": {
+        "ari_gate": {
+          "min_per_group_per_window": 2,
+          "min_returning": 10
+        },
+        "comparator_status": "available",
+        "coverage": {
+          "returning": 19,
+          "returning_fraction_w1": 0.36538461538461536,
+          "returning_fraction_w2": 0.4418604651162791,
+          "w1_only": 33,
+          "w2_only": 24
+        },
+        "kmeans": {
+          "algorithm": "lloyd",
+          "init": "k-means++",
+          "n_clusters": 2,
+          "n_init": 20,
+          "random_state": 42,
+          "sklearn": "1.7.2",
+          "status": "available",
+          "w1_fit": {
+            "dropped": [],
+            "log_features": [
+              "D",
+              "C/D"
+            ],
+            "means": [
+              0.560859635438,
+              0.083559056311
+            ],
+            "population_sd": [
+              0.83049642384,
+              0.202130624464
+            ],
+            "standardized_centroids": [
+              [
+                -0.457689522064,
+                -0.413391372693
+              ],
+              [
+                1.373068566191,
+                1.240174118079
+              ]
+            ]
+          }
+        },
+        "retained": {
+          "w1": 169,
+          "w2": 142
+        },
+        "temporal": {
+          "kmeans": {
+            "ari": 0.29860541427399506,
+            "paired_totals": {
+              "w1": [
+                8,
+                11
+              ],
+              "w2": [
+                12,
+                7
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                8,
+                0
+              ],
+              [
+                4,
+                7
+              ]
+            ]
+          },
+          "kmeans_minus_volume": -0.2902206111856938,
+          "volume": {
+            "ari": 0.5888260254596889,
+            "paired_totals": {
+              "w1": [
+                5,
+                14
+              ],
+              "w2": [
+                5,
+                14
+              ]
+            },
+            "status": "evaluated",
+            "transitions": [
+              [
+                4,
+                1
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          }
+        },
+        "w1": {
+          "accounts": 52,
+          "at_cutoff": 31,
+          "end_utc": "2026-07-27T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 21,
+              "medians": {
+                "C": 4,
+                "C/D": 1.1,
+                "D": 3,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 31,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 39,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 13,
+              "medians": {
+                "C": 9,
+                "C/D": 1.25,
+                "D": 8,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 31,
+          "repeat_commits": 21,
+          "start_utc": "2026-06-01T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              31,
+              0
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        "w1_cutoff": 1,
+        "w2": {
+          "accounts": 43,
+          "at_cutoff": 25,
+          "end_utc": "2026-09-21T00:00:00Z",
+          "groups": {
+            "above": {
+              "accounts": 18,
+              "medians": {
+                "C": 3.5,
+                "C/D": 1,
+                "D": 3.5,
+                "M": 0
+              }
+            },
+            "at_or_below": {
+              "accounts": 25,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            }
+          },
+          "kmeans_groups": [
+            {
+              "accounts": 34,
+              "medians": {
+                "C": 1,
+                "C/D": 1,
+                "D": 1,
+                "M": 0
+              }
+            },
+            {
+              "accounts": 9,
+              "medians": {
+                "C": 6,
+                "C/D": 1.4545454545454546,
+                "D": 5,
+                "M": 0
+              }
+            }
+          ],
+          "medians": {
+            "C": 1,
+            "C/D": 1,
+            "D": 1,
+            "M": 0
+          },
+          "one_commit": 25,
+          "repeat_commits": 18,
+          "start_utc": "2026-07-27T00:00:00Z",
+          "volume_by_kmeans": [
+            [
+              25,
+              0
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        }
+      },
+      "status": "evaluated"
+    }
+  },
+  "primary_tally": {
+    "eligible": 3,
+    "inconclusive": 1,
+    "kmeans": 1,
+    "planned": 4,
+    "ties": 0,
+    "volume": 2
+  },
+  "protocol": "E1.0",
+  "synthetic": false
+}

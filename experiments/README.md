@@ -1,5 +1,9 @@
 # Study data and offline checks
 
+## Stage 6B.4 · Offline replication · 21 December 2026
+
+The [scientific report](stage6b4/README.md) compares six cases in two distinct study groups. Three of the four replications qualified for both scores. The [tables](stage6b4/tables.md), [public aggregates](stage6b4/results.json) and [verification procedure](stage6b4/reproduction.md) preserve the pandas exclusions and the NumPy direction change. All four offline passes agreed byte for byte.
+
 ## Stage 6B.3b · Controlled acquisition recovery · 21 December 2026
 
 The [coverage audit and offline instructions](stage6b3b/README.md) and [aggregate JSON](stage6b3b/coverage.json) record eight verified windows. The [four original failures](stage6b3/README.md) and [non-study diagnostics](stage6b3a/README.md) remain separate. The authorized acquisition is complete. Do not restart or run empirical replay without a new decision.
