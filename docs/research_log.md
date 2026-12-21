@@ -193,3 +193,7 @@
 - Outcomes (quantitative if real):
 - Limitations and blockers:
 - Next task:
+
+## 2026-12-21 · Research overview for review
+
+Reorganized the [README](../README.md) around the research question, six-case comparison, NumPy sensitivity analysis and reproduction requirements. Checked the 27 distinct local link targets in the revised overview. This documentation change leaves the protocols, private snapshots, published results and analysis code unchanged. The paper draft and presentation remain in preparation.
