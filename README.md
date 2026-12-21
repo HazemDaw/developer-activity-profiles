@@ -1,44 +1,47 @@
-# ITMO НИР: Developer Behavior & Expertise
+# Stability of developer activity profiles on GitHub
 
-**Official assigned topic (unchanged):** «Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».
+**ITMO · Research Project · НИР**
 
-**Research Project** · Submission due **11 January 2027 at 23:59**. The student confirmed three required artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**. The [seven-stage Individual Assignment](docs/research_plan.md) approved by Sergey remains unchanged.
+«Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».
 
-## Study status · 21 December 2026
+## Research question
 
-The student approved [empirical study design v1.0](docs/empirical_study_design.md) before study data access. This is the authoritative protocol for two independent retrospective cases. The earlier Industrial Project classification and [industrial checklist](docs/industrial_requirements.md) are historical.
+Do accounts with similar patterns of commit activity stay grouped together over time? This study compares grouping by commit count alone with K-Means clustering based on two measures, the number of dates with commits and the average number of commits per such date.
 
-Among linked GitHub accounts with recorded commits in two selected public Python repositories, how stable are activity profiles based on the number of recorded dates and commits per recorded date across two consecutive eight-week windows, compared with grouping accounts by commit count alone?
+**Neither method consistently produced more stable groups.** In the four additional repositories, the commit-count baseline had higher agreement in Django and scikit-learn. K-Means had a small advantage in NumPy that reversed when the analysis excluded multi-parent commits. The pandas comparison was inconclusive.
 
-The original cases are `pallets/flask` and `pytest-dev/pytest`. Each uses two consecutive 56-day UTC windows. The comparison fits both methods on all eligible W1 accounts and applies their frozen rules in W2. The [research questions](docs/research_questions.md) explain what observable activity can establish. The [literature review](docs/literature_review.md) informs the theoretical treatment of expertise and subjective characteristics.
+[Scientific report](experiments/stage6b4/README.md) · [Results tables](experiments/stage6b4/tables.md) · [Replication data in aggregate](experiments/stage6b4/results.json) · [Reproduction guide](experiments/stage6b4/reproduction.md)
 
-**[Primary results and reproducibility report](experiments/stage5c/README.md).** The frozen two-cluster method showed higher temporal agreement than the volume split among ten returning pytest accounts. The adjusted Rand indices were 0.2941 and −0.1329 respectively, a difference of +0.4270. Both methods met the feasibility rules. Flask had only one eligible W1 account and yielded no usable fit or temporal score.
+## Results across six repositories
 
-Independent checks of both pinned Git histories confirmed the [four study windows](experiments/stage5b_v1.json), including the single Flask W1 commit. The same-seed offline runs reproduced both reports byte for byte. Only one case supported comparison, at the exact minimum sample size. These results concern observable activity among returners and cannot establish expertise, productivity or a general advantage for either method.
+The analysis retained 2,712 commits. Each row describes one repository. A returning account had at least one retained commit in both periods in that repository. The adjusted Rand index (ARI) measures agreement between the two partitions of returning accounts, adjusted for chance. Higher values indicate greater agreement.
 
-**[Stage 6A sensitivity results](experiments/stage6a/README.md).** All ten alternative initializations reproduced the seed-42 groups on the 32 pytest W1 accounts (ARI 1 each). Excluding multi-parent commits reduced pytest returners from ten to nine. Both the filtered and common-returner comparisons fell below the minimum of ten, so robustness of the temporal difference remains unresolved. Flask remained inconclusive.
+| Study | Repository | Returning accounts | Commit-count ARI | K-Means ARI |
+| --- | --- | ---: | ---: | ---: |
+| Original | Flask | 1 | N/A | N/A |
+| Original | pytest | 10 | −0.133 | 0.294 |
+| Replication | Django | 17 | 0.533 | 0.381 |
+| Replication | pandas | 13 | 0.076 | N/A |
+| Replication | NumPy | 21 | 0.211 | 0.237 |
+| Replication | scikit-learn | 19 | 0.589 | 0.299 |
 
-The student reports that Sergey responded positively and requested quantitative results for review and the presentation. Confirmation of every methodological detail and of the sufficiency of the theoretical discussion remains open.
+Flask had only one eligible account in the first period. In pandas, only one returning account belonged to the smaller first-period K-Means group. Scoring required at least ten returners and at least two in each group in each period.
 
-### Stage 6B.2 · Approved replication design and offline infrastructure
+In NumPy, restricting the original assignments to the 19 accounts that also qualified after excluding multi-parent commits reversed the difference in ARI (K-Means minus baseline) from +0.026 to −0.059. Rebuilding the profiles without those commits changed the difference to −0.406. Both the choice of accounts and the treatment of commits mattered.
 
-The student approved [Extended Empirical Study Protocol E1.0](docs/extended_empirical_study_design.md) at [revision 95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/95b0fe3c269d107026da29501b7c6141444381df). Limited temporal coverage motivated four additional cases, Django, pandas, NumPy and scikit-learn. The plan retains the original windows, W1 fits, paired thresholds and sensitivities. Each new window has a cap of 100 pages of 100 records. The [six-case reporting plan](docs/extended_empirical_study_design.md#six-case-reporting-plan) keeps the original results separate and counts directions and ties only among eligible replications.
+## Design and scope
 
-The [Stage 6B.2 offline procedure](experiments/replication/README.md) exercises the acquisition, coverage, integrity and replication checks with synthetic inputs.
+Each repository has two consecutive 56-day periods in 2026, 1 June through 26 July and 27 July through 20 September, using UTC committer dates. Both methods used all eligible first-period accounts for fitting. The second period used the frozen cutoff, scaling and cluster centers. Only then were returning accounts matched for evaluation.
 
-### Stage 6B.3b · Replication coverage verified
+The groups describe recorded GitHub activity. They cannot establish professional expertise, productivity or subjective characteristics. The [literature review](docs/literature_review.md) and [research questions](docs/research_questions.md) explain the broader scope. The small returning populations and purposive selection of repositories limit generalization.
 
-The [first attempt](experiments/stage6b3/README.md) stopped after four TLS failures. Following [diagnostics](experiments/stage6b3a/README.md), the student approved [E1.0-R1](docs/replication_recovery_r1.md) and authorized one controlled campaign. The [collection and coverage report](experiments/stage6b3b/README.md) verifies all eight windows against independently fetched pinned Git histories. Returning accounts numbered 17 for Django, 13 for pandas, 21 for NumPy and 19 for scikit-learn. All four met the sample minimum.
+- **Original study.** [Protocol v1.0](docs/empirical_study_design.md) was fixed before data collection. See the [coverage audit](experiments/stage5b_v1.json), [primary results](experiments/stage5c/README.md) and [sensitivity analyses](experiments/stage6a/README.md).
+- **Replication.** Limited coverage in the original study motivated the [four additional cases](docs/extended_empirical_study_design.md). The [replication plan](docs/extended_empirical_study_design.md#six-case-reporting-plan) was fixed before examining their outcomes. See the [offline checks](experiments/replication/README.md) and [verified coverage](experiments/stage6b3b/README.md).
+- **Acquisition history.** The [first collection attempt](experiments/stage6b3/README.md) stopped before any study windows were observed. [TLS diagnostics](experiments/stage6b3a/README.md) informed the [recovery amendment](docs/replication_recovery_r1.md).
 
-### Stage 6B.4 · Offline replication results
+## Reproducibility
 
-The [six-case report](experiments/stage6b4/README.md#six-repository-comparison) keeps the original study separate. Of four replications, three supported both temporal scores. Volume agreement was higher for Django and scikit-learn. K-Means was slightly higher for NumPy, where the direction reversed on common returners. The pandas W1 K-Means group of one failed the minimum of two. No exact ties occurred. The results show mixed directions across projects.
-
-[Numerical tables](experiments/stage6b4/tables.md) · [Aggregate JSON](experiments/stage6b4/results.json) · [Offline reproduction and checks](experiments/stage6b4/reproduction.md)
-
-## Codex onboarding
-
-Read the [project context](docs/RESEARCH_CONTEXT.md), [frozen protocol](docs/empirical_study_design.md) and the latest entry in the [research log](docs/research_log.md) when continuing work in this repository.
+The repository includes aggregate results, verification scripts and synthetic examples. Replaying the empirical analysis requires the private snapshots. The synthetic examples below can run without those snapshots.
 
 ## Current code
 
@@ -121,12 +124,11 @@ Use the [offline procedure](experiments/README.md#private-archive-and-offline-re
 
 Follow the [Stage 6A offline replay](experiments/stage6a/README.md#offline-reproduction) for the [prespecified secondary analyses](docs/empirical_study_design.md#prespecified-secondary-analyses). The [aggregate JSON](experiments/stage6a/results.json) includes the primary comparison, seed checks, merge exclusion and common returners. The original snapshots stay private.
 
-## Repository workflow
+## Project documentation
 
-- Make **authentic, incremental changes**. Explain what each commit implements or documents. Do not create commits merely to simulate activity or backdate them.
-- Codex works on a branch, runs tests, and opens reviewable PRs. Ask the student to approve important scientific decisions and the official submission materials.
-- Do not modify the official topic without the supervisor's approval. Record genuine limitations and blockers.
-- Keep analyses reproducible and explain the assumptions and limitations in the Research Paper Draft and Presentation.
+The [individual assignment](docs/research_plan.md) covers seven stages. The research paper draft, presentation and GitHub repository are due on 11 January 2027 at 23:59. The [project context](docs/RESEARCH_CONTEXT.md) and [research log](docs/research_log.md) record the study decisions and items awaiting supervisor confirmation.
+
+Codex assisted with implementation, testing and documentation. The research log records the development workflow and protocol revisions.
 
 ## Sources
 
