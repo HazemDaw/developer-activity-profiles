@@ -197,3 +197,7 @@
 ## 2026-12-21 · Research overview for review
 
 Reorganized the [README](../README.md) around the research question, six-case comparison, NumPy sensitivity analysis and reproduction requirements. Checked the 27 distinct local link targets in the revised overview. This documentation change leaves the protocols, private snapshots, published results and analysis code unchanged. The paper draft and presentation remain in preparation.
+
+## 2026-12-21 · Repository maintenance
+
+Retired the duplicate manual task checklist. [AGENTS.md](../AGENTS.md) remains the entry point for development instructions. No scheduling configuration, study protocol, data or analysis code changed.
