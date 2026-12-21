@@ -153,6 +153,13 @@
 - **Integrity and tests.** Verified all 13 original checks before and after the work. The same 14 files and 5,790 bytes matched the original fingerprint and [published audit](../experiments/stage6b3/README.md). Independently matched the 22 source hashes to the original Git revision. All 121 offline tests passed with `python -m unittest discover -s tests -v`, including 12 new TLS and recovery tests. Compilation, dependency, relative documentation link and whitespace checks passed.
 - **Decision pending.** [Proposed E1.0-R1](replication_recovery_r1.md) would permit one controlled campaign after explicit approval and renewed authorization. Four spent requests leave 1,620 at most, with one final eligibility call per case. The recovery directory has not been created. All eight replication windows remain unobserved. Keep v1.0 and E1.0 frozen and stop for review.
 
+## 2026-12-21 · Stage 6B.3b · Student decision before recovery
+
+- **Approval.** The student explicitly approved [E1.0-R1](replication_recovery_r1.md) as reviewed at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684). Verified [PR #17](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/17) merged into main at `2377bb0851db2824413649eff286b327f0d753e5` with the identical reviewed tree. Created `codex/stage-6b3b-controlled-recovery` from that revision.
+- **Separate collection authorization.** The student authorized one controlled campaign for `django/django`, `pandas-dev/pandas`, `numpy/numpy` and `scikit-learn/scikit-learn`, conditional on every mandatory preflight check passing. Use the reviewed driver once with both acknowledgements and the reserved `e1-stage6b3-r1` destination. Stop on a failed prerequisite or interrupted campaign. No restart or substitution.
+- **Prior access and limits.** Stage 6B.3 recorded four terminal TLS eligibility failures and no tips, pages or window observations. Stage 6B.3a used non-study probes. Those four calls remain charged to the 1,624 ceiling. At most 1,620 additional REST calls remain, 405 per case including one final eligibility call. Preserve both archives and separate verified backups privately.
+- **Scope.** Keep [v1.0](empirical_study_design.md), [E1.0](extended_empirical_study_design.md) and R1 intact. Validate coverage and release only descriptive aggregates. Stop for review before any empirical fitting, scoring or sensitivity analysis. This entry records authorization before any Stage 6B.3b study access.
+
 ## Template for future entries
 
 ### YYYY-MM-DD · Short meaningful title
