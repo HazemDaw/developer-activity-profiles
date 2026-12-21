@@ -4,7 +4,7 @@
 
 **Research Project** · Submission due **11 January 2027 at 23:59**. The student confirmed three required artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**. The [seven-stage Individual Assignment](docs/research_plan.md) approved by Sergey remains unchanged.
 
-## Study status · 20 December 2026
+## Study status · 21 December 2026
 
 The student approved [empirical study design v1.0](docs/empirical_study_design.md) before study data access. This is the authoritative protocol for two independent retrospective cases. The earlier Industrial Project classification and [industrial checklist](docs/industrial_requirements.md) are historical.
 
@@ -26,9 +26,9 @@ The student approved [Extended Empirical Study Protocol E1.0](docs/extended_empi
 
 The [Stage 6B.2 offline procedure](experiments/replication/README.md) exercises the acquisition, coverage, integrity and replication checks with synthetic inputs.
 
-### Stage 6B.3a · Acquisition paused for review
+### Stage 6B.3b · Replication coverage verified
 
-The [authorized collection](experiments/stage6b3/README.md) spent four requests on terminal TLS failures before any tip or window was observed. [Non-study diagnostics](experiments/stage6b3a/README.md) reproduced intermittent issuer verification errors. A checksum-verified CA bundle passed five consecutive collector checks. The [proposed recovery amendment](docs/replication_recovery_r1.md) reserves the four spent requests and requires fresh approval before any new collection. All eight replication windows remain unobserved.
+The [first attempt](experiments/stage6b3/README.md) stopped after four TLS failures. Following [diagnostics](experiments/stage6b3a/README.md), the student approved [E1.0-R1](docs/replication_recovery_r1.md) and authorized one controlled campaign. The [collection and coverage report](experiments/stage6b3b/README.md) verifies all eight windows against independently fetched pinned Git histories. Returning accounts numbered 17 for Django, 13 for pandas, 21 for NumPy and 19 for scikit-learn. All four meet the sample minimum. Fit availability and group-size gates remain untested. Empirical analysis awaits separate authorization.
 
 ## Codex onboarding
 

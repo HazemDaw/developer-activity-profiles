@@ -1,6 +1,6 @@
 # Research context and decision register for Codex
 
-**Updated 2026-12-20.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
+**Updated 2026-12-21.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
 
 ## 1. Formal academic facts (confirmed by the student)
 
@@ -35,6 +35,7 @@
 | 15 December 2026 | Following methodological review with ChatGPT, the student approved [study design v1.0](empirical_study_design.md) before study data access. This decision covers the cases, windows, eligibility, fits, evaluation gates and secondary analyses. |
 | 18 December 2026 | The student authorized real collection and validation under v1.0 and reported positive feedback from Sergey. He requested quantitative results for review and the presentation. See the [student's account](research_log.md). |
 | 20 December 2026 | The student requested the four-case extension, then approved [Protocol E1.0](extended_empirical_study_design.md) at [95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/95b0fe3c269d107026da29501b7c6141444381df). The approved document retains its historical proposal wording. Stage 6B.2 authorizes infrastructure and offline synthetic validation only. |
+| 21 December 2026 | The student approved [E1.0-R1](replication_recovery_r1.md) at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684) and separately authorized one controlled recovery. The [authorization record](research_log.md) precedes acquisition. The campaign is complete. Further acquisition and empirical analysis are outside that authorization. |
 | Pending | The response does not confirm every design choice or establish that the proposed theoretical coverage of expertise and subjective characteristics is sufficient. |
 
 The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline confirmed by the student is 11 January 2027 at 23:59.
@@ -46,6 +47,10 @@ The [primary question](empirical_study_design.md#primary-research-question) conc
 Stage 6B.1 planned a distinct replication in Django, pandas, NumPy and scikit-learn. Preserve v1.0 and its published findings. The [larger cap](extended_empirical_study_design.md#proposed-collection-budget) applies only to the new cases. The [Stage 6B.2 infrastructure](../experiments/replication/README.md) has been tested with synthetic inputs. Separate student authorization is required before observing replication branch tips, collecting study windows or performing empirical analysis.
 
 The project's own Git history documents development. Commit records from external repositories constitute a separate study dataset. Neither synthetic examples nor the collector's public technical fixture supply observations for the two cases.
+
+### Stage 6B.3b · 21 December 2026
+
+The [recovery coverage audit](../experiments/stage6b3b/README.md) verified all eight replication windows. The four original failures remain in the cumulative count of 45 REST calls. Both sealed archives and their local backups are private. Never restart capture. The ten-returner minimum was met in each case. No replication fits or scores exist yet. Wait for student review and separate authorization before Stage 6B.4.
 
 ## 5. Primary experiment · 18 December 2026
 

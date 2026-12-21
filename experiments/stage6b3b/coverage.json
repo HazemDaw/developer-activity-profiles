@@ -1,0 +1,248 @@
+{
+  "amendment": "E1.0-R1",
+  "cases": {
+    "django/django": {
+      "minimum_ten_met": true,
+      "new_requests": 7,
+      "reachable": 35209,
+      "retained_sha_overlap": 0,
+      "returning": 17,
+      "returning_percent_w1": 31.48,
+      "returning_percent_w2": 35.42,
+      "w1_only": 37,
+      "w2_only": 31,
+      "windows": {
+        "w1": {
+          "accounts": 54,
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 171,
+            "unlinked_author": 2
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 173,
+          "multi_parent": 0,
+          "pages_fetched": 2,
+          "received": 173,
+          "repeat": 21,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 33,
+          "verified": true
+        },
+        "w2": {
+          "accounts": 48,
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 133,
+            "unlinked_author": 3
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 136,
+          "multi_parent": 0,
+          "pages_fetched": 2,
+          "received": 136,
+          "repeat": 19,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 29,
+          "verified": true
+        }
+      }
+    },
+    "numpy/numpy": {
+      "minimum_ten_met": true,
+      "new_requests": 13,
+      "reachable": 42794,
+      "retained_sha_overlap": 0,
+      "returning": 21,
+      "returning_percent_w1": 33.33,
+      "returning_percent_w2": 38.89,
+      "w1_only": 42,
+      "w2_only": 33,
+      "windows": {
+        "w1": {
+          "accounts": 63,
+          "counts": {
+            "bot": 32,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 349,
+            "unlinked_author": 4
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 385,
+          "multi_parent": 76,
+          "pages_fetched": 4,
+          "received": 385,
+          "repeat": 34,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 29,
+          "verified": true
+        },
+        "w2": {
+          "accounts": 54,
+          "counts": {
+            "bot": 32,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 486,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 518,
+          "multi_parent": 80,
+          "pages_fetched": 6,
+          "received": 518,
+          "repeat": 28,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 26,
+          "verified": true
+        }
+      }
+    },
+    "pandas-dev/pandas": {
+      "minimum_ten_met": true,
+      "new_requests": 14,
+      "reachable": 40166,
+      "retained_sha_overlap": 0,
+      "returning": 13,
+      "returning_percent_w1": 20.97,
+      "returning_percent_w2": 17.81,
+      "w1_only": 49,
+      "w2_only": 60,
+      "windows": {
+        "w1": {
+          "accounts": 62,
+          "counts": {
+            "bot": 28,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 377,
+            "unlinked_author": 4
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 409,
+          "multi_parent": 0,
+          "pages_fetched": 5,
+          "received": 409,
+          "repeat": 14,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 48,
+          "verified": true
+        },
+        "w2": {
+          "accounts": 73,
+          "counts": {
+            "bot": 29,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 547,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 576,
+          "multi_parent": 0,
+          "pages_fetched": 6,
+          "received": 576,
+          "repeat": 20,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 53,
+          "verified": true
+        }
+      }
+    },
+    "scikit-learn/scikit-learn": {
+      "minimum_ten_met": true,
+      "new_requests": 7,
+      "reachable": 34305,
+      "retained_sha_overlap": 0,
+      "returning": 19,
+      "returning_percent_w1": 36.54,
+      "returning_percent_w2": 44.19,
+      "w1_only": 33,
+      "w2_only": 24,
+      "windows": {
+        "w1": {
+          "accounts": 52,
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 169,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 169,
+          "multi_parent": 0,
+          "pages_fetched": 2,
+          "received": 169,
+          "repeat": 21,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 31,
+          "verified": true
+        },
+        "w2": {
+          "accounts": 43,
+          "counts": {
+            "bot": 0,
+            "duplicate": 0,
+            "invalid_date": 0,
+            "invalid_record": 0,
+            "missing_sha": 0,
+            "out_of_window": 0,
+            "retained": 142,
+            "unlinked_author": 0
+          },
+          "coverage": "complete",
+          "git_pre_exclusion": 142,
+          "multi_parent": 0,
+          "pages_fetched": 2,
+          "received": 142,
+          "repeat": 18,
+          "retained_missing_author_date": 0,
+          "retained_unknown_type": 0,
+          "single": 25,
+          "verified": true
+        }
+      }
+    }
+  },
+  "cumulative_requests": 45,
+  "end_utc": "2026-12-21T13:36:19.772328Z",
+  "new_requests": 41,
+  "previous_requests": 4,
+  "protocol": "E1.0",
+  "source_revision": "7e1c7dc5566a0b5402127bc60b292b4903baf69d",
+  "start_utc": "2026-12-21T13:35:18.117578Z"
+}
