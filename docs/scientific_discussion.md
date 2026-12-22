@@ -136,3 +136,11 @@ Professional software behavior includes implementation, review, coordination, ma
 Self-assessment concerns a person's judgment about their capability. Task performance, peer recognition, project responsibility and years of experience have distinct sources of error. Disagreement between these measures would itself require investigation. Validating labels derived from commit volume against those same counts would be circular. Even highly persistent assignments supply no evidence of competence, seniority, productivity or a subjective trait.
 
 The defensible contribution is an account of **when a comparison can be made and why its direction can change** under a fixed design. The [next proposed study](future_research.md) asks whether that pattern persists across non-overlapping calendar intervals within the same projects. Shared contributors and practices may still induce dependence.
+
+## Supplementary evidence after Stage 6C
+
+The student subsequently authorized [S1.0](supplementary_component_protocol.md), a post-hoc component comparison. The [Stage 6D report](../experiments/stage6d/README.md) retains the original two methods and adds K-Means on standardized log commit volume. This intermediate rule helps distinguish a change in the count boundary from a change in feature representation.
+
+On the original returners, the two-coordinate profile exceeded log-volume clustering by 0.443782 in Django and 0.094900 in NumPy. The two methods tied in pytest and the profile was lower by 0.701395 in scikit-learn. The NumPy representation contrast remained positive on the common sample under both inclusion rules, even as the earlier profile-versus-threshold contrast reversed. In pandas the log-volume method had a diagonal 7/6 paired table but the two-coordinate method still failed its W1 group minimum. Flask remained unavailable.
+
+These contrasts qualify the interpretation of the original evidence without changing its results. The alternative rule can reproduce the pytest advantage over the threshold using volume alone. The comparison with the same clustering settings provides no consistent direction across the evaluable cases. A different distance geometry, estimated boundaries and selection into the returning population remain relevant. No inference about proficiency or a causal role for either coordinate follows.

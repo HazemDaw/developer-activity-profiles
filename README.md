@@ -39,6 +39,10 @@ The groups describe recorded GitHub activity. They cannot establish professional
 - **Replication.** Limited coverage in the original study motivated the [four additional cases](docs/extended_empirical_study_design.md). The [replication plan](docs/extended_empirical_study_design.md#six-case-reporting-plan) was fixed before examining their outcomes. See the [offline checks](experiments/replication/README.md) and [verified coverage](experiments/stage6b3b/README.md).
 - **Acquisition history.** The [first collection attempt](experiments/stage6b3/README.md) stopped before any study windows were observed. [TLS diagnostics](experiments/stage6b3a/README.md) informed the [recovery amendment](docs/replication_recovery_r1.md).
 
+## Supplementary component comparison
+
+[Stage 6D](experiments/stage6d/README.md) adds a post-hoc log-volume K-Means control. The original two-coordinate profile had higher agreement in Django and NumPy, equal agreement in pytest and lower agreement in scikit-learn relative to that control. Flask and pandas could not support this particular comparison. See the [separate protocol](docs/supplementary_component_protocol.md), [complete tables](experiments/stage6d/tables.md) and [clone-only arithmetic check](experiments/stage6d/reproduction.md#what-can-be-checked-with-a-clone). The original results and replication tally are unchanged.
+
 ## Reproducibility
 
 The repository includes aggregate results, verification scripts and synthetic examples. Replaying the empirical analysis requires the private snapshots. The synthetic examples below can run without those snapshots.
