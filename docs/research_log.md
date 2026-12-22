@@ -227,3 +227,14 @@ The [protocol commit](https://github.com/HazemDaw/itmo-nir-developer-profiles/co
 - No new collection, contributor-level publication or visibility change occurred. The [report](../experiments/stage6d/README.md) and [assessment update](assessment_gap_analysis.md) preserve the exploratory interpretation. Independent empirical reproduction still requires protected inputs.
 
 Stop at Stage 6D for review. Discuss the scientific scope and controlled verification route with Sergey. Further experiments and disclosure decisions require separate authorization.
+
+## 2026-12-22 · Stage 6E · Independent reproducibility and release review
+
+Verified the [PR #23 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/23) at `b96ee69`. The student authorized a reproducibility and public-readiness audit, an offline reconstruction workflow with synthetic tests and private derived-data validation. The empirical phase remains complete. No new study acquisition, scientific comparison, history rewrite, change of visibility or release of account data was authorized or performed.
+
+- [Implementation](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/469f4d6607dc93286c062a7389891733932a8cf7) reconciles the recorded repository pins and frozen source fingerprints. The [reviewer guide](reproducibility.md) identifies every historical archive dependency and distinguishes numerical verification, private replay and independent reconstruction.
+- The [in-memory feasibility check](derived_dataset_feasibility.md) matched the existing calculations on all six cases. Original inputs and the prior and recovery archives passed integrity checks before and after validation. The process did not save derived records or keys. Pseudonymization leaves linkage risks.
+- A new Windows clone containing no historical data passed installation, `python -m pip check`, all 159 tests, `python -m scripts.reconstruct check`, `python -m scripts.reconstruct demo` and the standalone Stage 6D verifier. The six synthetic cases include incomplete eligibility. The arithmetic audit verified 47 eligible temporal entries and 90 eligible seed entries across the existing reports. These include repeated populations.
+- The [release audit](public_release_checklist.md) covered the baseline tracked files, branches, reachable blobs, messages and metadata. Current documentation removes obsolete contacts and private planning details. Historical copies remain. The [assessment update](assessment_gap_analysis.md) records the current ITMO disclosure and independent verification questions.
+
+Stop for review. The [live validation proposal](reconstruction_validation_plan.md) requires separate authorization. Resolve independent review, AI disclosure, rights and historical exposure before considering a public release.

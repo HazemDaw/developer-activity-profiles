@@ -37,9 +37,10 @@
 | 18 December 2026 | The student authorized real collection and validation under v1.0 and reported positive feedback from Sergey. He requested quantitative results for review and the presentation. See the [student's account](research_log.md). |
 | 20 December 2026 | The student requested the four-case extension, then approved [Protocol E1.0](extended_empirical_study_design.md) at [95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/95b0fe3c269d107026da29501b7c6141444381df). The approved document retains its historical proposal wording. Stage 6B.2 authorizes infrastructure and offline synthetic validation only. |
 | 21 December 2026 | The student approved [E1.0-R1](replication_recovery_r1.md) at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684) and separately authorized one controlled recovery. The [authorization record](research_log.md) precedes acquisition. The campaign is complete. Further acquisition and empirical analysis are outside that authorization. |
-| 21 December 2026 · Stage 6B.4 | The student separately authorized offline E1.0 replication, sensitivities and reporting on the verified recovery archive. The [results](../experiments/stage6b4/README.md) await scientific review. |
+| 21 December 2026 · Stage 6B.4 | The student separately authorized offline E1.0 replication, sensitivities and reporting on the verified recovery archive. The [results](../experiments/stage6b4/README.md) informed the later scientific discussion. |
 | 22 December 2026 · Stage 6C | The student relayed preliminary support from Sergey for an exploratory first investigation and his request for deeper analysis and a promising next step. The [discussion](scientific_discussion.md), [validity review](threats_to_validity.md) and [future directions](future_research.md) respond to that request. |
 | 22 December 2026 · Stage 6D | The student authorized one post-hoc offline component comparison on the existing six cases. [S1.0](supplementary_component_protocol.md) was committed before the new fits. The [supplementary results](../experiments/stage6d/README.md) are separate from v1.0 and E1.0. |
+| 22 December 2026 · Stage 6E | The student authorized the reproducibility and publication audit, synthetic reconstruction tests and a private feasibility check of the existing calculations. [Reviewer guide](reproducibility.md) and [release decisions](public_release_checklist.md). No live reconstruction or public release was authorized. |
 | Pending | Confirmation of the narrowed scope, theoretical coverage of expertise and subjective characteristics, and an acceptable independent reproduction route. No further experiment, dataset release or visibility change is authorized. |
 
 The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline confirmed by the student is 11 January 2027 at 23:59.
@@ -90,7 +91,7 @@ The completion statements and setup instructions below describe what was known o
 
 **Not yet completed/verified:** remote `HazemDaw/itmo-nir-developer-profiles` repository, initial Git commit, selected dataset or live API collection, research literature review, empirical baseline, model/profile experiments, validation, industry reviewer, technical report, and presentation. The starter does **not** constitute a finished experiment or a semester-long commit history. A file in this ZIP must not be misrepresented as a GitHub commit.
 
-**Current owner context:** the student wants to delegate *bounded, reviewable coding tasks* to Codex while retaining control of scientific decisions. Practical feasibility and defensibility by 11 January 2027 take priority over ambitious scope.
+**Scientific responsibility.** The student retained scientific decisions and delegated bounded implementation and review tasks to Codex.
 
 **Next steps recorded on 22 November:** create the remote repository; authenticate GitHub CLI on the user's machine if required; perform truthful first commit after tests; contact Sergey to confirm industrial use case and reviewer; choose sample and minimum baseline; start real incremental development.
 
@@ -100,13 +101,12 @@ The completion statements and setup instructions below describe what was known o
 - **ChatGPT research project:** explanations, plan, methodology, papers, experiment design, result interpretation, and report drafting.
 - **Codex:** implementation, real tests, reproducibility, meaningful commits, reviewable PRs. It cannot assume it automatically sees the ChatGPT research project's chat history.
 - **GitHub:** authoritative source of code, authentic commits, branches, PRs and CI checks.
-- **Notion:** earlier project notes.
 
 **Commit policy:** commit real verified increments only; never fabricate commit history or backdate. Test first and work on a branch for subsequent changes.
 
 ## 7. Scope of the repository
 
-Keep the registered assignment and its approved research scope separate from other work.
+Keep unrelated research collaborations and personal planning records outside this project. The registered assignment, original studies and separately documented supplement define the scope.
 
 ## 8. Assessment sources and project notes
 
@@ -114,6 +114,5 @@ The [university requirements](https://docs.google.com/document/d/1CRtewQmD6t4W-J
 
 - Industry review template: https://docs.google.com/document/d/12tEaJ2NDj3OHqitxXPnE99OIz9yLAVBq/edit
 - Industrial slides template: https://docs.google.com/presentation/d/1L1gKf6V96eXrpdG1wL2tztWXA9wdmVCP/edit
-- Notion project hub (private).
 
 Record future confirmations with their source and date. Keep the approved assignment, student decisions and supervisor responses separate.
