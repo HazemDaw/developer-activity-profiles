@@ -126,6 +126,10 @@ Follow the [Stage 6A offline replay](experiments/stage6a/README.md#offline-repro
 
 ## Project documentation
 
+The [scientific discussion](docs/scientific_discussion.md) explains the six transition tables and the limits of interpreting activity as professional behavior. See [threats to validity](docs/threats_to_validity.md) and [ranked future directions](docs/future_research.md) for what remains uncertain and how a longer study could address it.
+
+The [5A assessment review](docs/assessment_gap_analysis.md) applies ITMO's Scientific Project and general criteria. Independent empirical replay and the public repository requirement remain open. No account-level dataset is approved for release.
+
 The [individual assignment](docs/research_plan.md) covers seven stages. The research paper draft, presentation and GitHub repository are due on 11 January 2027 at 23:59. The [project context](docs/RESEARCH_CONTEXT.md) and [research log](docs/research_log.md) record the study decisions and items awaiting supervisor confirmation.
 
 Codex assisted with implementation, testing and documentation. The research log records the development workflow and protocol revisions.

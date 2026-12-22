@@ -4,7 +4,7 @@
 
 ## Original Industrial Project checklist
 
-Source: [official ITMO requirements](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit).
+Only the Industrial Project checklist is superseded. The same [official ITMO document](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.bqdlf4d5yy8f) contains the applicable Scientific Project and general assessment criteria. See the [current gap analysis](assessment_gap_analysis.md).
 
 **Final artifact deadline:** 11 January 2027 at 23:59 (timezone was not specified in the student's announcement).
 
