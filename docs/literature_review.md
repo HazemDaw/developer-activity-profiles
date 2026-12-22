@@ -1,6 +1,6 @@
 # Literature review and analysis of existing approaches
 
-Stage 2 of the [approved Individual Assignment](research_plan.md) asks for a review of existing approaches. The six studies below inform the [student-approved empirical design](empirical_study_design.md) within the official topic. Their findings belong to their respective samples.
+Stage 2 of the [approved Individual Assignment](research_plan.md) asks for a review of existing approaches. The original six studies inform the [student-approved empirical design](empirical_study_design.md) within the official topic. Their findings belong to their respective samples. The [Stage 6C supplement](#stage-6c-supplement-and-coverage-assessment) separates subsequent interpretation from the evidence available at design time.
 
 ## How the papers were selected
 
@@ -57,3 +57,57 @@ Jiayun Zhang, Qingyuan Gong, Yang Chen, Yu Xiao, Xin Wang and Aaron Yi Ding. IET
 ## Implications for the Research Project
 
 A count can establish that an account appears repeatedly. Counting distinct UTC dates further distinguishes eight commits on one date from one commit on each of eight dates, regardless of the gaps between those dates. The study asks how consistently each grouping describes returning accounts across windows. Joblin et al. and Montandon et al. illustrate the independent evidence needed to interpret a role or domain-specific expertise. The [research question and comparison](research_questions.md) and [sampling protocol](data_sampling_protocol.md) explain how the study uses these distinctions. Expertise and subjective characteristics are reserved for literature-based and theoretical discussion. Supervisor confirmation of the sufficiency of this approach is pending.
+
+## Stage 6C supplement and coverage assessment
+
+The original six papers provide a basis for studying incomplete platform traces, time patterns and the distinction between project roles and expertise. They leave three questions open. What does agreement between partitions establish? What might a short commit window omit? What would count as an independent assessment of skill? The targeted supplement below addresses those questions. These are interpretive sources identified **after** the results were known. They did not determine the fitted methods, thresholds or hypotheses.
+
+On 22 December 2026 the search combined terms for partition comparison and chance correction, K-Means initialization, GitHub inactivity and return, modern code review and programming skill measurement. The additions are peer-reviewed journal or conference papers checked against publisher records, published papers or author-institution records. Scope is limited to the evidence available in the linked sources. A further targeted search combined GitHub contributor roles, temporal stability, transitions and clustering. It identified a longitudinal study directly relevant to the novelty claim. The review remains selective.
+
+### 7. Comparing partitions
+
+Lawrence Hubert and Phipps Arabie (1985). *Journal of Classification* 2, 193–218. [Publisher and abstract](https://link.springer.com/article/10.1007/BF01908075) · [DOI](https://doi.org/10.1007/BF01908075)
+
+The paper examines chance correction for partition correspondence and how pairwise relations encode partitions. It supplies the methodological basis for interpreting adjusted agreement on a fixed set of accounts. Such correspondence does not validate the substantive meaning of the groups. Only the publisher's record and abstract were used here.
+
+### 8. The Impact of Random Models on Clustering Similarity
+
+Alexander J. Gates and Yong-Yeol Ahn (2017). *Journal of Machine Learning Research* 18(87), 1–28. [Journal record and article](https://jmlr.org/papers/v18/17-039.html)
+
+The authors derived chance corrections for alternative clustering ensembles and examined synthetic and applied examples. The choice of chance model can affect rankings. Their distinction between fixed group sizes and a fixed number of groups motivates reporting the observed margins alongside the frozen ARI. Their experiments do not establish which reference distribution describes repository activity.
+
+### 9. How the initialization affects the stability of the k-means algorithm
+
+Sébastien Bubeck, Marina Meilă and Ulrike von Luxburg (2012). *ESAIM: Probability and Statistics* 16, 436–452. [DOI](https://doi.org/10.1051/ps/2012013) · [Published paper](https://www.tml.cs.uni-tuebingen.de/team/luxburg/publications/BubeckMeilaLuxburg12.pdf)
+
+The authors analyze how different starting points of Lloyd's algorithm can converge to the same or different local optima. Their theoretical treatment concerns the partition reached by an algorithm on given data. It motivates checking W1 refits separately from changes in activity over time. Seed agreement alone cannot establish that the chosen number of clusters reflects underlying professional categories.
+
+### 10. Will you come back to contribute? Investigating the inactivity of OSS core developers in GitHub
+
+Fabio Calefato, Marco Aurélio Gerosa, Giuseppe Iaffaldano, Filippo Lanubile and Igor Steinmacher (2022). *Empirical Software Engineering* 27, article 76. [Publisher, full text](https://link.springer.com/article/10.1007/s10664-021-10012-6) · [DOI](https://doi.org/10.1007/s10664-021-10012-6)
+
+The authors studied contribution rhythms in 18 open-source organizations and sought feedback on inferred breaks and transitions. Their model distinguishes interruptions and periods of non-coding participation. This motivates repeated observations and caution about interpreting absence. The selected core developers differ from the present population, which includes every eligible single-commit account. Their transition rates cannot be transferred here.
+
+### 11. Expectations, Outcomes, and Challenges of Modern Code Review
+
+Alberto Bacchelli and Christian Bird (2013). *35th International Conference on Software Engineering*, 712–721. [DOI](https://doi.org/10.1109/ICSE.2013.6606617) · [Published paper](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ICSE202013-codereview.pdf) · [Institutional record](https://research.tudelft.nl/en/publications/expectations-outcomes-and-challenges-of-modern-code-review/)
+
+Observations, interviews, surveys and analysis of review comments at Microsoft identified exchange of knowledge, team awareness and discussion of alternative solutions alongside defect finding. This makes review a plausible additional dimension of observable work. A review count cannot identify those outcomes, and the organizational context differs from the selected projects.
+
+### 12. Construction and Validation of an Instrument for Measuring Programming Skill
+
+Gunnar R. Bergersen, Dag I. K. Sjøberg and Tore Dybå (2014). *IEEE Transactions on Software Engineering* 40(12), 1163–1184. [DOI](https://doi.org/10.1109/TSE.2014.2348997) · [SINTEF publication record and abstract](https://www.sintef.no/en/publications/publication/0198cc53f0be-b1d3292c-ae80-4c6d-afbc-661be60f1f04/)
+
+Using performance by 65 professionals on 19 Java tasks, the authors developed a Rasch-based skill instrument and examined its measurement properties. This illustrates how task performance can supply evidence independent of repository traces. Transfer to Python maintenance, review or broader professional expertise would require a separate validation argument. The study does not supply cut points for our accounts.
+
+### 13. Activity-Based Analysis of Open Source Software Contributors: Roles and Dynamics
+
+Jinghui Cheng and Jin L. C. Guo (2019). *12th IEEE/ACM International Workshop on Cooperative and Human Aspects of Software Engineering (CHASE)*, 11–18. [DOI](https://doi.org/10.1109/CHASE.2019.00011) · [Institutional record](https://publications.polymtl.ca/44142/) · [Workshop program and review procedure](https://www.chaseresearch.org/workshops/chase-2019) · [Authors' manuscript](https://arxiv.org/pdf/1903.05277)
+
+Cheng and Guo examined how contributors' roles varied across 12 quarters in 29 GitHub projects. They used 19 measures spanning commits, issues and pull requests, then applied factor analysis and agglomerative clustering with Ward's method. They identified six activity dimensions and distinguished four active roles and five supporting roles. This is a direct precedent for studying role dynamics. Its richer event channels and descriptive hierarchy address a different target from assigning later observations with a frozen two-group rule. The reported roles supply no independent skill labels or matched ARI benchmark.
+
+## What remains unresolved
+
+Joblin et al. discuss percentile rules for contribution counts in their [related work](https://homepages.dcc.ufmg.br/~figueiredo/disciplinas/papers/icse17joblin.pdf#page=2). Their [temporal analysis](https://homepages.dcc.ufmg.br/~figueiredo/disciplinas/papers/icse17joblin.pdf#page=4) estimates role transitions using network degree and includes inactivity. Our balanced W1 split belongs to the count-based family but uses a different rule and conditions on return. Cheng and Guo also establish that studying change in contributor groupings has prior art. Claes et al. and Zhang et al. model rhythms with other features and eligibility policies. Calefato et al. study inactivity states. None of those results provides a directly comparable temporal ARI under our frozen conditions. This review establishes neither worldwide novelty nor exhaustive coverage of contemporary methods. A focused search for same-task longitudinal baselines and an explicit comparability screen remain priorities before a publication claim.
+
+Baltes and Diehl, Montandon et al. and Bergersen et al. together distinguish perceived expertise, platform evidence and demonstrated task performance. The present study has no validated instrument for subjective traits or independent expertise levels. Further work on questionnaire validity and task-specific assessment is necessary before collecting either. See the [interpretation](scientific_discussion.md), [validity analysis](threats_to_validity.md) and [assessment gaps](assessment_gap_analysis.md).

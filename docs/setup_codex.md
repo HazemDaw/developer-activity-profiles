@@ -1,6 +1,6 @@
 # Archived starter setup · Superseded
 
-The repository already exists. The setup and scheduling suggestions below are historical and provide no current authorization. Continue the **Research Project** from [AGENTS.md](../AGENTS.md) and the [decision register](RESEARCH_CONTEXT.md). Use [the manual checklist](../CODEX_DAILY_TASK.md) for an authorized task.
+The repository already exists. The setup and scheduling suggestions below are historical and provide no current authorization. Continue the **Research Project** from [AGENTS.md](../AGENTS.md) and the [decision register](RESEARCH_CONTEXT.md). The duplicate manual checklist has been retired.
 
 ## Original instructions for publishing the starter
 
@@ -32,6 +32,6 @@ Do not change the official project title, invent empirical results, or create co
 
 ## After the repository exists
 
-Open `CODEX_DAILY_TASK.md` and use its content when configuring a recurring Codex task if your account/app supports it. Start it only after confirming the working folder/cloud environment, GitHub write permissions, and branch/PR approval policy. Prefer a human-reviewed PR rather than an automatic merge.
+The former scheduling instructions referenced the retired checklist. See the [maintenance record](research_log.md) for the change.
 
 A daily task does not guarantee a daily commit. It should log legitimate work or blockers and never create artificial activity.
