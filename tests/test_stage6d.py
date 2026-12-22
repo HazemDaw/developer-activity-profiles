@@ -1,5 +1,6 @@
 """Stage 6D regression tests. No archive or network access."""
 from copy import deepcopy
+from collections import Counter
 from fractions import Fraction
 import json
 from math import log
@@ -14,7 +15,7 @@ from experiments.replication.analysis import verified_agreement
 from experiments.stage6a.sensitivity import Run
 from nir_devprofiles.stability import FrozenKMeans
 from scripts import component_comparison as cc
-from scripts import stage6d
+from scripts import stage6d, verify_stage6d
 
 
 def commits(counts, month):
@@ -170,6 +171,30 @@ class ComponentTests(unittest.TestCase):
         with patch.object(cc, "verified_agreement", return_value=bad):
             with self.assertRaisesRegex(ValueError, "ARI differs"):
                 cc.compare(run, run.returning)
+
+
+class AggregateAuditTests(unittest.TestCase):
+    def test_pair_enumeration_is_label_invariant_and_gated(self):
+        pair_score = verify_stage6d.pair_score
+        self.assertEqual(pair_score([[0, 5], [5, 0]], 10), 1)
+        self.assertLess(pair_score([[3, 2], [2, 3]], 10), 0)
+        self.assertIsNone(pair_score([[1, 0], [1, 8]], 10))
+        self.assertIsNone(pair_score([[4, 0], [0, 5]], 9))
+        with self.assertRaisesRegex(ValueError, "Invalid binary"):
+            pair_score([[4, 0], [0, 5]], 10)
+
+    def test_rejects_tampered_contrast_and_seed_summary(self):
+        case, reference = run_case(fixture())
+        t = case["primary"]["temporal"]
+        old = reference["primary"]["temporal"]
+        verify_stage6d.validate_temporal(t, old, 10, Counter())
+        verify_stage6d.validate_seeds(case, Counter())
+        t["differences"]["C-B"]["exact"] = "1"
+        with self.assertRaisesRegex(ValueError, "contrast"):
+            verify_stage6d.validate_temporal(t, old, 10, Counter())
+        case["initialization_B"]["ari"]["mean"] = 0.1
+        with self.assertRaisesRegex(ValueError, "Seed summary"):
+            verify_stage6d.validate_seeds(case, Counter())
 
 
 class ReplayTests(unittest.TestCase):
