@@ -45,53 +45,27 @@ The groups describe recorded GitHub activity. They cannot establish professional
 
 ## Reproducibility
 
-The repository includes aggregate results, verification scripts and synthetic examples. Replaying the empirical analysis requires the private snapshots. The synthetic examples below can run without those snapshots.
-
-## Current code
-
-- A bounded GitHub REST collector for one public repository, pinned branch-tip SHA and half-open UTC committer-date window.
-- Per-account features for a complete window: commit count (C), distinct UTC committer dates (D), commits per recorded date (C/D) and multi-parent commit count (M).
-- An offline unit test suite and GitHub Actions workflow.
-- A per-repository comparison of two W1 fits with guarded temporal adjusted Rand indices (ARI).
-
-### Requirements
-
-Use Python 3.11 (CI) or 3.12 in a fresh virtual environment. From the repository root, install the [pinned dependencies](pyproject.toml) once. All tests and both Stage 4 replays then run offline without a GitHub token. The collector, features and standalone volume command still use only the standard library.
+**Start here for review.** From a clean Git clone, use Python 3.11 in a fresh virtual environment. Installation needs a package source. Everything after installation in this block runs offline without a token or the original data.
 
 ```text
 python -m pip install -e .
+python -m pip check
 python -m unittest discover -s tests -v
+python -m scripts.reconstruct check
+python -m scripts.reconstruct demo
 ```
+
+The check validates pinned software, reference hashes, case pins and published numerical comparisons. The demonstration uses invented records and parent graphs. Neither command establishes that GitHub would return the same historical author associations today.
+
+The [reviewer guide](docs/reproducibility.md) separates aggregate verification, protected snapshot replay, [derived-data feasibility](docs/derived_dataset_feasibility.md) and independent reconstruction. The [live plan](docs/reconstruction_validation_plan.md) needs separate authorization and validation. No live retrieval is part of the reviewer quick start. See the [release checklist](docs/public_release_checklist.md) for publication risks.
 
 ### Replay the Stage 3 collector preflight
 
-Run these commands at the repository root. This three-commit public example is the technical fixture from [PR #1](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/1). Network access is required only for `collect`. Anonymous access works within GitHub's rate limit. Authentication via the environment variable `GITHUB_TOKEN` is optional.
-
-```text
-python -m nir_devprofiles collect --repo octocat/Spoon-Knife --sha d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9 --since 2014-02-12T23:18:55Z --until 2014-02-12T23:20:44Z --per-page 1 --max-pages 4 --out data/preflight/left.jsonl
-python -m nir_devprofiles features --input data/preflight/left.jsonl --out data/preflight/left.csv
-```
-
-**Inputs and migration.** Supply the full tip SHA from the repository's dated freeze record for both windows and every retry. The collector checks the format and uses the supplied SHA on every page. The [default-branch tip procedure](docs/data_sampling_protocol.md#record-the-default-branch-tip) establishes where that SHA came from. Version 1 files lack the numeric identity, committer timestamp and coverage evidence required by version 2. Recollect an authorized window from its pinned history to migrate. Use a fresh output basename for each run. CLI input and output files belong under the checkout's Git-ignored `data/`.
-
-**Snapshot and manifest.** The JSONL retains repository and linked author IDs, commit SHA, both UTC dates, account type and parent count. An unavailable author date is null. The sidecar `.manifest.json` records repository identity and observed default branch, endpoints, API version, pinned query and padded bounds, exact analysis bounds, retrieval time, page budget and consumption, collector revision when available, snapshot SHA-256 and coverage status. The default branch name is descriptive. The caller supplies the provenance of the selected tip. Account attribution can change on GitHub after a snapshot, so use the saved checksum for replay.
-
-**Coverage.** Count each received row once. Deduplicate by repository ID and SHA before checking the committer date, window, linked author ID and bot rule (type `Bot` or login ending in `[bot]`). Report missing SHA, duplicate, invalid date, out of window, unlinked author, bot, malformed record and retained counts. Unknown retained account types and missing author dates are additional diagnostics within the retained count. A full page at the cap yields `possibly_truncated`. A failed request or malformed response yields `failed`. Both preserve the audit and cause a nonzero CLI exit. Features require a complete manifest, matching snapshot checksum and reconciled counts.
-
-**Feature replay.** Run `features` again with a fresh CSV path to compare the SHA-256 in its `.audit.json`. Process one window at a time. For in-memory feature rows, `nir_devprofiles.features.pair_windows(first, second)` aligns returning accounts by `(repo_id, author_id)`. One-window accounts remain in their original tables for coverage reporting. Recorded dates describe visible commits. Numeric account IDs and commit SHAs can still identify contributors. Keep all account-level files local.
+The [sampling procedure](docs/data_sampling_protocol.md) records this historical network fixture. Use the offline demonstration above for current review. The live preflight and original acquisition drivers are outside this review workflow.
 
 ### Windows certificate trust for Python
 
-On 30 November a fixture replay returned failed coverage with `SSLCertVerificationError`. A fresh invocation succeeded using the CA bundle supplied by the installed Git for Windows. To reproduce that invocation, open a fresh PowerShell session at the checkout root:
-
-```powershell
-$bundle = 'C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt'
-if (-not (Test-Path -LiteralPath $bundle -PathType Leaf)) { throw 'Git CA bundle missing at this path' }
-$env:SSL_CERT_FILE = $bundle
-python -m nir_devprofiles collect --repo octocat/Spoon-Knife --sha d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9 --since 2014-02-12T23:18:55Z --until 2014-02-12T23:20:44Z --per-page 1 --max-pages 4 --out data/preflight/left-ca-replay.jsonl
-```
-
-Use an unused output name on each replay to preserve the earlier audit. Python continues to verify the certificate chain and hostname. Closing this session discards the environment setting. The successful replay's manifest reported complete coverage, and its JSONL matched the earlier fixture snapshot byte for byte.
+The [TLS diagnosis](experiments/stage6b3a/README.md) explains the verified trust configuration for the original recovery. Offline commands require no changes to certificate settings. Keep TLS chain and hostname verification enabled.
 
 ### Replay the synthetic Stage 4A volume comparison
 
@@ -136,7 +110,7 @@ The [5A assessment review](docs/assessment_gap_analysis.md) applies ITMO's Scien
 
 The [individual assignment](docs/research_plan.md) covers seven stages. The research paper draft, presentation and GitHub repository are due on 11 January 2027 at 23:59. The [project context](docs/RESEARCH_CONTEXT.md) and [research log](docs/research_log.md) record the study decisions and items awaiting supervisor confirmation.
 
-Codex assisted with implementation, testing and documentation. The research log records the development workflow and protocol revisions.
+**AI assistance.** ChatGPT and OpenAI Codex supported study design discussions, literature research, implementation, testing, authorized analysis, interpretation and drafting. See the [disclosure and integrity record](docs/public_release_checklist.md#ai-use-and-academic-integrity) and [dated research log](docs/research_log.md). The student retains responsibility for decisions, verification and defense.
 
 ## Sources
 
