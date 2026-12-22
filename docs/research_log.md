@@ -212,3 +212,7 @@ The student relayed Sergey's preliminary support for a first exploratory investi
 - This review accessed no private study rows, collected no additional data and performed no new experimental runs. Protocols, code, published results and repository visibility remain unchanged. No derived dataset was created or released.
 
 Next, review the contribution and the acceptable independent verification route with Sergey. Obtain separate decisions before any further analysis or disclosure. The final preprint and presentation remain outside Stage 6C.
+
+## 2026-12-22 · Stage 6D · Authorization and design freeze
+
+The student authorized one supplementary offline component comparison on the six existing verified cases, including initialization, merge exclusion and common returners. Confirmed [PR #22](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/22) merged at `1209bd7` and created `research/component-comparison` from that revision. The prior empirical results were known. The [S1.0 design](supplementary_component_protocol.md) records that prior knowledge and fixes the contrasts and checks before execution of the new empirical model. This is post hoc work. No new collection or release of account data was authorized. The dependency check passed and the private output path is ignored.
