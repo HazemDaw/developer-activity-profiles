@@ -1,0 +1,18 @@
+{
+  "baseline_commit": "b96ee69e84cfad7d0a6d6160d502ee8cb80d46ed",
+  "pins": {
+    "pallets/flask": "49943b5a94413a530761350f04e896f76e8d620e",
+    "pytest-dev/pytest": "8b0f186316f578f82ccc844a5202e94817b1a5ae",
+    "django/django": "75c356457b9c742933124e6dc2eb7422135c5c30",
+    "pandas-dev/pandas": "4df45fc08a4dc25364f0c97fdf080666e8060836",
+    "numpy/numpy": "7361c45161ded212b26b8183e6d31bac01336f91",
+    "scikit-learn/scikit-learn": "3426b1c6a974eff135d8a36291f96203fad0a4db"
+  },
+  "fingerprints": {
+    "original_package": "a826b3100a026dfa4d4f51ec7723e0bbf6f9db6f9f19472e60b28c98d580e1e5",
+    "recovery_sources": "85b5cae5cc66a9a906d625cbb4d9d7039e7bee7c79626db679d176d43f5c9f5f",
+    "protocols_and_analysis": "25220ea394cf66b7020ef498109d20f7bfd951b86d65ee4e5236ec861ce462c2",
+    "published_references": "bb2f94e9220b25fc62bab0993e34a55ce1d95166384327c3d322ad3e6aa9989a"
+  },
+  "retained_signature": "44b3d2ec1f0a5793c7b5c76e06d72b23dab5555cf489ed60ba46e31382465e05"
+}
