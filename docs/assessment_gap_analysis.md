@@ -1,6 +1,6 @@
 # Assessment gap analysis for a 5A target
 
-**ITMO Master's Research Project · Stage 6C assessment updated after Stage 6E.2 · 23 December 2026**
+**ITMO Master's Research Project · Stage 6C assessment updated after Stage 6E.3 · 23 December 2026**
 
 **Decision.** The current evidence supports a bounded empirical contribution. A 5A submission is not yet demonstrated. The most urgent risks are independent verification of the main experiments, public repository readiness, the strength of the comparison with existing work and the unfinished reporting artifacts. More runs alone would leave these risks unresolved.
 
@@ -53,7 +53,7 @@ The cited criteria require convincing justification and robust interpretation. T
 
 ## Independent reproducibility and disclosure risk
 
-**Assessment after Stage 6E.1.** The project team demonstrated archive-independent installation, tests, aggregate verification and synthetic execution in an isolated clone. The [validation record](../experiments/stage6e1/README.md) documents the corrected startup issue and a subsequent Git subprocess failure after four successful Flask REST requests. Independent history coverage was established for zero of twelve windows. As a result, no independently reconstructed window, returning cohort or new empirical output was available for comparison. The earlier [in-memory feature replay](derived_dataset_feasibility.md) depended on protected source records. Independent empirical reproduction remains open, including independent operator sign-off.
+**Assessment after Stage 6E.3.** The [first campaign](../experiments/stage6e1/README.md) stopped before graph verification. The separately authorized [recovery](../experiments/stage6e3/README.md) established coverage for twelve of twelve windows without the original archives. The project team matched the published analyses twice, including the offline replay, the canonical raw E1 digest and intentionally omitted scores. An additional public JSON byte comparison failed after that replay. It does not change any estimate. This establishes a working technical reproduction route. Independent reviewer execution and committee acceptance remain open.
 
 The [reproduction criterion](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.haptxfhwarm0) asks whether another researcher can understand the data, preparation, algorithm, parameters, execution, main results and limitations. The scientific standard requires the repository to enable reproduction of the main experiments. The artifact list explicitly requires public code. It gives neither an explicit requirement to publish identifiable records nor an automatic exemption for controlled access.
 
@@ -61,7 +61,7 @@ The [reproduction criterion](https://docs.google.com/document/d/1CRtewQmD6t4W-JM
 | --- | --- | --- |
 | Check reported comparisons | The [reviewer checks](reproducibility.md#reviewer-quick-start) cover published temporal arithmetic, contrasts, both sets of seed tables, the historical tally and frozen source and result hashes. | The tables cannot establish that the assignments follow from the source measurements. |
 | Exercise software | Synthetic fixtures and CI test many details, including eligibility and leakage prevention. | Synthetic success cannot verify the empirical estimates. |
-| Refit and independently assign W2 | [Stage 5C](../experiments/stage5c/README.md), [6A](../experiments/stage6a/README.md) and [6B.4](../experiments/stage6b4/README.md) document offline procedures. Repeated local replication outputs matched. | Current replay needs verified private inputs. An independent researcher with a clean clone alone cannot execute this step. |
+| Refit and independently assign W2 | The isolated reconstruction matched [5C](../experiments/stage5c/README.md), [6A](../experiments/stage6a/README.md), [6B.4](../experiments/stage6b4/README.md) and [6D](../experiments/stage6d/README.md). | The reviewer needs controlled read access to the newly sealed reconstruction or the historical inputs. A clean clone alone supports arithmetic and synthetic checks. |
 | Audit provenance and preparation | Coverage reports describe pins, reconciliation and exclusions. | Rechecking source timestamps, author linkage, exclusions and complete history requires protected evidence. A derived table would start after these decisions. New retrieval could change linkage or availability. |
 
 ### What the feasibility check resolved
@@ -72,8 +72,8 @@ Known intervals, exact repository pins, rare trajectories, singleton groups, fil
 
 ### Decision required for independent reproduction
 
-1. **Preferred route.** Arrange independent, supervised execution of the original pinned workflow against read-only evidence. Permit export only of reviewed aggregates and a record of the checks. Ask Sergey and the committee whether this meets the standard alongside public code and the clone-only verifier.
-2. **Complementary route.** The [Stage 6E.2 diagnostic](../experiments/stage6e2/README.md) reproduced a Schannel failure and validated the correction in three isolated public-fixture runs. This resolves the fixture transport problem only. The original campaign is spent. The [proposed recovery](reconstruction_recovery_plan.md) requires separate approval. The exact earlier failure and independent empirical reproduction remain unresolved.
+1. **Preferred route.** Arrange the [committee replay](reproducibility.md#committee-replay) with an independent operator. Use the sealed 6E.3 inputs, the tested execution revision, disabled network and an external integrity check. Permit export only of reviewed aggregates and a record of the checks. Ask Sergey and the committee whether this meets the standard alongside public code and the clone-only verifier.
+2. **Scope of review.** This replay checks preparation from retained evidence, W1 fitting, W2 assignment, eligibility, sensitivities and the supplementary contrasts. A reviewer can inspect the graph proofs and custody record. Independent observation of the original platform responses is unavailable. Neither campaign permits a new retrieval. If historical receipts are essential, discuss supervised access to the original evidence separately.
 3. **Assessment boundary.** Public access to code remains an explicit artifact requirement. No public microdata requirement or controlled-access waiver was established. The 4C risk for an unverifiable repository remains open until the committee accepts a practical path to verification. A successful internal replay and CI cannot settle this.
 
 ## Artifacts, authorship and defense
@@ -98,7 +98,7 @@ The [limits table](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25
 | Student unable to explain a substantial part | 3D | Independent understanding has yet to be demonstrated. |
 | Relevance undemonstrated | 4C | Identify users of the scientific result and the consequences of unstable profiles. |
 | No working or verifiable result | 3E, or 2FX if no substantive result | Working code and published calculations exist. Independent verification remains incomplete. |
-| Repository cannot verify the declared result | 4C | A serious risk while empirical replay requires private inputs. |
+| Repository cannot verify the declared result | 4C | Technical feasibility demonstrated. Residual risk persists until an acceptable reviewer access route is confirmed. |
 | Presentation obscures the problem, method or results | 4C | Check the eventual presentation with an independent reader. |
 | Student cannot answer basic questions | 3D | Rehearse reasoning and limitations independently. |
 
