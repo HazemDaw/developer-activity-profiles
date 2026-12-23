@@ -238,3 +238,33 @@ Verified the [PR #23 merge](https://github.com/HazemDaw/itmo-nir-developer-profi
 - The [release audit](public_release_checklist.md) covered the baseline tracked files, branches, reachable blobs, messages and metadata. Current documentation removes obsolete contacts and private planning details. Historical copies remain. The [assessment update](assessment_gap_analysis.md) records the current ITMO disclosure and independent verification questions.
 
 Stop for review. The [live validation proposal](reconstruction_validation_plan.md) requires separate authorization. Resolve independent review, AI disclosure, rights and historical exposure before considering a public release.
+
+## 2026-12-23 · Stage 6E.1 · Authorization and isolation
+
+The student explicitly authorized one [bounded validation](reconstruction_validation_plan.md) of six existing pins in the original two periods, up to 852 study REST requests and six Git traversals with no retries. The project team is operating the procedure with Codex assistance. This is a technical check of archive independence. External review and acceptance by Sergey remain open. No new scientific comparison or publication of records is authorized.
+
+Verified the [PR #24 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/24) at `f7fe125249a9f4d85e67d8f7af77afdcf2e5b810`. Prepared a private, single-branch clone of that revision without local Git object sharing or a remote. The restricted Windows process could not open the original checkout's README or enumerate any of the three archive roots. Only `data/.gitkeep` was present under the clone's data directory. Reserved location for any new evidence is the ignored `data/reconstruction-v1/` in that separate checkout.
+
+After PyPI connection interruptions, installation used cached wheels offline. A synthetic Git fixture initially failed because Git could not traverse a profile path. A separate restricted scratch directory resolved this without changing study code. Dependency and fingerprint checks, the aggregate verifier, the synthetic demonstration and all 159 tests passed before any study requests.
+
+### 2026-12-23 · Stage 6E.1 · Startup stop and release audit
+
+One non-study quota check returned HTTP 200 with 4,999 requests available. The [live command](../experiments/stage6e1/README.md) stopped at its initial credential check. The local launcher withheld the credential until the transport call, too late for the startup check. The isolated log showed no study request or pinned Git operation. This invocation did not reach the campaign or reserve a directory. Preserved the log privately and paused for clarification. [Aggregate status](../experiments/stage6e1/validation.json) records missing comparisons explicitly.
+
+- Reconciled the six historical reference rows, twelve window counts and 2,712 retained commits with published evidence. No fresh account, attribution, coverage, model or sensitivity result was obtained.
+- Added two offline regression tests for startup conditions using mocked campaign entry. All 161 tests passed on the review branch. Dependency, source and arithmetic checks, the synthetic demonstration and local documentation link checks passed.
+- The [release review](public_release_checklist.md) covered the merged history, 19 PRs, five issues, six comments, 72 CI logs and inventory of artifacts and caches. Recommended MIT for original software subject to rights review. No license was applied and no visibility or history was changed.
+
+At this point the operator stopped for a decision. Independent acceptance, historical privacy and publication rights remain unresolved.
+
+### 2026-12-23 · Stage 6E.1 · Clarification before reservation
+
+After reviewing the startup failure the student explicitly authorized correcting the credential guard and starting the one controlled campaign. The earlier invocation had neither reserved an attempt nor contacted a study endpoint. Its private log was retained. The corrected launcher allows the credential at the driver's initial check and approved API calls, withholding it from Git subprocesses. A dry check with an invented credential and simulated HTTP responses passed without network use, history traversal or reservation. All original limits, sources, comparison rules and the isolated clone remain unchanged.
+
+### 2026-12-23 · Stage 6E.1 · Controlled attempt concluded
+
+The [one campaign](../experiments/stage6e1/README.md) started at 14:23:14 UTC and stopped at 14:23:16 UTC. Four REST requests for Flask succeeded, two per window. The driver reached the independent history check. The operation log records one Git fetch launch and no graph walk. A Git subprocess failed before traversal. The evidence cannot distinguish the fetch itself from the following shallow check or establish the underlying cause. Count one of six Git cases against the ceiling. No retry or additional case was attempted.
+
+No input packet or match receipt was saved. All twelve independent coverage comparisons and empirical equivalence remain unresolved. No replay or new experiment ran. The start and failure records are retained in the private reservation. A separate local integrity sidecar verified both records and six process logs twice. The original data and published results remain unchanged.
+
+A third synthetic regression test reproduces failure of the history step after four successful requests. It verifies the stop, sanitized ledger, absence of case outputs and no scoring. The pinned dependencies, aggregate checks and full branch suite passed with 162 tests. The [assessment](assessment_gap_analysis.md) keeps independent review open. The authorization is spent. Stop at Stage 6E.1.

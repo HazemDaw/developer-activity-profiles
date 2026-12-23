@@ -1,6 +1,7 @@
 """Invented cases only. These tests never contact GitHub or load any historical archive."""
 from copy import deepcopy
 from pathlib import Path
+from subprocess import CalledProcessError
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -39,6 +40,48 @@ class ReconstructionTests(unittest.TestCase):
                     patch.object(rec, "live") as network, self.assertRaises(SystemExit):
                 rec.main()
             network.assert_not_called()
+
+    def test_startup_rejects_missing_credential_or_dirty_source_before_reservation(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(rec, "OUT", Path(tmp).resolve() / "attempt") as target, \
+                patch.object(rec, "campaign") as campaign, patch.object(rec, "subprocess") as git:
+            for dirty, value in ((False, None), (False, "  "), (True, "fixture")):
+                with self.subTest(dirty=dirty, supplied=bool(value)), \
+                        patch.dict(rec.os.environ, {}, clear=True), \
+                        self.assertRaisesRegex(ValueError, "clean checkout and a token"):
+                    if value is not None:
+                        rec.os.environ["GITHUB_TOKEN"] = value
+                    rec.live({"dirty": dirty})
+            git.run.assert_not_called()
+            campaign.assert_not_called()
+            self.assertFalse(target.exists())
+
+    def test_startup_requires_private_unused_output_and_verified_trust(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(rec, "OUT", Path(tmp).resolve() / "attempt") as target, \
+                patch.dict(rec.os.environ, {"GITHUB_TOKEN": "fixture"}), \
+                patch.object(rec, "subprocess") as git, patch.object(rec, "verified_context") as tls, \
+                patch.object(rec, "campaign", return_value=0) as campaign:
+            source = {"dirty": False}
+            for ignored, tracked in ((False, False), (True, True)):
+                git.run.return_value.returncode = 0 if ignored else 1
+                git.check_output.return_value = b"tracked" if tracked else b""
+                with self.assertRaisesRegex(ValueError, "must be ignored"):
+                    rec.live(source)
+            tls.assert_not_called()
+            git.check_output.return_value = b""
+            tls.side_effect = ValueError("untrusted")
+            with self.assertRaisesRegex(ValueError, "untrusted"):
+                rec.live(source)
+            campaign.assert_not_called()
+            tls.side_effect = None
+            self.assertEqual(rec.live(source), 0)
+            self.assertEqual(campaign.call_args.args[0].total, 0)
+            self.assertEqual(campaign.call_args.args[1:], (rec.fetch_history, source, target))
+            target.mkdir()
+            with self.assertRaisesRegex(ValueError, "already reserved"):
+                rec.live(source)
+            campaign.assert_called_once()
 
     def test_source_and_manifest_drift_stop_before_network(self):
         with patch.object(checks, "provenance", return_value={}), \
@@ -215,6 +258,33 @@ class ReconstructionTests(unittest.TestCase):
             (path / "inputs/flask.json").write_bytes(b"corrupt")
             with self.assertRaisesRegex(ValueError, "inventory"):
                 rec.replay_private(path, source)
+
+    def test_git_failure_after_both_windows_preserves_events_and_stops_before_scoring(self):
+        case, _, cap = rec.plan()[0]
+        fixture = Fixture()
+        client = transport(case, fixture)
+        history_calls = []
+
+        def failed_history(case, pin):
+            history_calls.append((case, pin))
+            raise CalledProcessError(1, ["git", "fetch"], stderr=b"private diagnostics")
+
+        specs = [(case, fixture.pin, cap), rec.plan()[1]]
+        with tempfile.TemporaryDirectory() as temp, patch.object(rec, "plan", return_value=specs), \
+                patch.object(rec, "replay_private") as scoring:
+            path = Path(temp) / "attempt"
+            with self.assertRaisesRegex(ValueError, "pinned history"):
+                rec.campaign(client, failed_history, {"code_revision": "fixture"}, path)
+            self.assertEqual(history_calls, [(case, fixture.pin)])
+            self.assertEqual({p.name for p in path.iterdir()}, {"start.json", "failure.json"})
+            audit = rec.read(path / "failure.json")
+            self.assertEqual((audit["case"], audit["exception"]), (case.repo, "CalledProcessError"))
+            self.assertEqual(audit["requests"], client.total)
+            self.assertEqual([[e["request"] for e in audit["events"][w]] for w in rec.WINDOWS],
+                             [[1, 2], [3, 4]])
+            self.assertNotIn("private diagnostics", str(audit))
+            self.assertNotIn("author_id", str(audit))
+            scoring.assert_not_called()
 
     def test_failure_is_preserved_and_no_restart(self):
         with tempfile.TemporaryDirectory() as temp:
