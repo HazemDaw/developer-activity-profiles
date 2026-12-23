@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="592" viewBox="0 0 1000 592" role="img" aria-labelledby="title">
+  <title id="title">Retained commits and eligible accounts</title>
+  <g id="heading">
+    <rect x="0" y="0" width="1000" height="592" fill="#ffffff" />
+    <text x="26" y="29" fill="#006c65" font-size="15" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">FIGURE 02</text>
+    <text x="974" y="29" fill="#40586a" font-size="15" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">DATASET</text>
+    <text x="25" y="68" fill="#162c40" font-size="30" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Retained commits and eligible accounts</text>
+    <line x1="26" y1="86" x2="974" y2="86" stroke="#162c40" stroke-width="1.6" />
+  </g>
+  <g id="axes">
+    <rect x="26" y="105" width="26" height="13" fill="#162c40" />
+    <text x="62" y="118" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">W1   First 56 days</text>
+    <rect x="264" y="105" width="26" height="13" fill="#75909e" />
+    <text x="300" y="118" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">W2   Next 56 days</text>
+    <text x="200" y="161" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Retained commits</text>
+    <line x1="200.0" y1="178" x2="200.0" y2="505" stroke="#40586a" stroke-width="1.2" />
+    <text x="200.0" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0</text>
+    <line x1="277.5" y1="178" x2="277.5" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="277.5" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">150</text>
+    <line x1="355.0" y1="178" x2="355.0" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="355.0" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">300</text>
+    <line x1="432.5" y1="178" x2="432.5" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="432.5" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">450</text>
+    <line x1="510.0" y1="178" x2="510.0" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="510.0" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">600</text>
+    <text x="620" y="161" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Eligible accounts</text>
+    <line x1="620.0" y1="178" x2="620.0" y2="505" stroke="#40586a" stroke-width="1.2" />
+    <text x="620.0" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0</text>
+    <line x1="697.5" y1="178" x2="697.5" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="697.5" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">20</text>
+    <line x1="775.0" y1="178" x2="775.0" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="775.0" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">40</text>
+    <line x1="852.5" y1="178" x2="852.5" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="852.5" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">60</text>
+    <line x1="930.0" y1="178" x2="930.0" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="930.0" y="529" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">80</text>
+  </g>
+  <g id="Flask">
+    <text x="26" y="211" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Flask</text>
+    <rect x="200" y="188" width="0.5167" height="14" fill="#162c40" />
+    <rect x="203.5167" y="186" width="19" height="18" fill="#ffffff" />
+    <text x="207.5167" y="200" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">1</text>
+    <rect x="200" y="208" width="8.7833" height="14" fill="#75909e" />
+    <rect x="211.7833" y="206" width="30" height="18" fill="#ffffff" />
+    <text x="215.7833" y="220" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">17</text>
+    <rect x="620" y="188" width="3.875" height="14" fill="#162c40" />
+    <rect x="626.875" y="186" width="19" height="18" fill="#ffffff" />
+    <text x="630.875" y="200" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">1</text>
+    <rect x="620" y="208" width="11.625" height="14" fill="#75909e" />
+    <rect x="634.625" y="206" width="19" height="18" fill="#ffffff" />
+    <text x="638.625" y="220" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">3</text>
+  </g>
+  <g id="pytest">
+    <text x="26" y="265" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pytest</text>
+    <rect x="200" y="242" width="73.8833" height="14" fill="#162c40" />
+    <rect x="276.8833" y="240" width="41" height="18" fill="#ffffff" />
+    <text x="280.8833" y="254" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">143</text>
+    <rect x="200" y="262" width="91.45" height="14" fill="#75909e" />
+    <rect x="294.45" y="260" width="41" height="18" fill="#ffffff" />
+    <text x="298.45" y="274" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">177</text>
+    <rect x="620" y="242" width="124.0" height="14" fill="#162c40" />
+    <rect x="747.0" y="240" width="30" height="18" fill="#ffffff" />
+    <text x="751.0" y="254" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">32</text>
+    <rect x="620" y="262" width="116.25" height="14" fill="#75909e" />
+    <rect x="739.25" y="260" width="30" height="18" fill="#ffffff" />
+    <text x="743.25" y="274" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">30</text>
+  </g>
+  <g id="Django">
+    <text x="26" y="319" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Django</text>
+    <rect x="200" y="296" width="88.35" height="14" fill="#162c40" />
+    <rect x="291.35" y="294" width="41" height="18" fill="#ffffff" />
+    <text x="295.35" y="308" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">171</text>
+    <rect x="200" y="316" width="68.7167" height="14" fill="#75909e" />
+    <rect x="271.7167" y="314" width="41" height="18" fill="#ffffff" />
+    <text x="275.7167" y="328" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">133</text>
+    <rect x="620" y="296" width="209.25" height="14" fill="#162c40" />
+    <rect x="832.25" y="294" width="30" height="18" fill="#ffffff" />
+    <text x="836.25" y="308" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">54</text>
+    <rect x="620" y="316" width="186.0" height="14" fill="#75909e" />
+    <rect x="809.0" y="314" width="30" height="18" fill="#ffffff" />
+    <text x="813.0" y="328" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">48</text>
+  </g>
+  <g id="pandas">
+    <text x="26" y="373" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pandas</text>
+    <rect x="200" y="350" width="194.7833" height="14" fill="#162c40" />
+    <rect x="397.7833" y="348" width="41" height="18" fill="#ffffff" />
+    <text x="401.7833" y="362" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">377</text>
+    <rect x="200" y="370" width="282.6167" height="14" fill="#75909e" />
+    <rect x="485.6167" y="368" width="41" height="18" fill="#ffffff" />
+    <text x="489.6167" y="382" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">547</text>
+    <rect x="620" y="350" width="240.25" height="14" fill="#162c40" />
+    <rect x="863.25" y="348" width="30" height="18" fill="#ffffff" />
+    <text x="867.25" y="362" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">62</text>
+    <rect x="620" y="370" width="282.875" height="14" fill="#75909e" />
+    <rect x="905.875" y="368" width="30" height="18" fill="#ffffff" />
+    <text x="909.875" y="382" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">73</text>
+  </g>
+  <g id="NumPy">
+    <text x="26" y="427" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">NumPy</text>
+    <rect x="200" y="404" width="180.3167" height="14" fill="#162c40" />
+    <rect x="383.3167" y="402" width="41" height="18" fill="#ffffff" />
+    <text x="387.3167" y="416" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">349</text>
+    <rect x="200" y="424" width="251.1" height="14" fill="#75909e" />
+    <rect x="454.1" y="422" width="41" height="18" fill="#ffffff" />
+    <text x="458.1" y="436" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">486</text>
+    <rect x="620" y="404" width="244.125" height="14" fill="#162c40" />
+    <rect x="867.125" y="402" width="30" height="18" fill="#ffffff" />
+    <text x="871.125" y="416" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">63</text>
+    <rect x="620" y="424" width="209.25" height="14" fill="#75909e" />
+    <rect x="832.25" y="422" width="30" height="18" fill="#ffffff" />
+    <text x="836.25" y="436" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">54</text>
+  </g>
+  <g id="scikit-learn">
+    <text x="26" y="481" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">scikit-learn</text>
+    <rect x="200" y="458" width="87.3167" height="14" fill="#162c40" />
+    <rect x="290.3167" y="456" width="41" height="18" fill="#ffffff" />
+    <text x="294.3167" y="470" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">169</text>
+    <rect x="200" y="478" width="73.3667" height="14" fill="#75909e" />
+    <rect x="276.3667" y="476" width="41" height="18" fill="#ffffff" />
+    <text x="280.3667" y="490" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">142</text>
+    <rect x="620" y="458" width="201.5" height="14" fill="#162c40" />
+    <rect x="824.5" y="456" width="30" height="18" fill="#ffffff" />
+    <text x="828.5" y="470" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">52</text>
+    <rect x="620" y="478" width="166.625" height="14" fill="#75909e" />
+    <rect x="789.625" y="476" width="30" height="18" fill="#ffffff" />
+    <text x="793.625" y="490" fill="#162c40" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">43</text>
+  </g>
+  <g id="notes">
+    <line x1="26" y1="545" x2="974" y2="545" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="570" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">An account qualifies with one retained commit. Counts are separate for each repository and window.</text>
+  </g>
+</svg>

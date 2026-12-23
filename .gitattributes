@@ -1,0 +1,5 @@
+# Stable text exports for the offline publication check.
+figures/svg/*.svg text eol=lf
+tables/**/*.md text eol=lf
+tables/**/*.csv text eol=lf
+tables/**/*.tex text eol=lf

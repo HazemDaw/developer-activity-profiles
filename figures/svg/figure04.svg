@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="662" viewBox="0 0 1000 662" role="img" aria-labelledby="title">
+  <title id="title">Temporal agreement among returning accounts</title>
+  <g id="heading">
+    <rect x="0" y="0" width="1000" height="662" fill="#ffffff" />
+    <text x="26" y="29" fill="#006c65" font-size="15" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">FIGURE 04</text>
+    <text x="974" y="29" fill="#40586a" font-size="15" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">PRIMARY COMPARISON</text>
+    <text x="25" y="68" fill="#162c40" font-size="30" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Temporal agreement among returning accounts</text>
+    <line x1="26" y1="86" x2="974" y2="86" stroke="#162c40" stroke-width="1.6" />
+    <circle cx="34" cy="112" r="7" fill="#0067a1" />
+    <text x="52" y="118" fill="#0067a1" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">A   Count threshold</text>
+    <polygon points="346.0000,103.0000 338.0000,119.0000 354.0000,119.0000" fill="#ad4300" />
+    <text x="364" y="118" fill="#ad4300" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C   Two-feature K-Means</text>
+  </g>
+  <g id="axes">
+    <text x="26" y="161" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Repository</text>
+    <text x="160" y="161" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">n</text>
+    <text x="214" y="161" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Adjusted Rand index (ARI)</text>
+    <text x="848" y="161" fill="#0067a1" font-size="16" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">ARI A</text>
+    <text x="972" y="161" fill="#ad4300" font-size="16" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">ARI C</text>
+    <line x1="26" y1="176" x2="974" y2="176" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="201" fill="#006c65" font-size="15" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">ORIGINAL</text>
+    <text x="26" y="349" fill="#006c65" font-size="15" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">REPLICATION</text>
+    <line x1="214.0" y1="190" x2="214.0" y2="557" stroke="#d3dfe5" stroke-width="1" />
+    <text x="214.0" y="581" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">−0.5</text>
+    <line x1="295.8333" y1="190" x2="295.8333" y2="557" stroke="#d3dfe5" stroke-width="1" />
+    <text x="295.8333" y="581" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">−0.25</text>
+    <line x1="377.6667" y1="190" x2="377.6667" y2="557" stroke="#162c40" stroke-width="1.8" />
+    <text x="377.6667" y="581" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0</text>
+    <line x1="459.5" y1="190" x2="459.5" y2="557" stroke="#d3dfe5" stroke-width="1" />
+    <text x="459.5" y="581" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.25</text>
+    <line x1="541.3333" y1="190" x2="541.3333" y2="557" stroke="#d3dfe5" stroke-width="1" />
+    <text x="541.3333" y="581" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.5</text>
+    <line x1="623.1667" y1="190" x2="623.1667" y2="557" stroke="#d3dfe5" stroke-width="1" />
+    <text x="623.1667" y="581" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.75</text>
+    <line x1="705.0" y1="190" x2="705.0" y2="557" stroke="#d3dfe5" stroke-width="1" />
+    <text x="705.0" y="581" fill="#40586a" font-size="15" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">1</text>
+  </g>
+  <g id="Flask">
+    <text x="26" y="239" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Flask</text>
+    <text x="174" y="239" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">1</text>
+    <text x="848" y="239" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">NA</text>
+    <text x="972" y="239" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">NA</text>
+    <rect x="207" y="218" width="505" height="31" fill="#ffffff" />
+    <text x="459.5" y="238" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Inconclusive   /   no fit</text>
+  </g>
+  <g id="pytest">
+    <text x="26" y="295" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pytest</text>
+    <text x="174" y="295" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10</text>
+    <text x="848" y="295" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">−0.132931</text>
+    <text x="972" y="295" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.294118</text>
+    <line x1="334.1541" y1="282" x2="473.9412" y2="296" stroke="#899da6" stroke-width="2" />
+    <circle cx="334.1541" cy="282" r="6" fill="#0067a1" />
+    <polygon points="473.9412,288.0000 466.9412,302.0000 480.9412,302.0000" fill="#ad4300" />
+  </g>
+  <g id="Django">
+    <text x="26" y="383" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Django</text>
+    <text x="174" y="383" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">17</text>
+    <text x="848" y="383" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.532967</text>
+    <text x="972" y="383" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.381282</text>
+    <line x1="552.1245" y1="370" x2="502.4731" y2="384" stroke="#899da6" stroke-width="2" />
+    <circle cx="552.1245" cy="370" r="6" fill="#0067a1" />
+    <polygon points="502.4731,376.0000 495.4731,390.0000 509.4731,390.0000" fill="#ad4300" />
+  </g>
+  <g id="pandas">
+    <text x="26" y="434" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pandas</text>
+    <text x="174" y="434" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">13</text>
+    <text x="848" y="434" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.076316</text>
+    <text x="972" y="434" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">NA</text>
+    <circle cx="402.6474" cy="421" r="6" fill="#0067a1" />
+  </g>
+  <g id="NumPy">
+    <text x="26" y="485" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">NumPy</text>
+    <text x="174" y="485" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">21</text>
+    <text x="848" y="485" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.211268</text>
+    <text x="972" y="485" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.237057</text>
+    <line x1="446.8216" y1="472" x2="455.2634" y2="486" stroke="#899da6" stroke-width="2" />
+    <circle cx="446.8216" cy="472" r="6" fill="#0067a1" />
+    <polygon points="455.2634,478.0000 448.2634,492.0000 462.2634,492.0000" fill="#ad4300" />
+  </g>
+  <g id="scikit-learn">
+    <text x="26" y="536" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">scikit-learn</text>
+    <text x="174" y="536" fill="#40586a" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">19</text>
+    <text x="848" y="536" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.588826</text>
+    <text x="972" y="536" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.298605</text>
+    <line x1="570.4091" y1="523" x2="475.4102" y2="537" stroke="#899da6" stroke-width="2" />
+    <circle cx="570.4091" cy="523" r="6" fill="#0067a1" />
+    <polygon points="475.4102,529.0000 468.4102,543.0000 482.4102,543.0000" fill="#ad4300" />
+  </g>
+  <g id="notes">
+    <line x1="26" y1="592" x2="974" y2="592" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="617" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">n counts returners. NA means inconclusive. Flask lacks a fit. The paired W1 group of one rules out C in pandas.</text>
+    <text x="26" y="640" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Higher ARI indicates greater partition agreement. Negative values fall below the chance reference.</text>
+  </g>
+</svg>

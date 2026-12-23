@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="682" viewBox="0 0 1000 682" role="img" aria-labelledby="title">
+  <title id="title">Agreement with the seed-42 partition in W1</title>
+  <g id="heading">
+    <rect x="0" y="0" width="1000" height="682" fill="#ffffff" />
+    <text x="26" y="29" fill="#006c65" font-size="15" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">FIGURE 08</text>
+    <text x="974" y="29" fill="#40586a" font-size="15" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">INITIALIZATION SENSITIVITY</text>
+    <text x="25" y="68" fill="#162c40" font-size="30" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Agreement with the seed-42 partition in W1</text>
+    <line x1="26" y1="86" x2="974" y2="86" stroke="#162c40" stroke-width="1.6" />
+    <rect x="27" y="105" width="14" height="14" fill="#006c65" />
+    <text x="52" y="118" fill="#006c65" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">B   Log-volume K-Means (post hoc)</text>
+    <polygon points="477.0000,103.0000 469.0000,119.0000 485.0000,119.0000" fill="#ad4300" />
+    <text x="495" y="118" fill="#ad4300" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C   Two-feature K-Means</text>
+    <text x="26" y="162" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Repository</text>
+    <text x="210" y="162" fill="#40586a" font-size="16" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">W1 n</text>
+    <text x="266" y="162" fill="#40586a" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Rule</text>
+    <text x="586" y="155" fill="#40586a" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">W1 refit seed</text>
+    <text x="334" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0</text>
+    <text x="390" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">1</text>
+    <text x="446" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">2</text>
+    <text x="502" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">3</text>
+    <text x="558" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">4</text>
+    <text x="614" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">5</text>
+    <text x="670" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">6</text>
+    <text x="726" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">7</text>
+    <text x="782" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">8</text>
+    <text x="838" y="181" fill="#162c40" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">9</text>
+    <text x="966" y="162" fill="#40586a" font-size="16" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Valid</text>
+  </g>
+  <g id="Flask">
+    <line x1="26" y1="193" x2="974" y2="193" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="232" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Flask</text>
+    <text x="210" y="232" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">1</text>
+    <text x="266" y="218" fill="#006c65" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">B</text>
+    <text x="966" y="218" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0/10</text>
+    <text x="586" y="217" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Unavailable   /   No W1 fit</text>
+    <text x="266" y="246" fill="#ad4300" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C</text>
+    <text x="966" y="246" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0/10</text>
+    <text x="586" y="245" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Unavailable   /   No W1 fit</text>
+  </g>
+  <g id="pytest">
+    <line x1="26" y1="258" x2="974" y2="258" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="297" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pytest</text>
+    <text x="210" y="297" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">32</text>
+    <text x="266" y="283" fill="#006c65" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">B</text>
+    <text x="966" y="283" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <rect x="327" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="383" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="439" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="495" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="551" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="607" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="663" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="719" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="775" y="270" width="14" height="14" fill="#006c65" />
+    <rect x="831" y="270" width="14" height="14" fill="#006c65" />
+    <text x="266" y="311" fill="#ad4300" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C</text>
+    <text x="966" y="311" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <polygon points="334.0000,296.0000 326.0000,312.0000 342.0000,312.0000" fill="#ad4300" />
+    <polygon points="390.0000,296.0000 382.0000,312.0000 398.0000,312.0000" fill="#ad4300" />
+    <polygon points="446.0000,296.0000 438.0000,312.0000 454.0000,312.0000" fill="#ad4300" />
+    <polygon points="502.0000,296.0000 494.0000,312.0000 510.0000,312.0000" fill="#ad4300" />
+    <polygon points="558.0000,296.0000 550.0000,312.0000 566.0000,312.0000" fill="#ad4300" />
+    <polygon points="614.0000,296.0000 606.0000,312.0000 622.0000,312.0000" fill="#ad4300" />
+    <polygon points="670.0000,296.0000 662.0000,312.0000 678.0000,312.0000" fill="#ad4300" />
+    <polygon points="726.0000,296.0000 718.0000,312.0000 734.0000,312.0000" fill="#ad4300" />
+    <polygon points="782.0000,296.0000 774.0000,312.0000 790.0000,312.0000" fill="#ad4300" />
+    <polygon points="838.0000,296.0000 830.0000,312.0000 846.0000,312.0000" fill="#ad4300" />
+  </g>
+  <g id="Django">
+    <line x1="26" y1="323" x2="974" y2="323" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="362" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Django</text>
+    <text x="210" y="362" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">54</text>
+    <text x="266" y="348" fill="#006c65" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">B</text>
+    <text x="966" y="348" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <rect x="327" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="383" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="439" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="495" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="551" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="607" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="663" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="719" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="775" y="335" width="14" height="14" fill="#006c65" />
+    <rect x="831" y="335" width="14" height="14" fill="#006c65" />
+    <text x="266" y="376" fill="#ad4300" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C</text>
+    <text x="966" y="376" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <polygon points="334.0000,361.0000 326.0000,377.0000 342.0000,377.0000" fill="#ad4300" />
+    <polygon points="390.0000,361.0000 382.0000,377.0000 398.0000,377.0000" fill="#ad4300" />
+    <polygon points="446.0000,361.0000 438.0000,377.0000 454.0000,377.0000" fill="#ad4300" />
+    <polygon points="502.0000,361.0000 494.0000,377.0000 510.0000,377.0000" fill="#ad4300" />
+    <polygon points="558.0000,361.0000 550.0000,377.0000 566.0000,377.0000" fill="#ad4300" />
+    <polygon points="614.0000,361.0000 606.0000,377.0000 622.0000,377.0000" fill="#ad4300" />
+    <polygon points="670.0000,361.0000 662.0000,377.0000 678.0000,377.0000" fill="#ad4300" />
+    <polygon points="726.0000,361.0000 718.0000,377.0000 734.0000,377.0000" fill="#ad4300" />
+    <polygon points="782.0000,361.0000 774.0000,377.0000 790.0000,377.0000" fill="#ad4300" />
+    <polygon points="838.0000,361.0000 830.0000,377.0000 846.0000,377.0000" fill="#ad4300" />
+  </g>
+  <g id="pandas">
+    <line x1="26" y1="388" x2="974" y2="388" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="427" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pandas</text>
+    <text x="210" y="427" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">62</text>
+    <text x="266" y="413" fill="#006c65" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">B</text>
+    <text x="966" y="413" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <rect x="327" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="383" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="439" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="495" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="551" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="607" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="663" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="719" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="775" y="400" width="14" height="14" fill="#006c65" />
+    <rect x="831" y="400" width="14" height="14" fill="#006c65" />
+    <text x="266" y="441" fill="#ad4300" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C</text>
+    <text x="966" y="441" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0/10</text>
+    <text x="586" y="440" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Unavailable   /   Paired group below two</text>
+  </g>
+  <g id="NumPy">
+    <line x1="26" y1="453" x2="974" y2="453" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="492" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">NumPy</text>
+    <text x="210" y="492" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">63</text>
+    <text x="266" y="478" fill="#006c65" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">B</text>
+    <text x="966" y="478" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <rect x="327" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="383" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="439" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="495" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="551" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="607" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="663" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="719" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="775" y="465" width="14" height="14" fill="#006c65" />
+    <rect x="831" y="465" width="14" height="14" fill="#006c65" />
+    <text x="266" y="506" fill="#ad4300" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C</text>
+    <text x="966" y="506" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <polygon points="334.0000,491.0000 326.0000,507.0000 342.0000,507.0000" fill="#ad4300" />
+    <polygon points="390.0000,491.0000 382.0000,507.0000 398.0000,507.0000" fill="#ad4300" />
+    <polygon points="446.0000,491.0000 438.0000,507.0000 454.0000,507.0000" fill="#ad4300" />
+    <polygon points="502.0000,491.0000 494.0000,507.0000 510.0000,507.0000" fill="#ad4300" />
+    <polygon points="558.0000,491.0000 550.0000,507.0000 566.0000,507.0000" fill="#ad4300" />
+    <polygon points="614.0000,491.0000 606.0000,507.0000 622.0000,507.0000" fill="#ad4300" />
+    <polygon points="614.0000,495.5000 610.0000,503.5000 618.0000,503.5000" fill="#ffffff" />
+    <polygon points="670.0000,491.0000 662.0000,507.0000 678.0000,507.0000" fill="#ad4300" />
+    <polygon points="726.0000,491.0000 718.0000,507.0000 734.0000,507.0000" fill="#ad4300" />
+    <polygon points="782.0000,491.0000 774.0000,507.0000 790.0000,507.0000" fill="#ad4300" />
+    <polygon points="838.0000,491.0000 830.0000,507.0000 846.0000,507.0000" fill="#ad4300" />
+    <polygon points="838.0000,495.5000 834.0000,503.5000 842.0000,503.5000" fill="#ffffff" />
+  </g>
+  <g id="scikit-learn">
+    <line x1="26" y1="518" x2="974" y2="518" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="557" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">scikit-learn</text>
+    <text x="210" y="557" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">52</text>
+    <text x="266" y="543" fill="#006c65" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">B</text>
+    <text x="966" y="543" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <rect x="327" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="383" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="439" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="495" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="551" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="607" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="663" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="719" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="775" y="530" width="14" height="14" fill="#006c65" />
+    <rect x="831" y="530" width="14" height="14" fill="#006c65" />
+    <text x="266" y="571" fill="#ad4300" font-size="17" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C</text>
+    <text x="966" y="571" fill="#162c40" font-size="17" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10/10</text>
+    <polygon points="334.0000,556.0000 326.0000,572.0000 342.0000,572.0000" fill="#ad4300" />
+    <polygon points="390.0000,556.0000 382.0000,572.0000 398.0000,572.0000" fill="#ad4300" />
+    <polygon points="446.0000,556.0000 438.0000,572.0000 454.0000,572.0000" fill="#ad4300" />
+    <polygon points="502.0000,556.0000 494.0000,572.0000 510.0000,572.0000" fill="#ad4300" />
+    <polygon points="558.0000,556.0000 550.0000,572.0000 566.0000,572.0000" fill="#ad4300" />
+    <polygon points="614.0000,556.0000 606.0000,572.0000 622.0000,572.0000" fill="#ad4300" />
+    <polygon points="670.0000,556.0000 662.0000,572.0000 678.0000,572.0000" fill="#ad4300" />
+    <polygon points="726.0000,556.0000 718.0000,572.0000 734.0000,572.0000" fill="#ad4300" />
+    <polygon points="782.0000,556.0000 774.0000,572.0000 790.0000,572.0000" fill="#ad4300" />
+    <polygon points="838.0000,556.0000 830.0000,572.0000 846.0000,572.0000" fill="#ad4300" />
+  </g>
+  <g id="notes">
+    <line x1="26" y1="612" x2="974" y2="612" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="637" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Filled symbols indicate an adjusted Rand index of 1.000000. Open symbols indicate 0.671762.</text>
+    <text x="26" y="660" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Each seed uses the same eligible W1 accounts (n). This comparison measures initialization alone.</text>
+  </g>
+</svg>

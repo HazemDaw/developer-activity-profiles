@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="592" viewBox="0 0 1000 592" role="img" aria-labelledby="title">
+  <title id="title">Which accounts returned in the second window?</title>
+  <g id="heading">
+    <rect x="0" y="0" width="1000" height="592" fill="#ffffff" />
+    <text x="26" y="29" fill="#006c65" font-size="15" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">FIGURE 03</text>
+    <text x="974" y="29" fill="#40586a" font-size="15" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">ACCOUNT OVERLAP</text>
+    <text x="25" y="68" fill="#162c40" font-size="30" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Which accounts returned in the second window?</text>
+    <line x1="26" y1="86" x2="974" y2="86" stroke="#162c40" stroke-width="1.6" />
+  </g>
+  <g id="axes">
+    <text x="26" y="121" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Accounts per repository</text>
+    <text x="780" y="121" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Returning share</text>
+    <text x="192" y="160" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">W1 only</text>
+    <text x="390" y="160" fill="#006c65" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Both windows</text>
+    <text x="588" y="160" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">W2 only</text>
+    <text x="856" y="160" fill="#40586a" font-size="16" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Of W1</text>
+    <text x="966" y="160" fill="#40586a" font-size="16" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Of W2</text>
+    <line x1="26" y1="176" x2="974" y2="176" stroke="#d3dfe5" stroke-width="1.2" />
+    <line x1="750" y1="105" x2="750" y2="505" stroke="#d3dfe5" stroke-width="1.2" />
+  </g>
+  <g id="Flask">
+    <text x="26" y="209" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Flask</text>
+    <text x="200" y="209" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0</text>
+    <rect x="390" y="196" width="2" height="14" fill="#006c65" />
+    <text x="400" y="209" fill="#162c40" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">1</text>
+    <rect x="588" y="196" width="4" height="14" fill="#8398a4" />
+    <text x="600" y="209" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">2</text>
+    <text x="856" y="209" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">100.00%</text>
+    <text x="966" y="209" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">33.33%</text>
+    <line x1="26" y1="230" x2="974" y2="230" stroke="#e1e9ed" stroke-width="1.2" />
+  </g>
+  <g id="pytest">
+    <text x="26" y="264" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pytest</text>
+    <rect x="192" y="251" width="44" height="14" fill="#8398a4" />
+    <text x="244" y="264" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">22</text>
+    <rect x="390" y="251" width="20" height="14" fill="#006c65" />
+    <text x="418" y="264" fill="#162c40" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">10</text>
+    <rect x="588" y="251" width="40" height="14" fill="#8398a4" />
+    <text x="636" y="264" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">20</text>
+    <text x="856" y="264" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">31.25%</text>
+    <text x="966" y="264" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">33.33%</text>
+    <line x1="26" y1="285" x2="974" y2="285" stroke="#e1e9ed" stroke-width="1.2" />
+  </g>
+  <g id="Django">
+    <text x="26" y="319" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Django</text>
+    <rect x="192" y="306" width="74" height="14" fill="#8398a4" />
+    <text x="274" y="319" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">37</text>
+    <rect x="390" y="306" width="34" height="14" fill="#006c65" />
+    <text x="432" y="319" fill="#162c40" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">17</text>
+    <rect x="588" y="306" width="62" height="14" fill="#8398a4" />
+    <text x="658" y="319" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">31</text>
+    <text x="856" y="319" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">31.48%</text>
+    <text x="966" y="319" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">35.42%</text>
+    <line x1="26" y1="340" x2="974" y2="340" stroke="#e1e9ed" stroke-width="1.2" />
+  </g>
+  <g id="pandas">
+    <text x="26" y="374" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">pandas</text>
+    <rect x="192" y="361" width="98" height="14" fill="#8398a4" />
+    <text x="298" y="374" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">49</text>
+    <rect x="390" y="361" width="26" height="14" fill="#006c65" />
+    <text x="424" y="374" fill="#162c40" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">13</text>
+    <rect x="588" y="361" width="120" height="14" fill="#8398a4" />
+    <text x="716" y="374" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">60</text>
+    <text x="856" y="374" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">20.97%</text>
+    <text x="966" y="374" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">17.81%</text>
+    <line x1="26" y1="395" x2="974" y2="395" stroke="#e1e9ed" stroke-width="1.2" />
+  </g>
+  <g id="NumPy">
+    <text x="26" y="429" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">NumPy</text>
+    <rect x="192" y="416" width="84" height="14" fill="#8398a4" />
+    <text x="284" y="429" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">42</text>
+    <rect x="390" y="416" width="42" height="14" fill="#006c65" />
+    <text x="440" y="429" fill="#162c40" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">21</text>
+    <rect x="588" y="416" width="66" height="14" fill="#8398a4" />
+    <text x="662" y="429" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">33</text>
+    <text x="856" y="429" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">33.33%</text>
+    <text x="966" y="429" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">38.89%</text>
+    <line x1="26" y1="450" x2="974" y2="450" stroke="#e1e9ed" stroke-width="1.2" />
+  </g>
+  <g id="scikit-learn">
+    <text x="26" y="484" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">scikit-learn</text>
+    <rect x="192" y="471" width="66" height="14" fill="#8398a4" />
+    <text x="266" y="484" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">33</text>
+    <rect x="390" y="471" width="38" height="14" fill="#006c65" />
+    <text x="436" y="484" fill="#162c40" font-size="17" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">19</text>
+    <rect x="588" y="471" width="48" height="14" fill="#8398a4" />
+    <text x="644" y="484" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">24</text>
+    <text x="856" y="484" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">36.54%</text>
+    <text x="966" y="484" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">44.19%</text>
+  </g>
+  <g id="notes">
+    <line x1="26" y1="522" x2="974" y2="522" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="547" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Bars use the same zero-based count scale. Each percentage divides the shared count by that window's total.</text>
+    <text x="26" y="570" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">W1 and W2 are consecutive 56-day windows. No account is linked across repositories.</text>
+  </g>
+</svg>
