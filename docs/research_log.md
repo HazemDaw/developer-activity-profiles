@@ -249,10 +249,22 @@ After PyPI connection interruptions, installation used cached wheels offline. A 
 
 ### 2026-12-23 · Stage 6E.1 · Startup stop and release audit
 
-One non-study quota check returned HTTP 200 with 4,999 requests available. The [live command](../experiments/stage6e1/README.md) stopped at its initial credential check. The local launcher withheld the credential until the transport call, too late for the startup check. The isolated log showed no study request or pinned Git operation. The campaign never reserved a directory. Preserved the log privately and stopped without another invocation. [Aggregate status](../experiments/stage6e1/validation.json) records missing comparisons explicitly.
+One non-study quota check returned HTTP 200 with 4,999 requests available. The [live command](../experiments/stage6e1/README.md) stopped at its initial credential check. The local launcher withheld the credential until the transport call, too late for the startup check. The isolated log showed no study request or pinned Git operation. This invocation did not reach the campaign or reserve a directory. Preserved the log privately and paused for clarification. [Aggregate status](../experiments/stage6e1/validation.json) records missing comparisons explicitly.
 
 - Reconciled the six historical reference rows, twelve window counts and 2,712 retained commits with published evidence. No fresh account, attribution, coverage, model or sensitivity result was obtained.
 - Added two offline regression tests for startup conditions using mocked campaign entry. All 161 tests passed on the review branch. Dependency, source and arithmetic checks, the synthetic demonstration and local documentation link checks passed.
 - The [release review](public_release_checklist.md) covered the merged history, 19 PRs, five issues, six comments, 72 CI logs and inventory of artifacts and caches. Recommended MIT for original software subject to rights review. No license was applied and no visibility or history was changed.
 
-Further live invocation requires a new decision. Independent acceptance, historical privacy and publication rights remain unresolved.
+At this point the operator stopped for a decision. Independent acceptance, historical privacy and publication rights remain unresolved.
+
+### 2026-12-23 · Stage 6E.1 · Clarification before reservation
+
+After reviewing the startup failure the student explicitly authorized correcting the credential guard and starting the one controlled campaign. The earlier invocation had neither reserved an attempt nor contacted a study endpoint. Its private log was retained. The corrected launcher allows the credential at the driver's initial check and approved API calls, withholding it from Git subprocesses. A dry check with an invented credential and simulated HTTP responses passed without network use, history traversal or reservation. All original limits, sources, comparison rules and the isolated clone remain unchanged.
+
+### 2026-12-23 · Stage 6E.1 · Controlled attempt concluded
+
+The [one campaign](../experiments/stage6e1/README.md) started at 14:23:14 UTC and stopped at 14:23:16 UTC. Four REST requests for Flask succeeded, two per window. The driver reached the independent history check. The operation log records one Git fetch launch and no graph walk. A Git subprocess failed before traversal. The evidence cannot distinguish the fetch itself from the following shallow check or establish the underlying cause. Count one of six Git cases against the ceiling. No retry or additional case was attempted.
+
+No input packet or match receipt was saved. All twelve independent coverage comparisons and empirical equivalence remain unresolved. No replay or new experiment ran. The start and failure records are retained in the private reservation. A separate local integrity sidecar verified both records and six process logs twice. The original data and published results remain unchanged.
+
+A third synthetic regression test reproduces failure of the history step after four successful requests. It verifies the stop, sanitized ledger, absence of case outputs and no scoring. The pinned dependencies, aggregate checks and full branch suite passed with 162 tests. The [assessment](assessment_gap_analysis.md) keeps independent review open. The authorization is spent. Stop at Stage 6E.1.

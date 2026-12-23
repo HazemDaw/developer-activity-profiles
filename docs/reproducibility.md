@@ -2,7 +2,7 @@
 
 **ITMO Master's Research Project · Stage 6E.1 · 23 December 2026**
 
-**A fresh clone supports arithmetic verification and an offline demonstration.** The [Stage 6E.1 startup failure](../experiments/stage6e1/README.md) occurred before study traffic or output reservation. Empirical reconstruction remains unverified. Read the [machine-readable status](../experiments/stage6e1/validation.json) before interpreting the offline results.
+**A fresh clone supports arithmetic verification and an offline demonstration.** The [Stage 6E.1 campaign](../experiments/stage6e1/README.md) stopped during the pinned Git step for Flask after four successful REST requests. Zero of twelve windows achieved verified coverage. Empirical reconstruction remains unconfirmed. See the [machine-readable status](../experiments/stage6e1/validation.json).
 
 ## Reviewer quick start
 
@@ -21,7 +21,7 @@ The [environment](../pyproject.toml) fixes NumPy 2.3.5, SciPy 1.16.3, scikit-lea
 | Command | Expected result at this revision | Scope |
 | --- | --- | --- |
 | `pip check` via Python | No broken requirements | Package compatibility. Exact analytical pins are also checked by the reconstruction command. |
-| Unit tests | 161 tests on the Stage 6E.1 review branch, 159 at the validation revision | Synthetic records and offline software checks, including guards for partial evidence and drift. |
+| Unit tests | 162 tests on the Stage 6E.1 review branch, 159 at the validation revision | Synthetic records and offline software checks, including guards for partial evidence and drift. |
 | `scripts.reconstruct check` | Six pins and reference hashes, 40 eligible original initialization scores, 50 supplementary initialization scores, 17 A, 17 B and 13 C temporal entries, 13 fully comparable triples | Includes repeated real populations and deliberate omissions. The command checks exact arithmetic on existing published tables. |
 | `scripts.reconstruct demo` | Six invented histories, four fully eligible reference comparisons | Exercises metadata and pagination, pre-exclusion coverage against a parent graph, eligibility, three fits and sensitivities. These counts describe the fixture alone. |
 
@@ -35,7 +35,7 @@ The [standalone arithmetic verifier](../scripts/verify_stage6d.py) also runs as 
 | --- | --- | --- | --- |
 | Published JSON and aggregate checks | No | Arithmetic of reported ARIs, paired margins, omitted scores and contrasts, seed summaries and original replication tally | Operational now. A correct table can still come from incorrect assignments. |
 | Synthetic reconstruction | No | Known-input coverage, control flow, exclusion, leakage, fitting and failure behavior | Operational now. It cannot establish historical observations. |
-| New reconstruction at the six stored tips | No | If validated, repeat collection, verify history, rebuild measurements and compare all reported analyses | The first invocation stopped before acquisition. Further live invocation requires a new decision. |
+| New reconstruction at the six stored tips | No | If validated, repeat collection, verify history, rebuild measurements and compare all reported analyses | The single campaign failed before graph verification. The attempt is spent. No further invocation is authorized. |
 | Controlled replay of sealed snapshots | Yes | Audit the historical inputs, preparation and reported fits against original receipts | Locally operational. Requires custodian access, an independent operator and agreement on assessment acceptability. |
 | Controlled derived-feature replay | Requires protected preparation, then only the candidate for model fitting | Reproduce W1 fitting, W2 assignments and comparison arithmetic from measures | [Private feasibility confirmed](derived_dataset_feasibility.md). No table is distributed. Original coverage, exclusions and human identity cannot be verified from these rows. |
 
@@ -59,7 +59,7 @@ Expect a clean status, only `data/.gitkeep` tracked, and the proposed private ou
 
 ### Conditional empirical procedure
 
-**Stop here without fresh operator authorization.** Do not reuse the original collection or recovery commands. The [bounded plan](reconstruction_validation_plan.md) specifies how to record authorization, verify current service and quota availability, preserve evidence and stop on discrepancies. A reviewer must keep credential material out of command arguments, output, shell history, Git and persistent configuration. Use a short-lived, read-only credential provided by an approved process-level secret mechanism. Verify availability without printing it. The startup check and the HTTP transport both require access. Test any process wrapper with an invented value and mocked network first.
+**Stop here without fresh operator authorization.** Do not reuse the original collection or recovery commands. The [bounded plan](reconstruction_validation_plan.md) specifies how to record authorization, verify current service and quota availability, preserve evidence and stop on discrepancies. A reviewer must keep credential material out of command arguments, output, shell history, Git and persistent configuration. Use a short-lived, read-only credential provided by an approved process-level secret mechanism. Verify availability without printing it. The startup check and the HTTP transport both require access. Test any process wrapper with an invented value and mocked network first. Before any future validation, investigate the Git failure on a separately approved non-study fixture in the same isolation context. Local Git fixture success and REST access alone cannot verify the HTTPS fetch path.
 
 1. With the separately approved clean environment and an unused evidence location, invoke `python -m scripts.reconstruct live --independent-validation-authorized` exactly once. Record times, revision and counts privately. Never switch pins or initiate an automatic retry. On any failure preserve the private attempt and stop. A pre-reservation failure may have only a launcher log.
 2. Only on a complete match, remove the credential and disconnect network access. From the same clean checkout run `python -m scripts.reconstruct replay`. Require a second match, the same request ledger and unchanged evidence inventory. The replay makes no study requests.
@@ -75,6 +75,7 @@ Expect a clean status, only `data/.gitkeep` tracked, and the proposed private ou
 | [Stage 6B.4](../experiments/stage6b4/reproduction.md) | Four independent replication cases, original tally and disclosure-filtered sensitivities | Both sealed directories and the pinned dependency/source inventory. The original verifier also takes two fresh replay directories with private assignments, full centers, checksums and receipts. Private backups support recovery and are unnecessary for normal offline replay. |
 | [S1.0](supplementary_component_protocol.md) and [Stage 6D](../experiments/stage6d/reproduction.md) | Post-hoc log-volume control, all three contrasts, gates and sensitivities | All three historical archive roots for the original driver. It validates earlier A and C outputs before accepting B. `data/stage6d/` holds fresh outputs. The independent pathway below instead supplies verified reconstructed windows to the frozen comparison functions. |
 | Stage 6E | [Manifest](../scripts/reconstruction.json), [source checks](../scripts/reconstruction_checks.py), [reconstruction driver](../scripts/reconstruct.py) | No historical paths for check, demo or the fresh acquisition path. A successful authorized acquisition creates its own ignored evidence directory. Its subsequent offline replay depends only on that new evidence and the tracked project. The [private feasibility verifier](../scripts/verify_derived.py) intentionally uses the three original roots. |
+| Stage 6E.1 | [Incident and aggregate evidence](../experiments/stage6e1/README.md) | The separate restricted clone has an incomplete reservation. Retain the protected start and failure records, private logs and local integrity sidecar. There is no replayable input inventory. Do not remove the reservation or rerun acquisition. |
 
 Rejected author and bot records were counted during collection. The minimized historical files cannot recover discarded raw response bodies. Checksums demonstrate consistency with stored evidence and do not prove that the service was complete or that a historical attribution was correct.
 

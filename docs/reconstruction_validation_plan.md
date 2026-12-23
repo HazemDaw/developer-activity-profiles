@@ -1,6 +1,6 @@
 # Bounded live validation of independent reconstruction
 
-**Stage 6E.1 · 23 December 2026.** The student separately authorized one controlled validation of the procedure below at the [PR #24 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/f7fe125249a9f4d85e67d8f7af77afdcf2e5b810). See the [execution record](../experiments/stage6e1/README.md) before considering any commands. A reader has no standing permission to launch another campaign. The remainder preserves the original plan and the status at proposal time.
+**Stage 6E.1 · 23 December 2026.** The student separately authorized one controlled validation of the procedure below at the [PR #24 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/f7fe125249a9f4d85e67d8f7af77afdcf2e5b810). See the [execution record](../experiments/stage6e1/README.md) before considering any commands. The campaign terminated during the Flask Git check. The single attempt is spent. No repeat is authorized. The remainder preserves the original plan and the status at proposal time.
 
 **Status on 22 December 2026.** The student authorized offline validation only. The live path is implemented and unvalidated against current GitHub responses. The commands in the conditional section have not been executed. This is a separate verification proposal. It grants no new requests under v1.0, E1.0 or R1 and proposes no change to the original scientific analyses.
 

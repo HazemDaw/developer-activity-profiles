@@ -48,10 +48,10 @@
     "pinned_fetches": 0,
     "traversals": 0
   },
-  "outcome": "stopped_before_campaign",
-  "campaigns_started": 0,
-  "study_rest": 0,
-  "pinned_fetches": 0,
+  "outcome": "incomplete_pinned_history",
+  "campaigns_started": 1,
+  "study_rest": 4,
+  "pinned_fetches": 1,
   "traversals": 0,
   "completed_windows": 0,
   "published_reference": {
@@ -169,7 +169,24 @@
       "w1": null,
       "w2": null,
       "returning": null,
-      "coverage": "not_attempted"
+      "coverage": "unverified",
+      "rest_events": {
+        "w1": {
+          "metadata_http": 200,
+          "commit_page_http": [
+            200
+          ]
+        },
+        "w2": {
+          "metadata_http": 200,
+          "commit_page_http": [
+            200
+          ]
+        }
+      },
+      "api_windows_passed_collection_checks": 2,
+      "api_pre_exclusion_sha_overlap": 0,
+      "packet_saved": false
     },
     "pytest-dev/pytest": {
       "w1": null,
@@ -215,5 +232,21 @@
     "metadata_drift": "not_evaluated",
     "offline_replay_of_new_inputs": "not_evaluated"
   },
-  "historical_archive_bytes": "outside_scope"
+  "historical_archive_bytes": "outside_scope",
+  "git_cases_charged": 1,
+  "retries": 0,
+  "campaign": {
+    "correction_authorized": true,
+    "reservation_created": true,
+    "started_utc": "2026-12-23T14:23:14.418357Z",
+    "stopped_utc": "2026-12-23T14:23:16.825254Z",
+    "stop_case": "pallets/flask",
+    "exception": "CalledProcessError",
+    "phase": "git_fetch_or_subsequent_shallow_check_before_rev_list",
+    "underlying_cause": null,
+    "verified_private_files": 8,
+    "sealed_receipt": false,
+    "empirical_replay": false,
+    "automatic_restart_permitted": false
+  }
 }

@@ -1,6 +1,7 @@
 """Invented cases only. These tests never contact GitHub or load any historical archive."""
 from copy import deepcopy
 from pathlib import Path
+from subprocess import CalledProcessError
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -257,6 +258,33 @@ class ReconstructionTests(unittest.TestCase):
             (path / "inputs/flask.json").write_bytes(b"corrupt")
             with self.assertRaisesRegex(ValueError, "inventory"):
                 rec.replay_private(path, source)
+
+    def test_git_failure_after_both_windows_preserves_events_and_stops_before_scoring(self):
+        case, _, cap = rec.plan()[0]
+        fixture = Fixture()
+        client = transport(case, fixture)
+        history_calls = []
+
+        def failed_history(case, pin):
+            history_calls.append((case, pin))
+            raise CalledProcessError(1, ["git", "fetch"], stderr=b"private diagnostics")
+
+        specs = [(case, fixture.pin, cap), rec.plan()[1]]
+        with tempfile.TemporaryDirectory() as temp, patch.object(rec, "plan", return_value=specs), \
+                patch.object(rec, "replay_private") as scoring:
+            path = Path(temp) / "attempt"
+            with self.assertRaisesRegex(ValueError, "pinned history"):
+                rec.campaign(client, failed_history, {"code_revision": "fixture"}, path)
+            self.assertEqual(history_calls, [(case, fixture.pin)])
+            self.assertEqual({p.name for p in path.iterdir()}, {"start.json", "failure.json"})
+            audit = rec.read(path / "failure.json")
+            self.assertEqual((audit["case"], audit["exception"]), (case.repo, "CalledProcessError"))
+            self.assertEqual(audit["requests"], client.total)
+            self.assertEqual([[e["request"] for e in audit["events"][w]] for w in rec.WINDOWS],
+                             [[1, 2], [3, 4]])
+            self.assertNotIn("private diagnostics", str(audit))
+            self.assertNotIn("author_id", str(audit))
+            scoring.assert_not_called()
 
     def test_failure_is_preserved_and_no_restart(self):
         with tempfile.TemporaryDirectory() as temp:
