@@ -53,11 +53,14 @@ python -m pip check
 python -m unittest discover -s tests -v
 python -m scripts.reconstruct check
 python -m scripts.reconstruct demo
+python -m scripts.verify_stage6e3
 ```
 
-The check validates pinned software, reference hashes, case pins and published numerical comparisons. The demonstration uses invented records and parent graphs. Neither command establishes that GitHub would return the same historical author associations today.
+The first check verifies analytical pins, fingerprints and numerical comparisons. The demonstration uses invented records. The last check reconciles the reported reconstruction ledger, populations, eligible comparisons and omissions with the published evidence.
 
-The [reviewer guide](docs/reproducibility.md) separates aggregate verification, protected snapshot replay, [derived-data feasibility](docs/derived_dataset_feasibility.md) and independent reconstruction. The [Stage 6E.1 validation](experiments/stage6e1/README.md) stopped during Flask’s pinned Git check after four successful REST requests. No window achieved verified coverage. The [aggregate record](experiments/stage6e1/validation.json) distinguishes verified arithmetic from the pending empirical comparison. The [Stage 6E.2 correction](experiments/stage6e2/README.md) passed three restricted Windows checks on the [optional public fixture](docs/reproducibility.md#optional-public-git-fixture). The [proposed recovery](docs/reconstruction_recovery_plan.md) requires separate authorization. No live retrieval is part of the reviewer quick start. See the [release checklist](docs/public_release_checklist.md) for publication risks.
+**[Stage 6E.3 validation](experiments/stage6e3/README.md)** recovered all twelve windows and reproduced all reported analyses in an isolated project-team run. [Stage 6E.1](experiments/stage6e1/README.md) remains recorded as a failed attempt. The approved replay matched numerically. A supplementary check found a byte difference in the public 6B.4 JSON serialization. See the [machine-readable record](experiments/stage6e3/validation.json) for the limits of the comparison.
+
+Independent external verification remains open. The [reviewer guide](docs/reproducibility.md) describes a protected offline replay for the committee. Both live campaigns are spent. Keep all reconstructed data private under the [release checklist](docs/public_release_checklist.md).
 
 ### Replay the Stage 3 collector preflight
 
@@ -98,7 +101,7 @@ The report keeps group sizes and medians even when a fitted method cannot be sco
 
 ## Reproduce the Stage 5B coverage report
 
-Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. A fresh clone can run the synthetic tests. Reproducing the original account tables or the [Stage 5C primary analysis](experiments/stage5c/README.md#implementation-limits-and-reproducibility) requires the local archive. See the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md).
+Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. A fresh clone can run the synthetic tests. The original [Stage 5C driver](experiments/stage5c/README.md#implementation-limits-and-reproducibility) requires the historical local archive. The separate [reconstruction replay](docs/reproducibility.md#committee-replay) verifies the analysis from its own sealed inputs. See the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md).
 
 Follow the [Stage 6A offline replay](experiments/stage6a/README.md#offline-reproduction) for the [prespecified secondary analyses](docs/empirical_study_design.md#prespecified-secondary-analyses). The [aggregate JSON](experiments/stage6a/results.json) includes the primary comparison, seed checks, merge exclusion and common returners. The original snapshots stay private.
 
