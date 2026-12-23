@@ -1,0 +1,74 @@
+{
+  "stage": "6E.2",
+  "date_utc": "2026-12-23",
+  "base": "50a1b0ecf62e48ddb75902e2456f9204eb51277d",
+  "implementation": "a808e589d9c79c41c42d0e4b945280b37e98c950",
+  "environment": {
+    "platform": "Windows",
+    "git": "2.51.0.windows.1",
+    "python": "3.11.5",
+    "trust": "Git for Windows CA bundle",
+    "ca_count": 150,
+    "certificate_verification": true,
+    "restricted_access_probes_denied": 4
+  },
+  "fixture": {
+    "repo": "octocat/Spoon-Knife",
+    "pin": "d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9",
+    "reachable": 3,
+    "graph_sha256": "587f7b249846fa9fa853f01d036c2844200c2cc5871103db8a2e3e005800df03"
+  },
+  "restricted_baseline": {
+    "operation": "fetch",
+    "exit_code": 128,
+    "diagnostic": "Schannel AcquireCredentialsHandle SEC_E_NO_CREDENTIALS (0x8009030E)",
+    "init": "passed",
+    "shallow_check": "not_reached",
+    "rev_list": "not_reached",
+    "cleanup": "passed"
+  },
+  "restricted_negative_control": {
+    "openssl_missing_ca": "rejected",
+    "operation": "fetch",
+    "exit_code": 128
+  },
+  "corrected_restricted_executions": [
+    {
+      "completed_utc": "2026-12-23T14:43:54.6962801Z",
+      "fresh_process": true,
+      "exit_code": 0,
+      "shallow": false,
+      "reachable": 3,
+      "graph_matches": true,
+      "cleanup": "passed"
+    },
+    {
+      "completed_utc": "2026-12-23T14:43:55.9608189Z",
+      "fresh_process": true,
+      "exit_code": 0,
+      "shallow": false,
+      "reachable": 3,
+      "graph_matches": true,
+      "cleanup": "passed"
+    },
+    {
+      "completed_utc": "2026-12-23T14:43:57.2234902Z",
+      "fresh_process": true,
+      "exit_code": 0,
+      "shallow": false,
+      "reachable": 3,
+      "graph_matches": true,
+      "cleanup": "passed"
+    }
+  ],
+  "tests": {
+    "ordinary_windows": 174,
+    "restricted_windows": 174
+  },
+  "prior_evidence_files_reverified": 8,
+  "study_rest_requests": 0,
+  "study_fetches": 0,
+  "study_graph_walks": 0,
+  "empirical_replay": false,
+  "recovery_authorized": false
+}

@@ -268,3 +268,14 @@ The [one campaign](../experiments/stage6e1/README.md) started at 14:23:14 UTC an
 No input packet or match receipt was saved. All twelve independent coverage comparisons and empirical equivalence remain unresolved. No replay or new experiment ran. The start and failure records are retained in the private reservation. A separate local integrity sidecar verified both records and six process logs twice. The original data and published results remain unchanged.
 
 A third synthetic regression test reproduces failure of the history step after four successful requests. It verifies the stop, sanitized ledger, absence of case outputs and no scoring. The pinned dependencies, aggregate checks and full branch suite passed with 162 tests. The [assessment](assessment_gap_analysis.md) keeps independent review open. The authorization is spent. Stop at Stage 6E.1.
+
+## 2026-12-23 · Stage 6E.2 · Git transport diagnosis and recovery preparation
+
+Verified the [PR #25 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/25) at `50a1b0e`. The student authorized a separate technical fixture and planning only. The eight saved Stage 6E.1 evidence files verified before and after the checks. No study endpoint, empirical experiment, new study reconstruction, license grant, visibility change or history rewrite was involved.
+
+- The original pinned Git helper passed on Spoon-Knife under ordinary Windows permissions. With process restrictions it failed at fetch with exit 128 and Schannel `SEC_E_NO_CREDENTIALS`. Independent controls and limitations appear in the [technical report](../experiments/stage6e2/README.md). Stage 6E.1 lacked the diagnostic needed to establish the same root cause conclusively.
+- The [reconstruction transport](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/a808e589d9c79c41c42d0e4b945280b37e98c950) uses the verified Git for Windows CA bundle and process-specific OpenSSL selection. It reports fixed diagnostic fields and retains the original graph validator and source fingerprints. Three independent restricted fixture executions returned the same complete three-commit graph, with successful cleanup.
+- All 174 tests passed in both ordinary and restricted Windows processes. Dependency checks, the six-case synthetic demonstration, aggregate arithmetic and source fingerprints passed. The [reviewer guide](reproducibility.md) separates offline checks, the optional fixture and conditional study validation.
+- The [proposed supplementary campaign](reconstruction_recovery_plan.md) would charge four earlier study REST requests and one Git case alongside at most 852 additional requests and six Git cases. This requires separate approval. The [publication decision list](public_release_checklist.md#stage-6e2-decision-list) distinguishes release blockers from assessment issues and optional improvements.
+
+Stop at Stage 6E.2. The single earlier authorization remains spent.
