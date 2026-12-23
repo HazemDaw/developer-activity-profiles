@@ -279,3 +279,16 @@ Verified the [PR #25 merge](https://github.com/HazemDaw/itmo-nir-developer-profi
 - The [proposed supplementary campaign](reconstruction_recovery_plan.md) would charge four earlier study REST requests and one Git case alongside at most 852 additional requests and six Git cases. This requires separate approval. The [publication decision list](public_release_checklist.md#stage-6e2-decision-list) distinguishes release blockers from assessment issues and optional improvements.
 
 Stop at Stage 6E.2. The single earlier authorization remains spent.
+
+## 2026-12-23 · Stage 6E.3 · Recovery authorization before study access
+
+The student explicitly approved the [supplementary plan](reconstruction_recovery_plan.md) at [a74c5b7](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/a74c5b7c3809d90cb59d0effb872acf5a885f21c) and separately authorized one controlled technical reconstruction. Verified the [PR #26 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/26) at `5b1b9b5daa4b7d9e1ce3977ed22dfef0964d4293`. The merged tree matches the reviewed revision. The Git transport and orchestration are unchanged from `a808e58`. The project team operates the isolated worker with Codex assistance. This provides no external reviewer attestation or supervisor approval.
+
+| Validation resource | Prior charge | Additional authorization | Cumulative limit |
+| --- | ---: | ---: | ---: |
+| Campaigns | 1 | 1 | 2 |
+| Study REST requests | 4 | 852 | 856 |
+| Pinned Git cases including failed fetches | 1 | 6 | 7 |
+| Automatic retries | 0 | 0 | 0 |
+
+The original empirical results, prior failure and technical fixture outcomes were already known. The eight prior incident checksums passed before preparation. Preserve the earlier reservation. Use only a distinct private Stage 6E.3 clone on the Windows workstation, with ignored `data/reconstruction-v1/` inside it and checkout identities recorded privately. No additional study access is allowed unless the isolation, software, fixture, authentication and quota checks all pass. Stop on failure. The original acquisition ledgers, scientific protocols and conclusions remain unchanged.
