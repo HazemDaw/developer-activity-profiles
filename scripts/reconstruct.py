@@ -1,7 +1,9 @@
 """Independent, fixed-pin reconstruction. No CLI network access without explicit approval."""
 import argparse
+from contextlib import contextmanager
 from functools import partial
 from hashlib import sha256
+import json
 import os
 import subprocess
 
@@ -9,7 +11,7 @@ from experiments.replication.acquire import metadata
 from experiments.replication.config import (
     CASES, PROJECT, WINDOWS, Case, encode, read, save, seal, utc_now, verify,
 )
-from experiments.replication.history import fetch_history, inspect_history, sha_digest
+from experiments.replication.history import sha_digest
 from experiments.replication.synthetic import Fixture, fake_metadata
 from experiments.replication.transport import Client, Response, github_get, verified_context
 from experiments.replication.verify import check_window, diagnostics
@@ -20,11 +22,23 @@ from nir_devprofiles.github_api import (
 from nir_devprofiles.volume import window_provenance
 from scripts.component_comparison import original_runs, supplement
 from scripts.reconstruction_checks import MANIFEST, check_sources, published_checks, retained_signature
+from scripts.reconstruction_git import HistoryError, check_graph, fetch_history
 from scripts.stage6d import reproduce
 
 EXP = PROJECT / "experiments"
 OUT = PROJECT / "data/reconstruction-v1"
 LIMIT = 852  # Two metadata lookups per case, plus 2 * (2 * 10 + 4 * 100) pages.
+
+
+@contextmanager
+def without_api_token():
+    """Keep the CLI's REST credential out of local Git checks in this serial driver."""
+    token = os.environ.pop("GITHUB_TOKEN", None)
+    try:
+        yield
+    finally:
+        if token is not None:
+            os.environ["GITHUB_TOKEN"] = token
 
 
 def plan():
@@ -89,7 +103,7 @@ def acquire_case(case, pin, cap, client, history, events):
         events[w] = []
         windows[w], included[w] = acquire_window(case, pin, cap, w, client, events[w])
     require(included["w1"].keys().isdisjoint(included["w2"]), "Cross-window overlap")
-    proof = inspect_history(history(case, pin), pin, included)
+    proof = check_graph(history(case, pin), pin, included)
     return {"windows": windows, "proof": proof, "events": events}
 
 
@@ -234,9 +248,13 @@ def campaign(client, history, source, path):
         return total
     except Exception as exc:
         # The event ledger contains only transport diagnostics, never the API response.
-        save(path / "failure.json", {"phase": phase, "case": current, "time": utc_now(),
-                                     "requests": client.total, "events": events,
-                                     "exception": type(exc).__name__})
+        failure = {"phase": phase, "case": current, "time": utc_now(),
+                   "requests": client.total, "events": events, "exception": type(exc).__name__}
+        if isinstance(exc, HistoryError):
+            failure["git"] = exc.report
+        save(path / "failure.json", failure)
+        if isinstance(exc, HistoryError):
+            raise
         raise ValueError(f"Independent validation stopped at {phase}. Preserve this attempt.") from None
 
 
@@ -245,9 +263,12 @@ def live(source):
             "Use a clean checkout and a token supplied privately")
     require(OUT.resolve() == OUT and not OUT.exists() and not OUT.is_symlink(),
             "Independent validation already reserved or unsafe path")
-    require(subprocess.run(["git", "check-ignore", "-q", "data/reconstruction-v1/inputs/a.json"]).returncode == 0
-            and not subprocess.check_output(["git", "ls-files", "data/reconstruction-v1"]),
-            "Private output must be ignored")
+    with without_api_token():
+        require(subprocess.run(["git", "check-ignore", "-q", "data/reconstruction-v1/inputs/a.json"],
+                               capture_output=True).returncode == 0
+                and not subprocess.check_output(["git", "ls-files", "data/reconstruction-v1"],
+                                                stderr=subprocess.PIPE),
+                "Private output must be ignored")
     profile = "git-windows" if os.name == "nt" else "system"
     verified_context(profile)
     return campaign(Client(partial(github_get, profile=profile)), fetch_history, source, OUT)
@@ -260,7 +281,8 @@ def main():
     args = parser.parse_args()
     if (args.mode == "live") != args.independent_validation_authorized:
         parser.error("Live validation requires separate explicit authorization. Use demo for offline checks.")
-    source = check_sources()
+    with without_api_token():
+        source = check_sources()
     require(len(plan()) == 6, "Missing case")
     if args.mode == "check":
         print("Verified published arithmetic, including repeated populations:", published_checks())
@@ -275,4 +297,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except HistoryError as exc:
+        print(json.dumps(exc.report, sort_keys=True))
+        raise SystemExit("Independent history check stopped. Preserve the attempt.") from None
