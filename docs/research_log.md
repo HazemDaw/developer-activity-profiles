@@ -238,3 +238,11 @@ Verified the [PR #23 merge](https://github.com/HazemDaw/itmo-nir-developer-profi
 - The [release audit](public_release_checklist.md) covered the baseline tracked files, branches, reachable blobs, messages and metadata. Current documentation removes obsolete contacts and private planning details. Historical copies remain. The [assessment update](assessment_gap_analysis.md) records the current ITMO disclosure and independent verification questions.
 
 Stop for review. The [live validation proposal](reconstruction_validation_plan.md) requires separate authorization. Resolve independent review, AI disclosure, rights and historical exposure before considering a public release.
+
+## 2026-12-23 · Stage 6E.1 · Authorization and isolation
+
+The student explicitly authorized one [bounded validation](reconstruction_validation_plan.md) of six existing pins in the original two periods, up to 852 study REST requests and six Git traversals with no retries. The project team is operating the procedure with Codex assistance. This is a technical check of archive independence. External review and acceptance by Sergey remain open. No new scientific comparison or publication of records is authorized.
+
+Verified the [PR #24 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/24) at `f7fe125249a9f4d85e67d8f7af77afdcf2e5b810`. Prepared a private, single-branch clone of that revision without local Git object sharing or a remote. The restricted Windows process could not open the original checkout's README or enumerate any of the three archive roots. Only `data/.gitkeep` was present under the clone's data directory. Reserved location for any new evidence is the ignored `data/reconstruction-v1/` in that separate checkout.
+
+After PyPI connection interruptions, installation used cached wheels offline. A synthetic Git fixture initially failed because Git could not traverse a profile path. A separate restricted scratch directory resolved this without changing study code. Dependency and fingerprint checks, the aggregate verifier, the synthetic demonstration and all 159 tests passed before any study requests.
