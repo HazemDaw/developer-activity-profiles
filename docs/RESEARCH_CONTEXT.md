@@ -1,6 +1,6 @@
 # Research context and decision register for Codex
 
-**Updated 2026-12-22.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
+**Updated 2026-12-23.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
 
 ## 1. Formal academic facts (confirmed by the student)
 
@@ -41,6 +41,7 @@
 | 22 December 2026 · Stage 6C | The student relayed preliminary support from Sergey for an exploratory first investigation and his request for deeper analysis and a promising next step. The [discussion](scientific_discussion.md), [validity review](threats_to_validity.md) and [future directions](future_research.md) respond to that request. |
 | 22 December 2026 · Stage 6D | The student authorized one post-hoc offline component comparison on the existing six cases. [S1.0](supplementary_component_protocol.md) was committed before the new fits. The [supplementary results](../experiments/stage6d/README.md) are separate from v1.0 and E1.0. |
 | 22 December 2026 · Stage 6E | The student authorized the reproducibility and publication audit, synthetic reconstruction tests and a private feasibility check of the existing calculations. [Reviewer guide](reproducibility.md) and [release decisions](public_release_checklist.md). No live reconstruction or public release was authorized. |
+| 23 December 2026 · Stage 6E.1 | The student authorized a single bounded reconstruction of the six fixed case histories for verification. The [validation report](../experiments/stage6e1/README.md) distinguishes software checks, archive isolation and empirical evidence. No new scientific study or public release was authorized. |
 | Pending | Confirmation of the narrowed scope, theoretical coverage of expertise and subjective characteristics, and an acceptable independent reproduction route. No further experiment, dataset release or visibility change is authorized. |
 
 The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline confirmed by the student is 11 January 2027 at 23:59.

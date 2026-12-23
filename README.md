@@ -57,7 +57,7 @@ python -m scripts.reconstruct demo
 
 The check validates pinned software, reference hashes, case pins and published numerical comparisons. The demonstration uses invented records and parent graphs. Neither command establishes that GitHub would return the same historical author associations today.
 
-The [reviewer guide](docs/reproducibility.md) separates aggregate verification, protected snapshot replay, [derived-data feasibility](docs/derived_dataset_feasibility.md) and independent reconstruction. The [live plan](docs/reconstruction_validation_plan.md) needs separate authorization and validation. No live retrieval is part of the reviewer quick start. See the [release checklist](docs/public_release_checklist.md) for publication risks.
+The [reviewer guide](docs/reproducibility.md) separates aggregate verification, protected snapshot replay, [derived-data feasibility](docs/derived_dataset_feasibility.md) and independent reconstruction. The [Stage 6E.1 validation](experiments/stage6e1/README.md) stopped at startup before any study requests. The [aggregate record](experiments/stage6e1/validation.json) distinguishes verified arithmetic from the pending empirical comparison. Any further invocation requires separate authorization. No live retrieval is part of the reviewer quick start. See the [release checklist](docs/public_release_checklist.md) for publication risks.
 
 ### Replay the Stage 3 collector preflight
 

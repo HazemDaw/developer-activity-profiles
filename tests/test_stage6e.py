@@ -40,6 +40,48 @@ class ReconstructionTests(unittest.TestCase):
                 rec.main()
             network.assert_not_called()
 
+    def test_startup_rejects_missing_credential_or_dirty_source_before_reservation(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(rec, "OUT", Path(tmp).resolve() / "attempt") as target, \
+                patch.object(rec, "campaign") as campaign, patch.object(rec, "subprocess") as git:
+            for dirty, value in ((False, None), (False, "  "), (True, "fixture")):
+                with self.subTest(dirty=dirty, supplied=bool(value)), \
+                        patch.dict(rec.os.environ, {}, clear=True), \
+                        self.assertRaisesRegex(ValueError, "clean checkout and a token"):
+                    if value is not None:
+                        rec.os.environ["GITHUB_TOKEN"] = value
+                    rec.live({"dirty": dirty})
+            git.run.assert_not_called()
+            campaign.assert_not_called()
+            self.assertFalse(target.exists())
+
+    def test_startup_requires_private_unused_output_and_verified_trust(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(rec, "OUT", Path(tmp).resolve() / "attempt") as target, \
+                patch.dict(rec.os.environ, {"GITHUB_TOKEN": "fixture"}), \
+                patch.object(rec, "subprocess") as git, patch.object(rec, "verified_context") as tls, \
+                patch.object(rec, "campaign", return_value=0) as campaign:
+            source = {"dirty": False}
+            for ignored, tracked in ((False, False), (True, True)):
+                git.run.return_value.returncode = 0 if ignored else 1
+                git.check_output.return_value = b"tracked" if tracked else b""
+                with self.assertRaisesRegex(ValueError, "must be ignored"):
+                    rec.live(source)
+            tls.assert_not_called()
+            git.check_output.return_value = b""
+            tls.side_effect = ValueError("untrusted")
+            with self.assertRaisesRegex(ValueError, "untrusted"):
+                rec.live(source)
+            campaign.assert_not_called()
+            tls.side_effect = None
+            self.assertEqual(rec.live(source), 0)
+            self.assertEqual(campaign.call_args.args[0].total, 0)
+            self.assertEqual(campaign.call_args.args[1:], (rec.fetch_history, source, target))
+            target.mkdir()
+            with self.assertRaisesRegex(ValueError, "already reserved"):
+                rec.live(source)
+            campaign.assert_called_once()
+
     def test_source_and_manifest_drift_stop_before_network(self):
         with patch.object(checks, "provenance", return_value={}), \
                 patch.object(checks, "fingerprints", return_value={}), \

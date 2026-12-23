@@ -246,3 +246,13 @@ The student explicitly authorized one [bounded validation](reconstruction_valida
 Verified the [PR #24 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/24) at `f7fe125249a9f4d85e67d8f7af77afdcf2e5b810`. Prepared a private, single-branch clone of that revision without local Git object sharing or a remote. The restricted Windows process could not open the original checkout's README or enumerate any of the three archive roots. Only `data/.gitkeep` was present under the clone's data directory. Reserved location for any new evidence is the ignored `data/reconstruction-v1/` in that separate checkout.
 
 After PyPI connection interruptions, installation used cached wheels offline. A synthetic Git fixture initially failed because Git could not traverse a profile path. A separate restricted scratch directory resolved this without changing study code. Dependency and fingerprint checks, the aggregate verifier, the synthetic demonstration and all 159 tests passed before any study requests.
+
+### 2026-12-23 · Stage 6E.1 · Startup stop and release audit
+
+One non-study quota check returned HTTP 200 with 4,999 requests available. The [live command](../experiments/stage6e1/README.md) stopped at its initial credential check. The local launcher withheld the credential until the transport call, too late for the startup check. The isolated log showed no study request or pinned Git operation. The campaign never reserved a directory. Preserved the log privately and stopped without another invocation. [Aggregate status](../experiments/stage6e1/validation.json) records missing comparisons explicitly.
+
+- Reconciled the six historical reference rows, twelve window counts and 2,712 retained commits with published evidence. No fresh account, attribution, coverage, model or sensitivity result was obtained.
+- Added two offline regression tests for startup conditions using mocked campaign entry. All 161 tests passed on the review branch. Dependency, source and arithmetic checks, the synthetic demonstration and local documentation link checks passed.
+- The [release review](public_release_checklist.md) covered the merged history, 19 PRs, five issues, six comments, 72 CI logs and inventory of artifacts and caches. Recommended MIT for original software subject to rights review. No license was applied and no visibility or history was changed.
+
+Further live invocation requires a new decision. Independent acceptance, historical privacy and publication rights remain unresolved.

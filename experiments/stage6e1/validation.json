@@ -1,0 +1,219 @@
+{
+  "stage": "6E.1",
+  "revision": "f7fe125249a9f4d85e67d8f7af77afdcf2e5b810",
+  "operator": "project_team_with_Codex",
+  "external_reviewer_attestation": false,
+  "authorization": {
+    "study_rest_limit": 852,
+    "pinned_traversal_limit": 6,
+    "attempt_limit": 1,
+    "retries": 0
+  },
+  "setup": {
+    "fresh_clone": true,
+    "restricted_windows_process": true,
+    "access_denied_to_original_archive_directories": 3,
+    "python": "3.11.5",
+    "git": "2.51.0.windows.1",
+    "openssl": "3.0.9",
+    "verified_ca_count": 150,
+    "non_study_quota_requests": 1,
+    "quota_http": 200,
+    "quota_remaining": 4999,
+    "quota_limit": 5000,
+    "offline_tests_passed_at_revision": 159
+  },
+  "offline": {
+    "manifest_and_fingerprints": "match",
+    "synthetic_histories": 6,
+    "fully_eligible_synthetic_triples": 4,
+    "published_temporal_entries": {
+      "A": 17,
+      "B": 17,
+      "C": 13
+    },
+    "published_complete_triples": 13,
+    "published_eligible_initializations": {
+      "original": 40,
+      "supplementary": 50
+    }
+  },
+  "startup": {
+    "start_utc": "2026-12-23T14:10:17.787331Z",
+    "end_utc": "2026-12-23T14:10:18.997655Z",
+    "exit_code": 1,
+    "failure": "credential_not_visible_to_startup_guard",
+    "reservation_created": false,
+    "study_rest": 0,
+    "pinned_fetches": 0,
+    "traversals": 0
+  },
+  "outcome": "stopped_before_campaign",
+  "campaigns_started": 0,
+  "study_rest": 0,
+  "pinned_fetches": 0,
+  "traversals": 0,
+  "completed_windows": 0,
+  "published_reference": {
+    "pallets/flask": {
+      "reachable": 5566,
+      "windows": {
+        "w1": {
+          "before": 1,
+          "retained": 1,
+          "eligible": 1,
+          "pages": 1
+        },
+        "w2": {
+          "before": 17,
+          "retained": 17,
+          "eligible": 3,
+          "pages": 1
+        }
+      },
+      "returning": 1
+    },
+    "pytest-dev/pytest": {
+      "reachable": 18027,
+      "windows": {
+        "w1": {
+          "before": 171,
+          "retained": 143,
+          "eligible": 32,
+          "pages": 2
+        },
+        "w2": {
+          "before": 207,
+          "retained": 177,
+          "eligible": 30,
+          "pages": 3
+        }
+      },
+      "returning": 10
+    },
+    "django/django": {
+      "reachable": 35209,
+      "windows": {
+        "w1": {
+          "before": 173,
+          "retained": 171,
+          "eligible": 54,
+          "pages": 2
+        },
+        "w2": {
+          "before": 136,
+          "retained": 133,
+          "eligible": 48,
+          "pages": 2
+        }
+      },
+      "returning": 17
+    },
+    "pandas-dev/pandas": {
+      "reachable": 40166,
+      "windows": {
+        "w1": {
+          "before": 409,
+          "retained": 377,
+          "eligible": 62,
+          "pages": 5
+        },
+        "w2": {
+          "before": 576,
+          "retained": 547,
+          "eligible": 73,
+          "pages": 6
+        }
+      },
+      "returning": 13
+    },
+    "numpy/numpy": {
+      "reachable": 42794,
+      "windows": {
+        "w1": {
+          "before": 385,
+          "retained": 349,
+          "eligible": 63,
+          "pages": 4
+        },
+        "w2": {
+          "before": 518,
+          "retained": 486,
+          "eligible": 54,
+          "pages": 6
+        }
+      },
+      "returning": 21
+    },
+    "scikit-learn/scikit-learn": {
+      "reachable": 34305,
+      "windows": {
+        "w1": {
+          "before": 169,
+          "retained": 169,
+          "eligible": 52,
+          "pages": 2
+        },
+        "w2": {
+          "before": 142,
+          "retained": 142,
+          "eligible": 43,
+          "pages": 2
+        }
+      },
+      "returning": 19
+    }
+  },
+  "reconstruction": {
+    "pallets/flask": {
+      "w1": null,
+      "w2": null,
+      "returning": null,
+      "coverage": "not_attempted"
+    },
+    "pytest-dev/pytest": {
+      "w1": null,
+      "w2": null,
+      "returning": null,
+      "coverage": "not_attempted"
+    },
+    "django/django": {
+      "w1": null,
+      "w2": null,
+      "returning": null,
+      "coverage": "not_attempted"
+    },
+    "pandas-dev/pandas": {
+      "w1": null,
+      "w2": null,
+      "returning": null,
+      "coverage": "not_attempted"
+    },
+    "numpy/numpy": {
+      "w1": null,
+      "w2": null,
+      "returning": null,
+      "coverage": "not_attempted"
+    },
+    "scikit-learn/scikit-learn": {
+      "w1": null,
+      "w2": null,
+      "returning": null,
+      "coverage": "not_attempted"
+    }
+  },
+  "checks": {
+    "pre_exclusion_sha_sets": "not_evaluated",
+    "retained_input_signature": "not_evaluated",
+    "primary": "not_evaluated",
+    "merge_exclusion": "not_evaluated",
+    "common_returners": "not_evaluated",
+    "initialization": "not_evaluated",
+    "supplementary": "not_evaluated",
+    "raw_E1_digest": "not_evaluated",
+    "numerical_equivalence": "not_evaluated",
+    "metadata_drift": "not_evaluated",
+    "offline_replay_of_new_inputs": "not_evaluated"
+  },
+  "historical_archive_bytes": "outside_scope"
+}
