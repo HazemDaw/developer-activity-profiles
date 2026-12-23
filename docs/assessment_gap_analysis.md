@@ -1,6 +1,6 @@
 # Assessment gap analysis for a 5A target
 
-**ITMO Master's Research Project · Stage 6C assessment updated after Stage 6E.1 · 23 December 2026**
+**ITMO Master's Research Project · Stage 6C assessment updated after Stage 6E.2 · 23 December 2026**
 
 **Decision.** The current evidence supports a bounded empirical contribution. A 5A submission is not yet demonstrated. The most urgent risks are independent verification of the main experiments, public repository readiness, the strength of the comparison with existing work and the unfinished reporting artifacts. More runs alone would leave these risks unresolved.
 
@@ -73,7 +73,7 @@ Known intervals, exact repository pins, rare trajectories, singleton groups, fil
 ### Decision required for independent reproduction
 
 1. **Preferred route.** Arrange independent, supervised execution of the original pinned workflow against read-only evidence. Permit export only of reviewed aggregates and a record of the checks. Ask Sergey and the committee whether this meets the standard alongside public code and the clone-only verifier.
-2. **Complementary route.** Keep the [bounded reconstruction](reconstruction_validation_plan.md) subject to explicit approval. The single attempt is spent. Prioritize a separately authorized non-study diagnostic of the exact HTTPS Git helper and distinguish the fetch, shallow check and graph walk in future evidence. A technical match would support reconstruction at the time of access. Mutable GitHub account associations and the independence of the operator still require discussion with Sergey and the committee.
+2. **Complementary route.** The [Stage 6E.2 diagnostic](../experiments/stage6e2/README.md) reproduced a Schannel failure and validated the correction in three isolated public-fixture runs. This resolves the fixture transport problem only. The original campaign is spent. The [proposed recovery](reconstruction_recovery_plan.md) requires separate approval. The exact earlier failure and independent empirical reproduction remain unresolved.
 3. **Assessment boundary.** Public access to code remains an explicit artifact requirement. No public microdata requirement or controlled-access waiver was established. The 4C risk for an unverifiable repository remains open until the committee accepts a practical path to verification. A successful internal replay and CI cannot settle this.
 
 ## Artifacts, authorship and defense
