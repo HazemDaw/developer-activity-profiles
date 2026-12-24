@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="574" viewBox="0 0 1000 574" role="img" aria-labelledby="title">
+  <title id="title">The NumPy contrast reverses on shared returners</title>
+  <g id="heading">
+    <rect x="0" y="0" width="1000" height="574" fill="#ffffff" />
+    <text x="26" y="29" fill="#006c65" font-size="15" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">FIGURE 07</text>
+    <text x="974" y="29" fill="#40586a" font-size="15" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">SENSITIVITY ANALYSIS</text>
+    <text x="25" y="68" fill="#162c40" font-size="30" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">The NumPy contrast reverses on shared returners</text>
+    <line x1="26" y1="86" x2="974" y2="86" stroke="#162c40" stroke-width="1.6" />
+    <text x="26" y="119" fill="#162c40" font-size="17" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Difference in adjusted Rand index (ARI) between two-feature K-Means (C) and the count threshold (A).</text>
+    <text x="26" y="162" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Population and assignments</text>
+    <text x="359" y="162" fill="#40586a" font-size="16" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">n</text>
+    <text x="500" y="162" fill="#0067a1" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Higher A</text>
+    <text x="734" y="162" fill="#ad4300" font-size="16" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Higher C</text>
+    <text x="974" y="162" fill="#162c40" font-size="16" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">C minus A</text>
+    <line x1="387.0" y1="179" x2="387.0" y2="461" stroke="#d3dfe5" stroke-width="1" />
+    <text x="387.0" y="484" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">−0.5</text>
+    <line x1="502.0" y1="179" x2="502.0" y2="461" stroke="#d3dfe5" stroke-width="1" />
+    <text x="502.0" y="484" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">−0.25</text>
+    <line x1="617" y1="179" x2="617" y2="461" stroke="#162c40" stroke-width="1.8" />
+    <text x="617" y="484" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0</text>
+    <line x1="732.0" y1="179" x2="732.0" y2="461" stroke="#d3dfe5" stroke-width="1" />
+    <text x="732.0" y="484" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.25</text>
+    <line x1="847.0" y1="179" x2="847.0" y2="461" stroke="#d3dfe5" stroke-width="1" />
+    <text x="847.0" y="484" fill="#40586a" font-size="16" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">0.5</text>
+  </g>
+  <g id="Full">
+    <text x="26" y="211" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Primary population</text>
+    <text x="26" y="235" fill="#40586a" font-size="15" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Original assignments</text>
+    <text x="374" y="220" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">21</text>
+    <rect x="617" y="203" width="11.8632" height="22" fill="#ad4300" />
+    <text x="974" y="220" fill="#162c40" font-size="18" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">+0.025790</text>
+  </g>
+  <g id="Full-common">
+    <text x="26" y="315" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Common returners</text>
+    <text x="26" y="339" fill="#40586a" font-size="15" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Same assignments, fewer accounts</text>
+    <text x="374" y="324" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">19</text>
+    <rect x="590.0367" y="307" width="26.9633" height="22" fill="#0067a1" />
+    <text x="974" y="324" fill="#162c40" font-size="18" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">−0.058616</text>
+  </g>
+  <g id="Filtered-common">
+    <text x="26" y="419" fill="#162c40" font-size="18" text-anchor="start" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Common returners</text>
+    <text x="26" y="443" fill="#40586a" font-size="15" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">Recomputed features and refitted rules</text>
+    <text x="374" y="428" fill="#162c40" font-size="18" text-anchor="end" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">19</text>
+    <rect x="430.2158" y="411" width="186.7842" height="22" fill="#0067a1" />
+    <text x="974" y="428" fill="#162c40" font-size="18" text-anchor="end" font-weight="bold" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">−0.406053</text>
+  </g>
+  <g id="notes">
+    <line x1="26" y1="504" x2="974" y2="504" stroke="#d3dfe5" stroke-width="1.2" />
+    <text x="26" y="529" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">The sign changes when the population is restricted. The final row excludes multi-parent commits in both windows.</text>
+    <text x="26" y="552" fill="#40586a" font-size="16" text-anchor="start" font-weight="normal" font-family="DejaVu Sans, Bitstream Vera Sans, Arial, sans-serif">n counts returners. No fit uses the common subset alone. Differences use unrounded scores.</text>
+  </g>
+</svg>

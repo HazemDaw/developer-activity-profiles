@@ -29,6 +29,16 @@ Flask had only one eligible account in the first period. In pandas, only one ret
 
 In NumPy, restricting the original assignments to the 19 accounts that also qualified after excluding multi-parent commits reversed the difference in ARI (K-Means minus baseline) from +0.026 to −0.059. Rebuilding the profiles without those commits changed the difference to −0.406. Both the choice of accounts and the treatment of commits mattered.
 
+## Scientific figures and tables
+
+[Combined preview](figures/preview.png) · [Figure captions, tables and source files](docs/figures_and_tables.md) · [Regeneration instructions](docs/figures_and_tables.md#offline-regeneration)
+
+[![Paired adjusted Rand indices for the original and replication cases. Flask has no usable split and pandas has no eligible two-feature score.](figures/png/figure04.png)](figures/pdf/figure04.pdf)
+
+The [transition matrices](figures/png/figure06.png) show which paired accounts changed groups in aggregate. The [NumPy sensitivity figure](figures/png/figure07.png) separates changes in the returning population from changes after excluding multi-parent commits. The [supplementary comparison](figures/png/figure05.png) adds the post-hoc log-volume model.
+
+With [rendering dependencies](requirements-figures.txt) installed in a separate Python 3.11 environment, run `python -m scripts.generate_figures` from the repository root. Generation uses tracked aggregates only.
+
 ## Design and scope
 
 Each repository has two consecutive 56-day periods in 2026, 1 June through 26 July and 27 July through 20 September, using UTC committer dates. Both methods used all eligible first-period accounts for fitting. The second period used the frozen cutoff, scaling and cluster centers. Only then were returning accounts matched for evaluation.
