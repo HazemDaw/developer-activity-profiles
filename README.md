@@ -181,9 +181,9 @@ The [scientific discussion](docs/scientific_discussion.md) explains the six tran
 
 **AI assistance.** The [disclosure and integrity record](docs/public_release_checklist.md#ai-use-and-academic-integrity) describes how ChatGPT and OpenAI Codex supported the research. The author is responsible for the methods, verification and conclusions.
 
-## Contributing and licensing
+## Development and licensing
 
-Read the [contribution guidelines](CONTRIBUTING.md) before proposing changes. The project has no repository-wide license. See the [release checklist](docs/public_release_checklist.md) for rights and data-access restrictions.
+The [development guide](docs/development.md) describes testing and review. The project has no repository-wide license. See the [release checklist](docs/public_release_checklist.md) for rights and data-access restrictions.
 
 ## Sources
 
