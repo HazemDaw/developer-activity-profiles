@@ -7,7 +7,7 @@ Consult the [research context](docs/RESEARCH_CONTEXT.md) for the registered assi
 ## Research scope
 
 - Preserve the official title and seven registered stages. The paper draft, presentation and repository are due 11 January 2027 at 23:59. Industrial Project requirements are historical.
-- Distinguish student decisions from supervisor approval. Confirmation of the empirical scope and theoretical treatment of expertise is pending.
+- Distinguish research decisions from supervisor approval. Confirmation of the empirical scope and theoretical treatment of expertise is pending.
 - Keep the [original protocol](docs/empirical_study_design.md) frozen as of 15 December 2026. Record the date, rationale and prior data access for amendments. Report extensions separately.
 - Treat commit activity as an observable measure. Expertise, productivity and subjective characteristics require independent evidence. Guard against temporal, repository and contributor leakage and circular labels.
 

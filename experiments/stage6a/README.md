@@ -4,7 +4,7 @@
 
 **The pytest W1 partition was stable across the ten specified initializations. Temporal robustness to merge exclusion remains unresolved.** Removing multi-parent commits reduced the number of pytest returners from ten to nine. Both methods then fell below the prespecified minimum. Flask had only one eligible W1 account throughout.
 
-The student authorized these secondary analyses of the four original snapshots. The primary models retain seed 42. There was no new collection, case replacement or protocol amendment.
+The authorized secondary analyses used the four original snapshots. The primary models retain seed 42. There was no new collection, case replacement or protocol amendment.
 
 ## Temporal comparisons at a glance
 
@@ -93,7 +93,7 @@ Report the primary difference alongside the ten-account denominator and the loss
 
 Only returners contribute to temporal scores. Public reachable commits omit work elsewhere, and committer dates depend on integration practices. Removing multi-parent commits cannot detect all squash or rebase workflows. C equals D × (C/D), so the groupings share information. The two purposively selected cases, small groups and short windows limit generalization. There are no independent measurements of professional expertise, productivity or subjective characteristics.
 
-**Additional repositories would strengthen the evidence** if a prospectively specified replication included independent cases with varied integration practices and enough returners. They would allow a check of whether the result recurs elsewhere. Preserve these cases, including all inconclusive comparisons. Any expansion requires a separate student-approved design, transparent sampling before observing scores and separate reporting. No extra cases are needed to report v1.0 honestly. Discuss the scope and theoretical treatment with Sergey before expanding it.
+**Additional repositories would strengthen the evidence** if a prospectively specified replication included independent cases with varied integration practices and enough returners. They would allow a check of whether the result recurs elsewhere. Preserve these cases, including all inconclusive comparisons. Any expansion requires a separately approved design, transparent sampling before observing scores and separate reporting. No extra cases are needed to report v1.0 honestly. Discuss the scope and theoretical treatment with Sergey before expanding it.
 
 ## Offline reproduction
 

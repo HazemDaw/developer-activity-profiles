@@ -4,7 +4,7 @@
 
 Among the ten returning pytest accounts, the two-cluster grouping had higher temporal agreement than the commit-count split. The adjusted Rand index (ARI) was **0.2941 for K-Means and −0.1329 for volume**, a difference of **+0.4270**. Flask had one W1 account and yielded no valid comparison. The study therefore estimates agreement for one small returning sample. It cannot establish a general advantage for either method.
 
-The student authorized the primary analysis on the four original snapshots. The [Flask report](flask.json), [pytest report](pytest.json) and [coverage audit](coverage.json) contain aggregate results only. The first two files are the unedited outputs of the existing stability command. No protocol change, replacement sample or sensitivity analysis was used.
+The primary analysis used the four original snapshots under the recorded authorization. The [Flask report](flask.json), [pytest report](pytest.json) and [coverage audit](coverage.json) contain aggregate results only. The first two files are the unedited outputs of the existing stability command. No protocol change, replacement sample or sensitivity analysis was used.
 
 ## Observed activity
 

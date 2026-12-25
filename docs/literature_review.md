@@ -1,6 +1,6 @@
 # Literature review and analysis of existing approaches
 
-Stage 2 of the [approved Individual Assignment](research_plan.md) asks for a review of existing approaches. The original six studies inform the [student-approved empirical design](empirical_study_design.md) within the official topic. Their findings belong to their respective samples. The [Stage 6C supplement](#stage-6c-supplement-and-coverage-assessment) separates subsequent interpretation from the evidence available at design time.
+Stage 2 of the [approved Individual Assignment](research_plan.md) asks for a review of existing approaches. The original six studies inform the [frozen empirical design](empirical_study_design.md) within the official topic. Their findings belong to their respective samples. The [Stage 6C supplement](#stage-6c-supplement-and-coverage-assessment) separates subsequent interpretation from the evidence available at design time.
 
 ## How the papers were selected
 

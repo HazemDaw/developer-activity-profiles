@@ -1,8 +1,8 @@
 # Research questions and comparison rationale
 
-**Approved scope.** «Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики». The [Individual Assignment](research_plan.md) defines seven stages totalling 36 days. The university artifact deadline is 11 January 2027 at 23:59. The announcement supplied to the student leaves the time zone unspecified.
+**Approved scope.** «Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики». The [Individual Assignment](research_plan.md) defines seven stages totalling 36 days. The university artifact deadline is 11 January 2027 at 23:59. The announcement leaves the time zone unspecified.
 
-The student approved [study protocol v1.0](empirical_study_design.md) on 2026-12-15. It governs the empirical component of this Research Project. Supervisor confirmation of the narrowed scope remains pending.
+[Study protocol v1.0](empirical_study_design.md) was frozen by the author on 2026-12-15. It governs the empirical component of this Research Project. Supervisor confirmation of the narrowed scope remains pending.
 
 ## Primary research question
 

@@ -1,12 +1,12 @@
 # Historical Industrial Project submission checklist · Superseded
 
-**Archive only.** The student confirmed the official change to **Research Project**. The current submission consists of the Research Paper Draft, Presentation and GitHub Repository, due 11 January 2027 at 23:59. See the [decision register](RESEARCH_CONTEXT.md). The former rubric, review procedure and templates below describe the earlier classification only.
+**Archive only.** The current classification is **Research Project**. The current submission consists of the Research Paper Draft, Presentation and GitHub Repository, due 11 January 2027 at 23:59. See the [decision register](RESEARCH_CONTEXT.md). The former rubric, review procedure and templates below describe the earlier classification only.
 
 ## Original Industrial Project checklist
 
 Only the Industrial Project checklist is superseded. The same [official ITMO document](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.bqdlf4d5yy8f) contains the applicable Scientific Project and general assessment criteria. See the [current gap analysis](assessment_gap_analysis.md).
 
-**Final artifact deadline:** 11 January 2027 at 23:59 (timezone was not specified in the student's announcement).
+**Final artifact deadline:** 11 January 2027 at 23:59 (timezone was not specified in the announcement).
 
 - [ ] Industry representative's substantive review of the real problem, results and practical applicability. The historical instructions required personal submission by the reviewer. [Review template](https://docs.google.com/document/d/12tEaJ2NDj3OHqitxXPnE99OIz9yLAVBq/edit).
 - [ ] Technical article, full technical report, or another allowed project description in RU/EN; if choosing a full report, cover architecture, stack, workflow, tests, results and how to run the work.

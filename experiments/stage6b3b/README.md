@@ -6,7 +6,7 @@
 
 ## Authority and preflight
 
-The student approved [E1.0-R1](../../docs/replication_recovery_r1.md) at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684) and separately authorized one campaign. The [authorization commit](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/7e1c7dc5566a0b5402127bc60b292b4903baf69d) preceded study access and was the clean acquisition revision. The reviewed collector, [E1.0](../../docs/extended_empirical_study_design.md) and [v1.0](../../docs/empirical_study_design.md) were unchanged.
+Collection followed the approved amendment [E1.0-R1](../../docs/replication_recovery_r1.md) at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684) under a separate authorization for one campaign. The [authorization commit](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/7e1c7dc5566a0b5402127bc60b292b4903baf69d) preceded study access and was the clean acquisition revision. The reviewed collector, [E1.0](../../docs/extended_empirical_study_design.md) and [v1.0](../../docs/empirical_study_design.md) were unchanged.
 
 - The [original attempt](../stage6b3/README.md) remains a separate failure. All four terminal TLS eligibility calls count toward the ceiling. No original pin or observation was available. All 13 original checks passed on the archive and its separate copy.
 - Python 3.11.5, all five pinned packages, Git 2.51.0.windows.1, the ignored paths and 35.57 GiB free space were checked. The reviewed Git helper successfully read a symbolic HEAD from the public non-study fixture over verified HTTPS.

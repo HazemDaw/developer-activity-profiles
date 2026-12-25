@@ -1,15 +1,15 @@
 # Research context and decision register
 
-**Updated 2026-12-25.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
+**Updated 2026-12-25.** This register distinguishes the author's academic confirmations, the [registered plan](research_plan.md), the [frozen protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
 
-## 1. Formal academic facts (confirmed by the student)
+## 1. Formal academic facts (confirmed by the author)
 
 - Institution: ITMO University, Master's programme in Big Data and Machine Learning.
 - Official topic assigned by Sergey: **«Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».** Preserve it verbatim. Do **not** silently replace the official title with a narrower GitHub study.
-- The student confirms that the official classification changed from Industrial Project to **Research Project**. This update records that confirmation without assigning an administrative effective date.
-- The student confirmed three required submission artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**.
+- The official classification changed from Industrial Project to **Research Project**. This update records that confirmation without assigning an administrative effective date.
+- The three required deliverables are the **Research Paper Draft**, **Presentation** and **GitHub Repository**.
 - The [evidence review](assessment_gap_analysis.md) records the scope of the comparison and its reproducibility limits.
-- The **Individual Assignment is submitted and approved by Sergey on my.itmo**, as the student confirmed on 20 November 2026. The exact approval timestamp is not recorded.
+- The **Individual Assignment is submitted and approved by Sergey on my.itmo**, as reported by the author on 20 November 2026. The exact approval timestamp is not recorded.
 - The individual assignment includes seven registered stages totalling **36 days**; days are planned allocations rather than a claim of completed execution.
 - Official artifact-submission deadline: **11 January 2027, 23:59**, per the university announcement. The time zone was not specified in the announcement provided.
 
@@ -30,30 +30,30 @@
 
 | Record | Authority and scope |
 | --- | --- |
-| 20 November 2026 | The student reported Sergey's approval of the Individual Assignment on my.itmo. The seven stages and allocations above remain registered. |
-| 12 December 2026 | The student reported that Sergey accepted GitHub activity analysis as a starting point. At that time the project was still classified as Industrial Project and a change was under discussion. |
-| Stage 5A update | The student confirms the official Research Project classification and the three artifacts in section 1. The [former industrial checklist](industrial_requirements.md), including the external industry review and industrial reporting formats, is retained as history. It does not govern the current submission. |
-| 15 December 2026 | Following methodological review with ChatGPT, the student approved [study design v1.0](empirical_study_design.md) before study data access. This decision covers the cases, windows, eligibility, fits, evaluation gates and secondary analyses. |
-| 18 December 2026 | The student authorized real collection and validation under v1.0 and reported positive feedback from Sergey. He requested quantitative results for review and the presentation. See the [student's account](research_log.md). |
-| 20 December 2026 | The student requested the four-case extension, then approved [Protocol E1.0](extended_empirical_study_design.md) at [95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/95b0fe3c269d107026da29501b7c6141444381df). The approved document retains its historical proposal wording. Stage 6B.2 authorizes infrastructure and offline synthetic validation only. |
-| 21 December 2026 | The student approved [E1.0-R1](replication_recovery_r1.md) at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684) and separately authorized one controlled recovery. The [authorization record](research_log.md) precedes acquisition. The campaign is complete. Further acquisition and empirical analysis are outside that authorization. |
-| 21 December 2026 · Stage 6B.4 | The student separately authorized offline E1.0 replication, sensitivities and reporting on the verified recovery archive. The [results](../experiments/stage6b4/README.md) informed the later scientific discussion. |
-| 22 December 2026 · Stage 6C | The student relayed preliminary support from Sergey for an exploratory first investigation and his request for deeper analysis and a promising next step. The [discussion](scientific_discussion.md), [validity review](threats_to_validity.md) and [future directions](future_research.md) respond to that request. |
-| 22 December 2026 · Stage 6D | The student authorized one post-hoc offline component comparison on the existing six cases. [S1.0](supplementary_component_protocol.md) was committed before the new fits. The [supplementary results](../experiments/stage6d/README.md) are separate from v1.0 and E1.0. |
-| 22 December 2026 · Stage 6E | The student authorized the reproducibility and publication audit, synthetic reconstruction tests and a private feasibility check of the existing calculations. [Reviewer guide](reproducibility.md) and [release decisions](public_release_checklist.md). No live reconstruction or public release was authorized. |
-| 23 December 2026 · Stage 6E.1 | The student authorized a single bounded reconstruction of the six fixed case histories for verification. The [validation report](../experiments/stage6e1/README.md) distinguishes software checks, archive isolation and empirical evidence. No new scientific study or public release was authorized. |
-| 23 December 2026 · Stage 6E.2 | The student authorized Git transport diagnosis and recovery preparation only. A non-study [public fixture](../experiments/stage6e2/README.md) passed with verified OpenSSL in restricted Windows processes. The [supplementary proposal](reconstruction_recovery_plan.md) requires a new decision. |
-| 23 December 2026 · Stage 6E.3 | The student approved one controlled recovery. The [isolated reconstruction](../experiments/stage6e3/README.md) matched all twelve windows and analytical results. The reviewed offline replay matched. A later auxiliary check of public 6B.4 JSON bytes failed. Both live authorizations are spent. External review remains open. |
-| 23 December 2026 · Stage 6F | The student requested scientific visualizations and publication tables from published aggregates only. The [figure guide](figures_and_tables.md) distinguishes primary, sensitivity and post-hoc comparisons. This stage authorizes neither a new experiment nor public release. |
+| 20 November 2026 | I reported Sergey's approval of the Individual Assignment on my.itmo. The seven stages and allocations above remain registered. |
+| 12 December 2026 | I reported that Sergey accepted GitHub activity analysis as a starting point. At that time the project was still classified as Industrial Project and a change was under discussion. |
+| Stage 5A update | The project is classified as a Research Project with the three deliverables in section 1. The [former industrial checklist](industrial_requirements.md), including the external industry review and industrial reporting formats, is retained as history. It does not govern the current submission. |
+| 15 December 2026 | Following methodological review with ChatGPT, I approved [study design v1.0](empirical_study_design.md) before study data access. This decision covers the cases, windows, eligibility, fits, evaluation gates and secondary analyses. |
+| 18 December 2026 | I authorized real collection and validation under v1.0 and reported positive feedback from Sergey. He requested quantitative results for review and the presentation. See the [author's account](research_log.md). |
+| 20 December 2026 | I requested the four-case extension, then approved [Protocol E1.0](extended_empirical_study_design.md) at [95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/95b0fe3c269d107026da29501b7c6141444381df). The approved document retains its historical proposal wording. Stage 6B.2 authorizes infrastructure and offline synthetic validation only. |
+| 21 December 2026 | I approved [E1.0-R1](replication_recovery_r1.md) at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684) and separately authorized one controlled recovery. The [authorization record](research_log.md) precedes acquisition. The campaign is complete. Further acquisition and empirical analysis are outside that authorization. |
+| 21 December 2026 · Stage 6B.4 | I separately authorized offline E1.0 replication, sensitivities and reporting on the verified recovery archive. The [results](../experiments/stage6b4/README.md) informed the later scientific discussion. |
+| 22 December 2026 · Stage 6C | I relayed preliminary support from Sergey for an exploratory first investigation and his request for deeper analysis and a promising next step. The [discussion](scientific_discussion.md), [validity review](threats_to_validity.md) and [future directions](future_research.md) respond to that request. |
+| 22 December 2026 · Stage 6D | The authorization covered one post-hoc offline component comparison on the existing six cases. [S1.0](supplementary_component_protocol.md) was committed before the new fits. The [supplementary results](../experiments/stage6d/README.md) are separate from v1.0 and E1.0. |
+| 22 December 2026 · Stage 6E | The authorization covered the reproducibility and publication audit, synthetic reconstruction tests and a private feasibility check of the existing calculations. [Reviewer guide](reproducibility.md) and [release decisions](public_release_checklist.md). No live reconstruction or public release was authorized. |
+| 23 December 2026 · Stage 6E.1 | The authorization covered a single bounded reconstruction of the six fixed case histories for verification. The [validation report](../experiments/stage6e1/README.md) distinguishes software checks, archive isolation and empirical evidence. No new scientific study or public release was authorized. |
+| 23 December 2026 · Stage 6E.2 | The authorization covered Git transport diagnosis and recovery preparation only. A non-study [public fixture](../experiments/stage6e2/README.md) passed with verified OpenSSL in restricted Windows processes. The [supplementary proposal](reconstruction_recovery_plan.md) requires a new decision. |
+| 23 December 2026 · Stage 6E.3 | I approved one controlled recovery. The [isolated reconstruction](../experiments/stage6e3/README.md) matched all twelve windows and analytical results. The reviewed offline replay matched. A later auxiliary check of public 6B.4 JSON bytes failed. Both live authorizations are spent. External review remains open. |
+| 23 December 2026 · Stage 6F | I requested scientific visualizations and publication tables from published aggregates only. The [figure guide](figures_and_tables.md) distinguishes primary, sensitivity and post-hoc comparisons. This stage authorizes neither a new experiment nor public release. |
 | Pending | Confirmation of the narrowed scope, theoretical coverage of expertise and subjective characteristics, and an acceptable independent reproduction route. No further experiment, dataset release or visibility change is authorized. |
 
-The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline confirmed by the student is 11 January 2027 at 23:59.
+The earlier internship planning notes recorded 25 December for an initial presentation, 18–28 January for defense and 28 January for final presentation placement. These dates are historical planning context. The current submission deadline is 11 January 2027 at 23:59.
 
 ## 4. Boundaries of the study
 
 The [primary question](empirical_study_design.md#primary-research-question) concerns temporal agreement in observable account activity. The two original repositories are separate retrospective cases. Apply the full W1 fits before matching returners and retain inconclusive comparisons. There are no independent expertise labels or measurements of subjective traits. Never infer them from activity groups.
 
-Stage 6B.1 planned a distinct replication in Django, pandas, NumPy and scikit-learn. Preserve v1.0 and its published findings. The [larger cap](extended_empirical_study_design.md#proposed-collection-budget) applies only to the new cases. The [Stage 6B.2 infrastructure](../experiments/replication/README.md) has been tested with synthetic inputs. Separate student authorization is required before observing replication branch tips, collecting study windows or performing empirical analysis.
+Stage 6B.1 planned a distinct replication in Django, pandas, NumPy and scikit-learn. Preserve v1.0 and its published findings. The [larger cap](extended_empirical_study_design.md#proposed-collection-budget) applies only to the new cases. The [Stage 6B.2 infrastructure](../experiments/replication/README.md) has been tested with synthetic inputs. Separate authorization from the author is required before observing replication branch tips, collecting study windows or performing empirical analysis.
 
 The project's own Git history documents development. Commit records from external repositories constitute a separate study dataset. Neither synthetic examples nor the collector's public technical fixture supply observations for the two cases.
 
@@ -67,13 +67,13 @@ The [separately authorized experiment](../experiments/stage6b4/README.md) yielde
 
 ## 5. Primary experiment · 18 December 2026
 
-The student authorized Stage 5C using the frozen snapshots from [PR #11](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/11). Both complete pinned Git histories agreed with the window audits. The [primary results](../experiments/stage5c/README.md) preserve the unavailable Flask fits and inconclusive temporal comparison. Both methods qualified for pytest with ten paired accounts. Volume ARI was −0.132931, K-Means ARI was 0.294118 and the difference was +0.427048 using unrounded scores.
+Stage 5C used the frozen snapshots from [PR #11](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/11). Both complete pinned Git histories agreed with the window audits. The [primary results](../experiments/stage5c/README.md) preserve the unavailable Flask fits and inconclusive temporal comparison. Both methods qualified for pytest with ten paired accounts. Volume ARI was −0.132931, K-Means ARI was 0.294118 and the difference was +0.427048 using unrounded scores.
 
 Report the paired margins and transitions with these scores. The result is descriptive for one small sample. Preserve the original protocol, four private inputs and both cases.
 
 ### Stage 6A · 20 December 2026
 
-The student authorized the [prespecified sensitivity analyses](../experiments/stage6a/README.md). Seeds 0–9 reproduced the pytest W1 partition exactly. Removing multi-parent commits reduced the returning population from ten to nine. Both rules on the common nine also failed the sample gate. Flask remained inconclusive. Keep seed 42 and the original primary estimates. Temporal robustness remains unresolved. Review the small denominators and theoretical coverage with Sergey before finalizing the paper and presentation. Additional cases would require a separately approved study.
+The [prespecified sensitivity analyses](../experiments/stage6a/README.md) used the same snapshots. Seeds 0–9 reproduced the pytest W1 partition exactly. Removing multi-parent commits reduced the returning population from ten to nine. Both rules on the common nine also failed the sample gate. Flask remained inconclusive. Keep seed 42 and the original primary estimates. Temporal robustness remains unresolved. Review the small denominators and theoretical coverage with Sergey before finalizing the paper and presentation. Additional cases would require a separately approved study.
 
 ### Collection status · 18 December 2026
 
@@ -108,4 +108,4 @@ The [university requirements](https://docs.google.com/document/d/1CRtewQmD6t4W-J
 - Industry review template: https://docs.google.com/document/d/12tEaJ2NDj3OHqitxXPnE99OIz9yLAVBq/edit
 - Industrial slides template: https://docs.google.com/presentation/d/1L1gKf6V96eXrpdG1wL2tztWXA9wdmVCP/edit
 
-Record future confirmations with their source and date. Keep the approved assignment, student decisions and supervisor responses separate.
+Record future confirmations with their source and date. Keep the approved assignment, research decisions and supervisor responses separate.

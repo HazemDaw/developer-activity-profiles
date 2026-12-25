@@ -75,7 +75,7 @@ python -m scripts.reconstruct check
 4. Run `python -m scripts.reconstruct replay`. Require a zero exit from the reviewed driver and a match with 48 recorded REST requests. These are historical ledger entries. Recheck the file inventory independently. On any failure stop, retain the evidence privately and report the failing layer. No collection fallback is permitted.
 5. Have the reviewer record the checkout, dependencies, input integrity, command, status and limitations. Export only approved aggregate findings. This command checks the sealed evidence and numerical results. The separate 6B.4 public byte assertion was a local diagnostic outside the driver. Its failure remains in the [technical report](../experiments/stage6e3/README.md#offline-replay-and-exactness).
 
-The custodian must authorize any protected session separately. The student's approval for Stage 6E.3 did not authorize public distribution, a third campaign or an independent reviewer's access.
+The custodian must authorize any protected session separately. Authorization for Stage 6E.3 did not authorize public distribution, a third campaign or an independent reviewer's access.
 
 ## Reproduce the Stage 6E.1 software checks
 

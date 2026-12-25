@@ -1,8 +1,8 @@
 # Stage 6B.2 · E1.0 replication infrastructure
 
-The student approved [E1.0 at 95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/blob/95b0fe3c269d107026da29501b7c6141444381df/docs/extended_empirical_study_design.md). [Approval record](../../docs/research_log.md) · [Study contract](../../docs/extended_empirical_study_design.md) · [Original study](../README.md)
+The replication followed approved protocol [E1.0 at 95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/blob/95b0fe3c269d107026da29501b7c6141444381df/docs/extended_empirical_study_design.md). [Approval record](../../docs/research_log.md) · [Study contract](../../docs/extended_empirical_study_design.md) · [Original study](../README.md)
 
-**Historical Stage 6B.2 instructions.** Only offline synthetic validation was authorized at this milestone. No new repository tips, histories or observations are needed. Real acquisition and empirical analysis require separate student authorization. None of the synthetic counts or scores is scientific evidence about the four projects.
+**Historical Stage 6B.2 instructions.** Only offline synthetic validation was authorized at this milestone. No new repository tips, histories or observations are needed. Real acquisition and empirical analysis require separate authorization from the author. None of the synthetic counts or scores is scientific evidence about the four projects.
 
 ## Run the offline regression
 
@@ -33,7 +33,7 @@ All outputs stay in ignored `data/extended-e1/`. The example above writes `fixtu
 
 ## Collection controls for a later authorized stage
 
-**Update after Stage 6B.3.** The [failed collection](../stage6b3/README.md) spent four eligibility requests. The limits below describe the original full campaign. The current driver reserves those four, requires the [proposed R1 controls](../../docs/replication_recovery_r1.md) and rejects a fresh full-budget run. Follow the [fixed non-study diagnostic](../stage6b3a/README.md#reproduce-the-safe-check) for TLS checks only. The student subsequently approved R1. The [single campaign](../stage6b3b/README.md) and [offline replication](../stage6b4/README.md) are complete. Never restart acquisition. See the [current review procedure](../../docs/reproducibility.md).
+**Update after Stage 6B.3.** The [failed collection](../stage6b3/README.md) spent four eligibility requests. The limits below describe the original full campaign. The current driver reserves those four, requires the [proposed R1 controls](../../docs/replication_recovery_r1.md) and rejects a fresh full-budget run. Follow the [fixed non-study diagnostic](../stage6b3a/README.md#reproduce-the-safe-check) for TLS checks only. R1 was subsequently approved by the author. The [single campaign](../stage6b3b/README.md) and [offline replication](../stage6b4/README.md) are complete. Never restart acquisition. See the [current review procedure](../../docs/reproducibility.md).
 
 The [driver](__main__.py) separates synthetic, capture and replay modes. Real capture now requires a clean revision, a fixed unused destination and both explicit authorization switches. These switches record operator acknowledgements. They cannot confer permission. Stage 6B.2 did not run live capture. A future acquisition must remain separate from empirical analysis.
 

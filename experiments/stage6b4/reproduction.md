@@ -48,7 +48,7 @@ A checkout without the archives can run all 128 synthetic and software tests, in
 | [Public JSON](results.json) SHA-256, UTF-8 with LF | `573a5e2d6a0dd53b8c964133a4650428b6ba813773cea7273cf010bebb333b47` |
 | Arithmetic | 28 eligible temporal ARIs across 32 method entries, and 30 eligible initialization ARIs across 40 entries, all reproduced. The four temporal and ten initialization omissions were required by the pandas margins. These counts include deliberately repeated comparisons. |
 
-The full aggregate output stays private because one W1 K-Means group contains a single account. Publishing its group medians or centroid would disclose its measurements. The other center is also withheld because standardized W1 centers have weighted mean zero. The public JSON marks those fields as withheld in both pandas runs. The verifier applies the same disclosure rule only after validating the complete original. The private tables and aggregate files are available to the student locally. Raw snapshots, assignment files, account IDs and private receipts must never be staged.
+The full aggregate output stays private because one W1 K-Means group contains a single account. Publishing its group medians or centroid would disclose its measurements. The other center is also withheld because standardized W1 centers have weighted mean zero. The public JSON marks those fields as withheld in both pandas runs. The verifier applies the same disclosure rule only after validating the complete original. The private tables and aggregate files are available locally in the restricted archive. Raw snapshots, assignment files, account IDs and private receipts must never be staged.
 
 ## Independent checks
 
