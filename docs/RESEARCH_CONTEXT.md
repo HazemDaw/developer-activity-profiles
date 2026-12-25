@@ -8,7 +8,7 @@
 - Official topic assigned by Sergey: **«Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».** Preserve it verbatim. Do **not** silently replace the official title with a narrower GitHub study.
 - The student confirms that the official classification changed from Industrial Project to **Research Project**. This update records that confirmation without assigning an administrative effective date.
 - The student confirmed three required submission artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**.
-- Apply ITMO's Scientific Project and general criteria to those artifacts. The [5A assessment review](assessment_gap_analysis.md) distinguishes the public code requirement, full preprint and defense expectations from proposed improvements.
+- The [evidence review](assessment_gap_analysis.md) records the scope of the comparison and its reproducibility limits.
 - The **Individual Assignment is submitted and approved by Sergey on my.itmo**, as the student confirmed on 20 November 2026. The exact approval timestamp is not recorded.
 - The individual assignment includes seven registered stages totalling **36 days**; days are planned allocations rather than a claim of completed execution.
 - Official artifact-submission deadline: **11 January 2027, 23:59**, per the university announcement. The time zone was not specified in the announcement provided.

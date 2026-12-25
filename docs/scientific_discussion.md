@@ -6,7 +6,7 @@
 
 **The relative stability of the groupings depends on which accounts return and how the methods divide them.** Volume preserved the distinction between one and repeated commits particularly well in Django and scikit-learn. In pytest, K-Means placed some repeat accounts with single-commit accounts before their commit counts fell. In NumPy the small K-Means advantage disappeared when the comparison was restricted to the common population. The other cases illustrate different limits on what can be estimated.
 
-This interpretation uses published aggregates only. The supervisor's response, as reported by the student, provisionally supports an exploratory first investigation and requests a more detailed account of the results and a promising next question. Approval of the final scope, theoretical treatment and assessment readiness remains open. See [validity](threats_to_validity.md), [future directions](future_research.md) and [the 5A assessment](assessment_gap_analysis.md).
+This interpretation uses published aggregates only. See [threats to validity](threats_to_validity.md), [future directions](future_research.md) and [evidence limits](assessment_gap_analysis.md).
 
 ## Evidence and scope of inference
 

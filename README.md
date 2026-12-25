@@ -68,9 +68,9 @@ python -m scripts.verify_stage6e3
 
 The test suite checks the implementation. The reconstruction check verifies pinned versions, fingerprints and numerical comparisons. The final command checks the reported populations, comparisons and omitted scores against the published aggregates. Replaying the empirical analysis requires access to protected inputs.
 
-**[Stage 6E.3 validation](experiments/stage6e3/README.md)** recovered all twelve windows and reproduced all reported analyses in an isolated project-team run. [Stage 6E.1](experiments/stage6e1/README.md) remains recorded as a failed attempt. The approved replay matched numerically. A supplementary check found a byte difference in the public 6B.4 JSON serialization. See the [machine-readable record](experiments/stage6e3/validation.json) for the limits of the comparison.
+**[Stage 6E.3 validation](experiments/stage6e3/README.md)** recovered all twelve windows and reproduced all reported analyses in an isolated project-team run. [Stage 6E.1](experiments/stage6e1/README.md) remains recorded as a failed attempt. The offline replay matched numerically. A supplementary check found a byte difference in the public 6B.4 JSON serialization. See the [machine-readable record](experiments/stage6e3/validation.json) for the limits of the comparison.
 
-Independent external verification remains open. The [reviewer guide](docs/reproducibility.md) describes a protected offline replay for the committee. Both live campaigns are spent. Keep all reconstructed data private under the [release checklist](docs/public_release_checklist.md).
+The [reviewer guide](docs/reproducibility.md) describes how to replay the analysis offline with controlled access. The project team reproduced the numerical results. External verification remains pending. Account-level data are private.
 
 ## Design and scope
 
@@ -156,7 +156,7 @@ The report keeps group sizes and medians even when a fitted method cannot be sco
 
 ## Reproduce the Stage 5B coverage report
 
-Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. A fresh clone can run the synthetic tests. The original [Stage 5C driver](experiments/stage5c/README.md#implementation-limits-and-reproducibility) requires the historical local archive. The separate [reconstruction replay](docs/reproducibility.md#committee-replay) verifies the analysis from its own sealed inputs. See the [decision register](docs/RESEARCH_CONTEXT.md) and [sampling instructions](docs/data_sampling_protocol.md).
+Use the [offline procedure](experiments/README.md#private-archive-and-offline-replay) with the private archive under ignored `data/stage5b-v1/`. A fresh clone can run the synthetic tests. The original [Stage 5C driver](experiments/stage5c/README.md#implementation-limits-and-reproducibility) requires the historical local archive. The separate [reconstruction replay](docs/reproducibility.md#committee-replay) verifies the analysis from its own sealed inputs. See the [sampling instructions](docs/data_sampling_protocol.md).
 
 Follow the [Stage 6A offline replay](experiments/stage6a/README.md#offline-reproduction) for the [prespecified secondary analyses](docs/empirical_study_design.md#prespecified-secondary-analyses). The [aggregate JSON](experiments/stage6a/results.json) includes the primary comparison, seed checks, merge exclusion and common returners. The original snapshots stay private.
 
@@ -170,10 +170,6 @@ Follow the [Stage 6A offline replay](experiments/stage6a/README.md#offline-repro
 
 The [scientific discussion](docs/scientific_discussion.md) explains the six transition tables and the limits of interpreting activity as professional behavior. See [threats to validity](docs/threats_to_validity.md) and [ranked future directions](docs/future_research.md) for what remains uncertain and how a longer study could address it.
 
-The [5A assessment review](docs/assessment_gap_analysis.md) applies ITMO's Scientific Project and general criteria. Independent empirical replay and the public repository requirement remain open. No account-level dataset is approved for release.
-
-The [individual assignment](docs/research_plan.md) covers seven stages. The research paper draft, presentation and GitHub repository are due on 11 January 2027 at 23:59. The [project context](docs/RESEARCH_CONTEXT.md) and [research log](docs/research_log.md) record the study decisions and items awaiting supervisor confirmation.
-
 **AI assistance.** The [disclosure and integrity record](docs/public_release_checklist.md#ai-use-and-academic-integrity) describes how ChatGPT and OpenAI Codex supported the research. The author is responsible for the methods, verification and conclusions.
 
 ## Contributing and licensing
@@ -182,5 +178,5 @@ Read the [contribution guidelines](AGENTS.md) before proposing changes. The proj
 
 ## Sources
 
-- [Current academic requirements and decision history](docs/RESEARCH_CONTEXT.md)
+- [Research questions](docs/research_questions.md) and [literature review](docs/literature_review.md)
 - [GitHub REST: list commits](https://docs.github.com/en/rest/commits/commits#list-commits)

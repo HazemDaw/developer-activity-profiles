@@ -207,7 +207,7 @@ Retired the duplicate manual task checklist. [AGENTS.md](../AGENTS.md) remains t
 The student relayed Sergey's preliminary support for a first exploratory investigation and his request to examine the details and identify the most promising next direction. This leaves approval of the narrowed scope and theoretical treatment open. Verified the [Stage 6B.4 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/19) and based `research/scientific-discussion` on main at `4aa0066`.
 
 - The [discussion](scientific_discussion.md) and [validity review](threats_to_validity.md) explain the six cases from existing aggregates. The common-sample change in NumPy precedes reassignment. The single paired member in pandas and unavailable Flask fits remain inconclusive. The [literature supplement](literature_review.md#stage-6c-supplement-and-coverage-assessment) adds seven publications identified after the results were known.
-- The [future research review](future_research.md) recommends repeated non-overlapping periods. The [assessment analysis](assessment_gap_analysis.md) applies ITMO's Scientific Project and general guidance to the 5A target. It separates the public repository requirement from possible controlled verification, and identifies the case for a separately approved component comparison. Corrected the description of the university source and the stale link to the retired checklist.
+- The [future research review](future_research.md) recommends repeated non-overlapping periods. The [evidence review](assessment_gap_analysis.md) separates the public repository requirement from possible controlled verification, and identifies the case for a separately approved component comparison. Corrected the description of the university source and the stale link to the retired checklist.
 - Local validation used `python -m pip check` and `python -m unittest discover -s tests -v` in the project environment. Dependencies were consistent and all 128 tests passed. A separate in-memory check against the published JSON verified the population and transition tables, nine eligible primary ARIs by exact pair arithmetic, unrounded differences, medians, seed patterns, group bounds and the NumPy comparisons. Local documentation links and anchors were checked.
 - This review accessed no private study rows, collected no additional data and performed no new experimental runs. Protocols, code, published results and repository visibility remain unchanged. No derived dataset was created or released.
 
@@ -318,3 +318,7 @@ Replaced session-specific setup instructions with contributor guidance, summariz
 ### README navigation and offline review
 
 Reorganized the entry page around the research question, limitations, results and a synthetic quick start. Retained the original results table, linked procedures and disclosure. Checked the navigation anchors and existing link targets. No new acquisition or empirical analysis.
+
+## 2026-12-25 · Research documentation scope
+
+Removed grading targets and submission planning from the overview. Retained the methodological discussion, data-access limits and verification status. No changes to protocols, measured results or code.

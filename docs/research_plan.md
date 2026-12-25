@@ -21,7 +21,7 @@ The first two columns preserve the registered assignment. The third column descr
 
 The student confirms the official change from Industrial Project to **Research Project**. The **Research Paper Draft**, **Presentation** and **GitHub Repository** are due **11 January 2027, 23:59**. The earlier plan for an industry representative's review and an industrial report belongs to the [superseded checklist](industrial_requirements.md). The [register](RESEARCH_CONTEXT.md) preserves decision history.
 
-The [Scientific Project assessment](assessment_gap_analysis.md) sets out the public repository, full scientific preprint, presentation and defense requirements. The [Stage 6C discussion](scientific_discussion.md) covers the completed studies. The [proposed follow-up](future_research.md) remains subject to review.
+The [Stage 6C discussion](scientific_discussion.md) covers the completed studies. The [proposed follow-up](future_research.md) remains subject to review.
 
 ## Historical plan recorded at Stage 5A
 
