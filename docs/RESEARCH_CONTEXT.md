@@ -95,7 +95,7 @@ On 22 November the individual assignment had been approved and a local Python pr
 
 The researcher owns scientific decisions, supervisor communication and release approval. The [assistance disclosure](public_release_checklist.md#ai-use-and-academic-integrity) documents the tools used and their contributions. GitHub records the code revisions, reviews and CI checks.
 
-Follow the [development guide](development.md) for testing, data handling and review.
+The [development guide](development.md) covers testing, data handling and review.
 
 ## 7. Scope of the repository
 

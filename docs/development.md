@@ -1,20 +1,21 @@
-# Development and research safeguards
+# Development and verification
 
-Consult the [research context](RESEARCH_CONTEXT.md) for the registered assignment and decision history. The official topic is:
+## Study design
 
-«Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».
+The [original protocol](empirical_study_design.md) fixes the sampling windows, activity measures and comparison rules. The [research context](RESEARCH_CONTEXT.md) records the registered topic and distinguishes research decisions from supervisor feedback. Subsequent analyses have separate protocols so that readers can identify which decisions preceded data access.
 
-## Research scope
+## Testing a change
 
-- Preserve the official title and seven registered stages. The paper draft, presentation and repository are due 11 January 2027 at 23:59. Industrial Project requirements are historical.
-- Distinguish research decisions from supervisor approval. Confirmation of the empirical scope and theoretical treatment of expertise is pending.
-- Keep the [original protocol](empirical_study_design.md) frozen as of 15 December 2026. Record the date, rationale and prior data access for amendments. Report extensions separately.
-- Treat commit activity as an observable measure. Expertise, productivity and subjective characteristics require independent evidence. Guard against temporal, repository and contributor leakage and circular labels.
+The [setup instructions](../README.md#quick-start) describe the Python 3.11 environment. From the repository root, the unit tests run with:
 
-## Development and review
+```bash
+python -m unittest discover -s tests -v
+```
 
-- Use synthetic fixtures for software checks. Access study data only within an authorized research step. Check `.gitignore` and keep raw data, credentials, environment values and contributor emails out of Git.
-- Keep experiments reproducible in Python. After code changes, run `python -m unittest discover -s tests -v`. Report failures or blocked checks explicitly. Only claim success for checks that passed.
-- Use a topic branch and submit focused changes for review before merging to `main`. Commit actual work with its original dates. Never backdate commits or manufacture activity.
-- Record actions, tests, results, limitations and next steps in the [research log](research_log.md). Do not invent data, results, citations or approvals.
-- The researcher makes scientific decisions, reviews the analysis, communicates with the supervisor and takes responsibility for the paper, presentation and defense.
+The tests use synthetic inputs. The [CI workflow](../.github/workflows/tests.yml) also checks dependency versions, runs a synthetic reconstruction and reconciles the published aggregate results. These checks do not require a GitHub token or private research records.
+
+The [reproduction guide](reproducibility.md) explains which checks require controlled access to the original or reconstructed inputs. The [ignore rules](../.gitignore) exclude local datasets and environment files. Account-level records and credentials stay outside version control.
+
+## Review and provenance
+
+Pull requests group changes by topic. The [research log](research_log.md) records the experimental decisions, revisions, checks and limitations associated with each stage. The [validity analysis](threats_to_validity.md) explains the safeguards against temporal leakage and the limits of interpreting commit activity as evidence of professional behavior.

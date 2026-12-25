@@ -341,4 +341,4 @@ Clarified who made research decisions and which points awaited supervisor review
 
 ### Documentation layout
 
-Moved the development guide into `docs/` and updated its relative links. No changes to the research procedures or software.
+Moved the development guide into `docs/`, documented the checks run by CI and updated relative links. No changes to the research procedures or software.
