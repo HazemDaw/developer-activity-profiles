@@ -174,7 +174,7 @@ The [scientific discussion](docs/scientific_discussion.md) explains the six tran
 
 ## Contributing and licensing
 
-Read the [contribution guidelines](AGENTS.md) before proposing changes. The project has no repository-wide license. See the [release checklist](docs/public_release_checklist.md) for rights and data-access restrictions.
+Read the [contribution guidelines](CONTRIBUTING.md) before proposing changes. The project has no repository-wide license. See the [release checklist](docs/public_release_checklist.md) for rights and data-access restrictions.
 
 ## Sources
 
