@@ -2,11 +2,11 @@
 
 **Stage 6E.2 · 23 December 2026 · Awaiting separate approval and execution authority**
 
-The [original validation plan](reconstruction_validation_plan.md) was consumed in [Stage 6E.1](../experiments/stage6e1/README.md). The student authorized the launcher correction after an initial rejection before reservation. The subsequent campaign failed after four REST requests and a pinned fetch. Its directory and private integrity evidence must remain untouched. The [fixture diagnosis](../experiments/stage6e2/README.md) supports a secure transport correction. It does not establish a successful reconstruction or authorize a new one.
+The [original validation plan](reconstruction_validation_plan.md) was consumed in [Stage 6E.1](../experiments/stage6e1/README.md). The launcher correction was authorized after an initial rejection before reservation. The subsequent campaign failed after four REST requests and a pinned fetch. Its directory and private integrity evidence must remain untouched. The [fixture diagnosis](../experiments/stage6e2/README.md) supports a secure transport correction. It does not establish a successful reconstruction or authorize a new one.
 
 ## Decision requested for a future stage
 
-Authorize at most one new, independently observed technical campaign using the reviewed [transport revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/a808e589d9c79c41c42d0e4b945280b37e98c950) or its verified unchanged merge. Record the approved revision, operator, date, location, resource limits, prior exposure and student decision before any study access. Seek supervisor agreement on what evidence would count for independent assessment. The original outcomes and failed attempt are already known. This proposal changes transport and diagnostics alone.
+Authorize at most one new, independently observed technical campaign using the reviewed [transport revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/a808e589d9c79c41c42d0e4b945280b37e98c950) or its verified unchanged merge. Record the approved revision, operator, date, location, resource limits, prior exposure and decision by the author before any study access. Seek supervisor agreement on what evidence would count for independent assessment. The original outcomes and failed attempt are already known. This proposal changes transport and diagnostics alone.
 
 | Resource | Already charged | Proposed additional maximum | Cumulative ceiling if approved |
 | --- | ---: | ---: | ---: |

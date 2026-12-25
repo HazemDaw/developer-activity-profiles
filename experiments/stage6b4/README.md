@@ -8,7 +8,7 @@
 
 ## Question and design
 
-How often can both methods be evaluated, and which grouping better preserves pairwise agreement across consecutive windows among returning accounts? The student authorized this offline experiment after the [coverage audit](../stage6b3b/README.md). The original results were known when the extension was proposed. E1.0 fixed the four additional cases and analyses before their window outcomes were observed. The [R1 amendment](../../docs/replication_recovery_r1.md) addressed acquisition after four TLS failures. Both ledgers and all eight verified windows were checked before analysis.
+How often can both methods be evaluated, and which grouping better preserves pairwise agreement across consecutive windows among returning accounts? The offline experiment was authorized after the [coverage audit](../stage6b3b/README.md). The original results were known when the extension was proposed. E1.0 fixed the four additional cases and analyses before their window outcomes were observed. The [R1 amendment](../../docs/replication_recovery_r1.md) addressed acquisition after four TLS failures. Both ledgers and all eight verified windows were checked before analysis.
 
 Within each repository we counted the retained commits C, distinct UTC committer dates D, individual ratio C/D and commits with multiple parents M for every eligible linked author account. W1 covered `[2026-06-01, 2026-07-27)` and W2 covered `[2026-07-27, 2026-09-21)`. Both were 56 days. The [input audit](../stage6b3b/README.md#window-statistics) reconciles all 2,508 received records with 13 unlinked author exclusions, 121 bot exclusions and 2,374 retained commits. Every other exclusion category was zero in each window. No case was replaced or pooled.
 

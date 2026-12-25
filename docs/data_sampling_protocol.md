@@ -1,6 +1,6 @@
 # GitHub sampling procedure for protocol v1.0
 
-This procedure implements the [student-approved study design](empirical_study_design.md) frozen on 2026-12-15. It retains the Stage 3 collector rules from the original Stage 2 proposal. The public technical fixture below is separate from the selected cases. No study-window access occurred at design freeze. The supervisor's response on the narrowed empirical scope is pending.
+This procedure implements the [frozen study design](empirical_study_design.md) frozen on 2026-12-15. It retains the Stage 3 collector rules from the original Stage 2 proposal. The public technical fixture below is separate from the selected cases. No study-window access occurred at design freeze. The supervisor's response on the narrowed empirical scope is pending.
 
 ## Case selection and observation windows
 

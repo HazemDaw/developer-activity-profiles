@@ -139,7 +139,7 @@ The defensible contribution is an account of **when a comparison can be made and
 
 ## Supplementary evidence after Stage 6C
 
-The student subsequently authorized [S1.0](supplementary_component_protocol.md), a post-hoc component comparison. The [Stage 6D report](../experiments/stage6d/README.md) retains the original two methods and adds K-Means on standardized log commit volume. This intermediate rule helps distinguish a change in the count boundary from a change in feature representation.
+The subsequent authorization covered [S1.0](supplementary_component_protocol.md), a post-hoc component comparison. The [Stage 6D report](../experiments/stage6d/README.md) retains the original two methods and adds K-Means on standardized log commit volume. This intermediate rule helps distinguish a change in the count boundary from a change in feature representation.
 
 On the original returners, the two-coordinate profile exceeded log-volume clustering by 0.443782 in Django and 0.094900 in NumPy. The two methods tied in pytest and the profile was lower by 0.701395 in scikit-learn. The NumPy representation contrast remained positive on the common sample under both inclusion rules, even as the earlier profile-versus-threshold contrast reversed. In pandas the log-volume method had a diagonal 7/6 paired table but the two-coordinate method still failed its W1 group minimum. Flask remained unavailable.
 

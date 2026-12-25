@@ -95,7 +95,7 @@ The v2 collector pads API bounds by one second and applies the exact half-open U
 
 ## Synthetic checks
 
-The student froze [study protocol v1.0](../docs/empirical_study_design.md) on 2026-12-15 for the Research Project. No study-window data were collected or inspected during the freeze. These examples test software with invented records.
+[study protocol v1.0](../docs/empirical_study_design.md) was frozen on 2026-12-15 for the Research Project. No study-window data were collected or inspected during the freeze. These examples test software with invented records.
 
 | Offline check | Replay instructions | Expected aggregate |
 | --- | --- | --- |

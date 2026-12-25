@@ -8,7 +8,7 @@
 
 ## Procedure and controls
 
-The student authorized one bounded campaign after [PR #24](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/24). The procedure uses [the reviewed merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/f7fe125249a9f4d85e67d8f7af77afdcf2e5b810) unchanged. The [authorization log](../../docs/research_log.md) records the scope. Supervisor acceptance of the evidence remains a separate decision.
+The authorization covered one bounded campaign after [PR #24](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/24). The procedure uses [the reviewed merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/f7fe125249a9f4d85e67d8f7af77afdcf2e5b810) unchanged. The [authorization log](../../docs/research_log.md) records the scope. Supervisor acceptance of the evidence remains a separate decision.
 
 | Check | Observation |
 | --- | --- |
@@ -26,7 +26,7 @@ The local process log was retained outside Git. It contained zero study send eve
 
 ## Authorized campaign and stopping point
 
-The student reviewed this incident and explicitly authorized correction of the launcher and execution of the single campaign. The operator preserved the original log and used the same clone. The operator used the existing GitHub sign-in via the local credential manager. Its underlying authorization was not verified as fine-grained. The launcher made the credential available during the startup check and the allowlisted API requests. It withheld the credential from Git and rejected other request paths. An offline test with an invented credential and mocked HTTP responses passed. The driver, its source checks, endpoints, TLS verification, request caps and study definitions were unchanged.
+After reviewing this incident, the author explicitly authorized correction of the launcher and execution of the single campaign. The operator preserved the original log and used the same clone. The operator used the existing GitHub sign-in via the local credential manager. Its underlying authorization was not verified as fine-grained. The launcher made the credential available during the startup check and the allowlisted API requests. It withheld the credential from Git and rejected other request paths. An offline test with an invented credential and mocked HTTP responses passed. The driver, its source checks, endpoints, TLS verification, request caps and study definitions were unchanged.
 
 The driver reserved its ignored output at **14:23:14.418357 UTC** and recorded failure at **14:23:16.825254 UTC** on 23 December. The private event sequence and the local operation log agreed.
 
