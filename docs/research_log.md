@@ -200,7 +200,7 @@ Reorganized the [README](../README.md) around the research question, six-case co
 
 ## 2026-12-21 · Repository maintenance
 
-Retired the duplicate manual task checklist. [AGENTS.md](../AGENTS.md) remains the entry point for development instructions. No scheduling configuration, study protocol, data or analysis code changed.
+Retired the duplicate manual task checklist. [CONTRIBUTING.md](../CONTRIBUTING.md) remains the entry point for development instructions. No scheduling configuration, study protocol, data or analysis code changed.
 
 ## 2026-12-22 · Stage 6C · Interpretation and assessment review
 
@@ -326,3 +326,7 @@ Removed grading targets and submission planning from the overview. Retained the 
 ### Editorial review of historical records
 
 Recast obsolete session instructions as dated scope and outcome notes in this log and the Stage 6B.3a and 6B.3b reports. Authorization limits and protocol stop conditions remain unchanged.
+
+### Documentation maintenance
+
+Removed two obsolete setup notices and moved the contributor guide to the standard root location. Updated links to the guide. Research protocols, results, disclosure and access controls are unchanged.
