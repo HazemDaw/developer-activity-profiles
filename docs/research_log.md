@@ -330,3 +330,7 @@ Recast obsolete session instructions as dated scope and outcome notes in this lo
 ### Documentation maintenance
 
 Removed two obsolete setup notices and moved the contributor guide to the standard root location. Updated links to the guide. Research protocols, results, disclosure and access controls are unchanged.
+
+## 2026-12-25 · Reviewer workflow
+
+Documented the Git checkout requirement and the expected synthetic demonstration output. Added dependency, reconstruction, demonstration and ledger checks to the Python workflow. The checks use synthetic inputs and tracked aggregates. They do not replay private empirical records or establish independent external verification.

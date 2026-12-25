@@ -29,7 +29,14 @@ In NumPy, restricting the original assignments to the 19 accounts that also qual
 
 ## Quick start
 
-From the root of a checkout, use **Python 3.11**. Choose one setup below. Installation requires access to a package source.
+Use **Git** and **Python 3.11**. The verification commands read Git metadata, so a source ZIP alone is insufficient. If you already have a clone, start in its root. Otherwise, with repository access, run:
+
+```bash
+git clone https://github.com/HazemDaw/itmo-nir-developer-profiles.git
+cd itmo-nir-developer-profiles
+```
+
+Choose one setup below. Installation requires access to a package source.
 
 **Windows PowerShell**
 
@@ -53,7 +60,9 @@ Run this example offline. It uses synthetic records and needs no token or privat
 python -m scripts.reconstruct demo
 ```
 
-To inspect the two grouping rules on a small example, open the [synthetic stability report](experiments/stage4b_synthetic_report.json). Of 12 accounts in the first period and 11 in the second, 10 appear in both. The first 12 determine the grouping rules. Only the 10 returning accounts enter the temporal comparison.
+A successful demo reports `Six invented histories verified offline.` The empirical counts above come from separate, recorded experiments.
+
+To inspect the two grouping rules on a small example, open the [synthetic stability report](experiments/stage4b_synthetic_report.json). Of 12 accounts in the first period and 11 in the second, 10 appear in both. All 12 first-period accounts determine the grouping rules. Only the 10 returning accounts enter the temporal comparison.
 
 ## Reproducibility
 
@@ -66,7 +75,7 @@ python -m scripts.reconstruct check
 python -m scripts.verify_stage6e3
 ```
 
-The test suite checks the implementation. The reconstruction check verifies pinned versions, fingerprints and numerical comparisons. The final command checks the reported populations, comparisons and omitted scores against the published aggregates. Replaying the empirical analysis requires access to protected inputs.
+The [Python checks workflow](.github/workflows/tests.yml) runs the unit tests, dependency check, synthetic demo and aggregate checks on Python 3.11. These checks require no access to contributor records. The reconstruction check verifies pinned versions, fingerprints and numerical comparisons. The final command checks the reported populations, comparisons and omitted scores against the published aggregates. Replaying the empirical analysis requires access to protected inputs.
 
 **[Stage 6E.3 validation](experiments/stage6e3/README.md)** recovered all twelve windows and reproduced all reported analyses in an isolated project-team run. [Stage 6E.1](experiments/stage6e1/README.md) remains recorded as a failed attempt. The offline replay matched numerically. A supplementary check found a byte difference in the public 6B.4 JSON serialization. See the [machine-readable record](experiments/stage6e3/validation.json) for the limits of the comparison.
 
