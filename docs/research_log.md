@@ -314,3 +314,7 @@ The student authorized publication materials from tracked aggregates only. Confi
 ## 2026-12-25 · Contributor documentation
 
 Replaced session-specific setup instructions with contributor guidance, summarized the superseded local setup notes and linked the existing assistance disclosure. Checked the official title, protocol links and disclosure heading against the source documents. No scientific code, protocol, data or results changed. Review the documentation diff before merging.
+
+### README navigation and offline review
+
+Reorganized the entry page around the research question, limitations, results and a synthetic quick start. Retained the original results table, linked procedures and disclosure. Checked the navigation anchors and existing link targets. No new acquisition or empirical analysis.
