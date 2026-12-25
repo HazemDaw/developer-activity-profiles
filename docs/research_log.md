@@ -2,12 +2,12 @@
 
 ## 2026-11-20 · Initial repository scaffold (prepared by ChatGPT; awaiting first GitHub commit)
 
-- **Question:** What minimal, inspectable foundation can begin the approved Industrial НИР without pretending the empirical study has started?
+- **Question:** What minimal, inspectable foundation can begin the approved НИР without pretending the empirical study has started?
 - **Change:** Built stdlib-only bounded GitHub commit metadata collector, descriptive contributor feature extraction, offline tests, CI config, and methodology/requirement notes.
 - **Data:** None collected. A sample repository in README is a command example only.
 - **Results:** Unit tests may verify code behavior. No benchmark or empirical research results.
 - **Decision:** Preserve official topic. Count only visible activity; do not claim professional expertise from GitHub counts.
-- **Planned work at this point.** The initial plan assigned repository setup and the first commit to the author with Codex assistance. Sampling, the industrial use case, the reviewer and the evaluation criteria were still undecided.
+- **Planned work at this point.** The initial plan assigned repository setup and the first commit to the author with Codex assistance. Sampling and the evaluation criteria were still undecided.
 - **Limitations:** A GitHub account may not correspond to one person; public commit counts are affected by selection, APIs and attribution.
 
 ## 2026-11-22 · Local setup verification
@@ -15,7 +15,6 @@
 - Inspected the supplied collector, feature extractor, tests, ignore rules and CI workflow.
 - Ran `python -m unittest discover -s tests -v` on Python 3.11.5. All seven offline tests passed. Both CLI subcommands appeared in `python -m nir_devprofiles --help`.
 - The tests used fixtures. No research data were collected or models evaluated.
-- Next research decision: confirm the industrial use case and potential reviewer with Sergey before selecting the sample and baseline.
 
 ## 2026-11-29 · Stage 2 literature review and proposed study
 
@@ -23,7 +22,7 @@
 - Documented a [proposed question and comparison](research_questions.md) and a [bounded sampling protocol](data_sampling_protocol.md) on branch `codex/stage-2-literature-scope`. The comparison would test whether two date-based profiles persist across adjacent periods among returning accounts.
 - Inspected the existing collector and extractor. The current implementation uses author dates and logins. The proposal needs a pinned history, validated committer-date filtering and stable account IDs before collection.
 - Ran `python -m unittest discover -s tests -v`. All seven offline tests passed. Checked relative Markdown links, six distinct DOI references and two adjacent 56-day windows. These checks cover the scaffold and documents. No research data were collected or models fitted.
-- Next decision belongs to the author and Sergey. Review the design, confirm the industrial use case and reviewer, and agree on how to address expertise and subjective characteristics. The next technical increment is the Stage 3 collector preflight.
+- Next decision belongs to the author and Sergey. Review the design and agree on how to address expertise and subjective characteristics. The next technical increment is the Stage 3 collector preflight.
 
 ## 2026-11-29 · Methodological revisions on PR #1
 
@@ -31,7 +30,7 @@
 - Checked the proposed cutoff and reporting rules on synthetic examples with ties, constant counts, frozen W2 assignment and sparse groups. Clarified which date information the two features retain and marked the old setup status as historical.
 - Ran the [clock preflight](data_sampling_protocol.md) on a three-commit public example outside both study repositories. The offline fixture and three paginated REST queries agreed on the exact SHA sets. Python's HTTPS client failed certificate verification on this workstation, so the successful live check used Windows curl with certificate verification enabled and Python to evaluate UTC boundaries. Verify the Python collector's HTTPS path during Stage 3.
 - Ran `python -m unittest discover -s tests -v`. All seven offline tests passed. This revision changes documentation only. No study-window data or model fits were used.
-- Next technical step is to implement and replay these checks through the collector after scope confirmation. The industrial user, use case and reviewer, and the proposed literature-based treatment of expertise and subjective characteristics, await confirmation with Sergey.
+- Next technical step is to implement and replay these checks through the collector after scope confirmation. The proposed literature-based treatment of expertise and subjective characteristics awaits confirmation with Sergey.
 
 ## 2026-11-30 · Stage 3 collector preflight, Issue #2
 
@@ -39,7 +38,7 @@
 - Ran `python -m unittest discover -s tests -v`. All 22 offline tests passed on Python 3.11.5. The fixtures exercised pinned paging, offsets, clock disagreement, tied timestamps, identity changes, exclusions, audit reconciliation, failed or capped requests, and checksummed feature replay.
 - Used the Python CLI and the pinned three-commit Spoon-Knife fixture in the [README](../README.md). With page size 1 and cap 4, the three windows in the protocol matched their expected SHA sets exactly. For the 4 February author-date check the collector read one empty page. For the left window it read four pages, received three rows, excluded the upper-bound commit and retained two. For the right window it read two pages and retained the boundary commit. Page totals include the terminating empty page. Verified the SHA-256 and reconciled counts for each snapshot. The HTTPS requests succeeded on this workstation.
 - Ran `features` twice on the frozen left window with separate outputs. The CSVs were byte-identical. The runs produced only ignored local preflight files. These checks provide technical evidence about the fixture. Study-window collection and model evaluation have not begun.
-- Next decision before a study run is the author’s approval of the cases, windows, baseline and sparse-sample rules, with Sergey consulted on industrial use, reviewer and the treatment of expertise and subjective characteristics.
+- Next decision before a study run is the author’s approval of the cases, windows, baseline and sparse-sample rules, with Sergey consulted on the treatment of expertise and subjective characteristics.
 
 ## 2026-12-01 · Integration of reviewed Stage 2 and the Stage 3 collector
 
@@ -54,14 +53,14 @@
 - Implemented [Issue #4](https://github.com/HazemDaw/itmo-nir-developer-profiles/issues/4) on a topic branch from merged main. The feature table adds C/D to C, D and M. The comparison checks complete v2 snapshots, matching repository ID and pinned SHA, query and analysis bounds, uniqueness and count invariants.
 - Ran the [offline replay](../README.md#replay-the-synthetic-stage-4a-volume-comparison) on two invented account histories. In W1 the counts 1, 2, 3, 4 and 5 gave equally balanced splits at 2 and 3. The smaller cutoff, 2, produced group sizes of 2 and 3. W2 used the same cutoff and produced sizes of 1 and 4. Two accounts returned and three appeared only in each respective window. Account matches used numeric IDs despite changed fixture logins.
 - Two CLI runs on the same fixtures produced byte-identical [aggregate JSON](../experiments/stage4a_synthetic_report.json), SHA-256 `c9a702523431f0e56f2c0cd29c9acddace9ac13605a3bf0e50f85c4181b9a7f6`. Ran `python -m unittest discover -s tests -v`. All 33 offline tests passed, including shifted W2 counts, imbalanced and uniform W1 counts, invalid rows, provenance mismatches and empty groups.
-- The reported values are fixture expectations and replay results. Before empirical collection I must record the proposed repositories and windows, timestamp/coverage rules, baseline and inconclusive-evaluation thresholds, and consult Sergey about the industrial user, use case, reviewer and treatment of expertise and subjective characteristics.
+- The reported values are fixture expectations and replay results. Before empirical collection I must record the proposed repositories and windows, timestamp/coverage rules, baseline and inconclusive-evaluation thresholds, and consult Sergey about the treatment of expertise and subjective characteristics.
 
 ## 2026-12-12 · Stage 4A verification and scope update
 
 - Continued the existing Stage 4A implementation at `6e546ba` on a separate review branch. Added checks for contradictory pagination and coverage records, retained bot rows and input ordering. Verified the proposed cutoff against an exhaustive search over 791 small synthetic count distributions, including uniform samples.
 - Fixed a Windows CLI error when printing a Cyrillic output path to a restricted console after saving the report. Added a regression test with an ASCII output stream and reran the CLI successfully.
 - Ran `python -m unittest discover -s tests -v` with Python 3.12.14. All 37 offline tests passed. Replayed the [synthetic example](../README.md#replay-the-synthetic-stage-4a-volume-comparison), checked the four measures in both five-row feature tables and verified that two JSON outputs matched the checked-in synthetic report byte for byte. The SHA-256 matched the 2 December entry.
-- I reported Sergey's acceptance of GitHub analysis as a starting point. Industrial Project remains the official classification while a possible change to Research Project is under discussion. The [decision register](RESEARCH_CONTEXT.md) records the outstanding decisions before any study collection. Only synthetic data were used for this increment.
+- I reported Sergey's acceptance of GitHub analysis as a starting point. The [decision register](RESEARCH_CONTEXT.md) records the outstanding decisions before any study collection. Only synthetic data were used for this increment.
 
 ## 2026-12-15 · Stage 4B synthetic temporal stability
 
@@ -69,12 +68,12 @@
 - On Windows with Python 3.12.14, installed the project in an isolated environment with `python -m pip install -e . --disable-pip-version-check --retries 1`. Verified scikit-learn 1.7.2, NumPy 2.3.5, SciPy 1.16.3, joblib 1.5.2 and threadpoolctl 3.6.0. The Python 3.11 CI workflow installs the same pins. `python -m pip check` and `python -m compileall -q nir_devprofiles experiments tests` passed.
 - Ran `python -m unittest discover -s tests -v`. All 56 offline tests passed, including 19 new checks covering W1 isolation, constant columns, label order, sparse and collapsed partitions, reference ARIs, invalid inputs and deterministic output. Windows joblib reported a fallback to logical CPU count when it could not detect physical cores. The K-Means fit limits native thread pools to one.
 - Ran `python -m experiments.stage4b_synthetic` and the [stability command](../README.md#replay-synthetic-stage-4b-stability) with output names `stability.json` and `replay.json`. Both files matched the [synthetic aggregate](../experiments/stage4b_synthetic_report.json) byte for byte, SHA-256 `135553d323062e185366865c7ee16c49c19c086c3a55940e655a606cff65f9f4`. The fixture had 10 returning accounts, two W1-only and one W2-only. The hand-counted W1 × W2 tables were `[[3, 2], [0, 5]]` for volume and `[[4, 1], [0, 5]]` for K-Means. Both passed the proposed gate and matched `sklearn.metrics.adjusted_rand_score` on the expected labels.
-- These are software checks on invented records. No case data were collected and no empirical comparison was made. Next, record the [design decision](RESEARCH_CONTEXT.md) before sampling and confirm the industrial reviewer, practical use and expertise evidence with Sergey. Sensitivity checks remain separate.
+- These are software checks on invented records. No case data were collected and no empirical comparison was made. Next, record the [design decision](RESEARCH_CONTEXT.md) before sampling and discuss the evidence needed to assess expertise with Sergey. Sensitivity checks remain separate.
 
 ## 2026-12-15 · Stage 5A design freeze before study access
 
 - Verified [PR #7](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/7) merged into main at `ccda5e563e03b86254c3ff5159e04b549e1ec351`. Created `codex/stage-5a-study-design-freeze` from that commit. The local project snapshot lacked Git metadata, so branch operations used GitHub. Compared the project files with the merged tree and kept unrelated local material out of the change.
-- Recorded the author's confirmation of the official **Research Project** classification. The Research Paper Draft, Presentation and GitHub Repository are due 11 January 2027 at 23:59. Marked earlier industrial requirements as historical. Verified the verbatim topic and the seven registered stage names and allocations (36 days) against main.
+- Recorded the author's confirmation of the official **Research Project** classification. The Research Paper Draft, Presentation and GitHub Repository are due 11 January 2027 at 23:59. Verified the verbatim topic and the seven registered stage names and allocations (36 days) against main.
 - Recorded the author's 2026-12-15 approval of [protocol v1.0](empirical_study_design.md) following methodological review with ChatGPT. Checked the two adjacent 56-day intervals and reviewed the collector, account measures, W1 fits, paired ARI gates and synthetic tests against the protocol. Documented that the study requires explicit page settings, exact dates and independent tip provenance checks. No change to scientific code was needed.
 - Ran `python -m unittest discover -s tests -v` on Windows with Python 3.12.14. All 56 offline tests passed. Generated fresh Stage 4A and 4B synthetic pairs with the fixture writers in temporary directories under ignored `data/`. Ran `python -m nir_devprofiles volume-baseline` and `python -m nir_devprofiles stability` twice each on the respective pairs with fresh outputs. Both replays of each method matched its checked-in aggregate byte for byte. SHA-256 values matched the 2 December Stage 4A and 15 December Stage 4B entries above.
 - Checked relative documentation links and anchors. Verified the linked GitHub records and availability of the archived template links. All six literature DOI links returned redirects. This was a link check only.

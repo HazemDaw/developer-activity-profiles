@@ -38,7 +38,7 @@ The [offline replay](../README.md#replay-synthetic-stage-4b-stability) exercises
 
 Score each fitted method only with at least 10 returners and at least two in **each paired margin group in both windows**. A zero transition cell is allowed. Preserve tables for sparse or collapsed paired partitions. An unavailable method, failed threshold or undefined score produces `inconclusive` with reasons and no ARI. Emit `kmeans_minus_volume` only if both ARIs exist on that same intersection. The thresholds are feasibility rules with no power guarantee.
 
-The adjusted Rand index measures chance-adjusted agreement in which pairs of returning accounts share a group. Swapping group names leaves it unchanged. Returners are selected for activity in both windows, and commit count equals D × (C/D). Agreement can therefore reflect selection or shared inputs. It cannot verify professional expertise, personality, quality of work or industrial usefulness. Display transition matrices with ARI to reveal switches between frozen groups even under a complete label permutation.
+The adjusted Rand index measures chance-adjusted agreement in which pairs of returning accounts share a group. Swapping group names leaves it unchanged. Returners are selected for activity in both windows, and commit count equals D × (C/D). Agreement can therefore reflect selection or shared inputs. It cannot verify professional expertise, personality, quality of work or practical impact. Display transition matrices with ARI to reveal switches between frozen groups even under a complete label permutation.
 
 ## Timestamp semantics checked on the fixture
 

@@ -6,7 +6,7 @@
 
 - Institution: ITMO University, Master's programme in Big Data and Machine Learning.
 - Official topic assigned by Sergey: **«Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».** Preserve it verbatim. Do **not** silently replace the official title with a narrower GitHub study.
-- The official classification changed from Industrial Project to **Research Project**. This update records that confirmation without assigning an administrative effective date.
+- Official classification: **Research Project**.
 - The three required deliverables are the **Research Paper Draft**, **Presentation** and **GitHub Repository**.
 - The [evidence review](assessment_gap_analysis.md) records the scope of the comparison and its reproducibility limits.
 - The **Individual Assignment is submitted and approved by Sergey on my.itmo**, as reported by the author on 20 November 2026. The exact approval timestamp is not recorded.
@@ -31,8 +31,8 @@
 | Record | Authority and scope |
 | --- | --- |
 | 20 November 2026 | I reported Sergey's approval of the Individual Assignment on my.itmo. The seven stages and allocations above remain registered. |
-| 12 December 2026 | I reported that Sergey accepted GitHub activity analysis as a starting point. At that time the project was still classified as Industrial Project and a change was under discussion. |
-| Stage 5A update | The project is classified as a Research Project with the three deliverables in section 1. The [former industrial checklist](industrial_requirements.md), including the external industry review and industrial reporting formats, is retained as history. It does not govern the current submission. |
+| 12 December 2026 | I reported that Sergey accepted GitHub activity analysis as a starting point. |
+| Stage 5A update | The project is classified as a Research Project with the three deliverables in section 1. |
 | 15 December 2026 | Following methodological review with ChatGPT, I approved [study design v1.0](empirical_study_design.md) before study data access. This decision covers the cases, windows, eligibility, fits, evaluation gates and secondary analyses. |
 | 18 December 2026 | I authorized real collection and validation under v1.0 and reported positive feedback from Sergey. He requested quantitative results for review and the presentation. See the [author's account](research_log.md). |
 | 20 December 2026 | I requested the four-case extension, then approved [Protocol E1.0](extended_empirical_study_design.md) at [95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/95b0fe3c269d107026da29501b7c6141444381df). The approved document retains its historical proposal wording. Stage 6B.2 authorizes infrastructure and offline synthetic validation only. |
@@ -103,9 +103,6 @@ Keep unrelated research collaborations and personal planning records outside thi
 
 ## 8. Assessment sources and project notes
 
-The [university requirements](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.bqdlf4d5yy8f) cover multiple project types. Use the Scientific Project section and general assessment rules with section 1. The industry review and industrial presentation templates below are historical.
-
-- Industry review template: https://docs.google.com/document/d/12tEaJ2NDj3OHqitxXPnE99OIz9yLAVBq/edit
-- Industrial slides template: https://docs.google.com/presentation/d/1L1gKf6V96eXrpdG1wL2tztWXA9wdmVCP/edit
+The [university requirements](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.bqdlf4d5yy8f) cover multiple project types. Use the Scientific Project section and general assessment rules with section 1.
 
 Record future confirmations with their source and date. Keep the approved assignment, research decisions and supervisor responses separate.

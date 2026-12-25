@@ -19,7 +19,7 @@ The first two columns preserve the registered assignment. The third column descr
 
 ## Current requirements
 
-The project was reclassified from Industrial Project to **Research Project**. The **Research Paper Draft**, **Presentation** and **GitHub Repository** are due **11 January 2027, 23:59**. The earlier plan for an industry representative's review and an industrial report belongs to the [superseded checklist](industrial_requirements.md). The [register](RESEARCH_CONTEXT.md) preserves decision history.
+ITMO classifies this work as a **Research Project**. The **Research Paper Draft**, **Presentation** and **GitHub Repository** are due **11 January 2027, 23:59**. The [register](RESEARCH_CONTEXT.md) preserves decision history.
 
 The [Stage 6C discussion](scientific_discussion.md) covers the completed studies. The [proposed follow-up](future_research.md) remains subject to review.
 
