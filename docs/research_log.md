@@ -200,7 +200,7 @@ Reorganized the [README](../README.md) around the research question, six-case co
 
 ## 2026-12-21 · Repository maintenance
 
-Retired the duplicate manual task checklist. [CONTRIBUTING.md](../CONTRIBUTING.md) remains the entry point for development instructions. No scheduling configuration, study protocol, data or analysis code changed.
+Retired the duplicate manual task checklist. [The development guide](development.md) remains the entry point for development instructions. No scheduling configuration, study protocol, data or analysis code changed.
 
 ## 2026-12-22 · Stage 6C · Interpretation and assessment review
 
@@ -338,3 +338,7 @@ Documented the Git checkout requirement and the expected synthetic demonstration
 ### Editorial consistency
 
 Clarified who made research decisions and which points awaited supervisor review. The frozen protocols, software, data and empirical results are unchanged.
+
+### Documentation layout
+
+Moved the development guide into `docs/` and updated its relative links. No changes to the research procedures or software.
