@@ -7,7 +7,7 @@
 - **Data:** None collected. A sample repository in README is a command example only.
 - **Results:** Unit tests may verify code behavior. No benchmark or empirical research results.
 - **Decision:** Preserve official topic. Count only visible activity; do not claim professional expertise from GitHub counts.
-- **Next:** Student/Codex creates a remote GitHub repository and makes its first authentic commit; agree on sample, industrial use case, reviewer and evaluation contract before scaling experiments.
+- **Planned work at this point.** The initial plan assigned repository setup and the first commit to the student with Codex assistance. Sampling, the industrial use case, the reviewer and the evaluation criteria were still undecided.
 - **Limitations:** A GitHub account may not correspond to one person; public commit counts are affected by selection, APIs and attribution.
 
 ## 2026-11-22 · Local setup verification
@@ -133,7 +133,7 @@
 
 ## 2026-12-20 · Stage 6B.3 authorization and preflight
 
-- **Student authorization before acquisition.** The student explicitly authorized real collection, independent coverage verification and descriptive counts for Django, pandas, NumPy and scikit-learn under [E1.0](extended_empirical_study_design.md), reviewed at `95b0fe3c269d107026da29501b7c6141444381df`. Stop after validation for review. Empirical fitting, temporal scoring and sensitivity analysis remain outside this authorization.
+- **Student authorization before acquisition.** The student explicitly authorized real collection, independent coverage verification and descriptive counts for Django, pandas, NumPy and scikit-learn under [E1.0](extended_empirical_study_design.md), reviewed at `95b0fe3c269d107026da29501b7c6141444381df`. Validation was the endpoint for this stage. Empirical fitting, temporal scoring and sensitivity analysis remain outside this authorization.
 - **Starting revision.** Waited for [PR #15](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/15) to merge. Verified the merge at `5e458fc741da302889cf95242b6d10c0c6448145`, refreshed main and created `codex/stage-6b3-replication-collection`. Verified a clean checkout, the protocol digest, Python 3.11.5 and all five package pins. All 109 offline tests passed. The destination was fresh and ignored, with approximately 31.7 GiB free.
 - **Network preflight.** One authenticated quota probe returned HTTP 200 with 4,991 of 5,000 core requests available. The private project required credentials. Verified credential-free Git transport on the public technical fixture before accessing any study case. No study requests or target tip observations during preflight.
 
@@ -143,7 +143,7 @@
 - **Interpretation.** The driver recorded `retryable=false` in all four cases. A subsequent verified TLS handshake to the API host, without an HTTP request, succeeded. The original cause remains undetermined. All eight windows are unattempted and all sample sizes unknown. No exclusion, pairing, overlap, timestamp, parent-count or pre-exclusion SHA comparison was possible. See the [coverage tables and read-only verification procedure](../experiments/stage6b3/README.md).
 - **Evidence.** Preserved the private archive under ignored `data/extended-e1/e1-stage6b3-20261220/`. Verified the run receipt, all four inventories and all eight attempt and status records. The 14 files occupy 5,790 bytes including the top-level checksum. Repeated offline validation reproduced the [aggregate record](../experiments/stage6b3/coverage.json). No empirical replay, fitting, ARI or sensitivity analysis was performed.
 - **Local checks.** All 109 offline tests passed again after capture. Ran the documented validation twice without loading the model library. Both passes matched the aggregate JSON. Dependency, compilation, 203 relative Markdown link, privacy and whitespace checks passed. Verified 48 existing protocol, plan, experiment, source, test and settings files unchanged against the PR #15 merge.
-- **Next decision.** Stop for student review of the acquisition failure. Stage 6B.4 lacks verified inputs. Keep the failed cases and budget accounting intact. Resolve transport diagnostics and record any approved recovery decision before further study access.
+- **Acquisition failure.** Stage 6B.4 lacked verified inputs. The failed cases and request counts were retained for review. Further study access required transport diagnostics and a documented recovery decision.
 
 ## 2026-12-20 · Stage 6B.3a · TLS diagnostics and recovery preparation
 
@@ -151,14 +151,14 @@
 - **Evidence.** [Non-study comparisons](../experiments/stage6b3a/README.md) reproduced intermittent OpenSSL issuer verification failure (code 2) on the Python default path. In six paired processes the Windows-loaded context passed three times and the installed Git CA bundle passed six. The original four terminal failures lack detailed codes. Their exact causes remain unknown.
 - **Changes and live checks.** Added sanitized TLS diagnostics and a fixed, digest-checked Windows trust profile. Five fresh processes running `python -m experiments.replication.tls_check --profile git-windows` returned five consecutive authenticated HTTP 200 responses from the GitHub quota endpoint, with zero retries. Kept TLS and hostname verification enabled. No system settings or certificate stores changed.
 - **Integrity and tests.** Verified all 13 original checks before and after the work. The same 14 files and 5,790 bytes matched the original fingerprint and [published audit](../experiments/stage6b3/README.md). Independently matched the 22 source hashes to the original Git revision. All 121 offline tests passed with `python -m unittest discover -s tests -v`, including 12 new TLS and recovery tests. Compilation, dependency, relative documentation link and whitespace checks passed.
-- **Decision pending.** [Proposed E1.0-R1](replication_recovery_r1.md) would permit one controlled campaign after explicit approval and renewed authorization. Four spent requests leave 1,620 at most, with one final eligibility call per case. The recovery directory has not been created. All eight replication windows remain unobserved. Keep v1.0 and E1.0 frozen and stop for review.
+- **Decision pending.** [Proposed E1.0-R1](replication_recovery_r1.md) would permit one controlled campaign after explicit approval and renewed authorization. Four spent requests leave 1,620 at most, with one final eligibility call per case. The recovery directory has not been created. All eight replication windows remain unobserved. Both protocols remained frozen pending review.
 
 ## 2026-12-21 · Stage 6B.3b · Student decision before recovery
 
 - **Approval.** The student explicitly approved [E1.0-R1](replication_recovery_r1.md) as reviewed at [510f93d](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/510f93d7b3694a8975d33001832fced1c2d77684). Verified [PR #17](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/17) merged into main at `2377bb0851db2824413649eff286b327f0d753e5` with the identical reviewed tree. Created `codex/stage-6b3b-controlled-recovery` from that revision.
 - **Separate collection authorization.** The student authorized one controlled campaign for `django/django`, `pandas-dev/pandas`, `numpy/numpy` and `scikit-learn/scikit-learn`, conditional on every mandatory preflight check passing. Use the reviewed driver once with both acknowledgements and the reserved `e1-stage6b3-r1` destination. Stop on a failed prerequisite or interrupted campaign. No restart or substitution.
 - **Prior access and limits.** Stage 6B.3 recorded four terminal TLS eligibility failures and no tips, pages or window observations. Stage 6B.3a used non-study probes. Those four calls remain charged to the 1,624 ceiling. At most 1,620 additional REST calls remain, 405 per case including one final eligibility call. Preserve both archives and separate verified backups privately.
-- **Scope.** Keep [v1.0](empirical_study_design.md), [E1.0](extended_empirical_study_design.md) and R1 intact. Validate coverage and release only descriptive aggregates. Stop for review before any empirical fitting, scoring or sensitivity analysis. This entry records authorization before any Stage 6B.3b study access.
+- **Scope.** The authorization preserved [v1.0](empirical_study_design.md), [E1.0](extended_empirical_study_design.md) and R1. It covered verification of coverage and reporting of descriptive aggregates only. Fitting, scoring and sensitivity analysis required separate review. This entry records authorization before any Stage 6B.3b study access.
 
 ### Stage 6B.3b · Acquisition and coverage outcome · 21 December 2026
 
@@ -167,12 +167,12 @@
 - **Verification.** Each case passed eligibility and used one main tip and one independent Git traversal. All eight pre-exclusion counts and digests agreed. Retained timestamps, parent counts, page arithmetic, exclusions and zero cross-window SHA overlap passed. The [full tables](../experiments/stage6b3b/README.md) reconcile 2,508 received rows to 2,374 retained commits, 121 bots and 13 unlinked authors. Django, pandas, NumPy and scikit-learn had 17, 13, 21 and 19 returning accounts respectively.
 - **Preservation.** The original 14 files (5,790 bytes) and recovery 51 files (504,885 bytes) each have an independent copy and a full SHA-256 inventory under ignored `data/extended-e1-backups/20261221/`. Both copies are local to the same disk. Before and after verification, all files matched. The recovery ledger also matched the sealed original receipt.
 - **Offline reproducibility.** `python -m scripts.verify_stage6b3b` matched the aggregate JSON. Separate runs against the original and backup archives produced byte-identical JSON. A second calculation using in-memory SQL confirmed the account and commit statistics. All 124 offline tests passed after adding three synthetic reporting checks.
-- **Stop for review.** Each case meets the sample minimum only. No replication fits, scores or sensitivity analyses were run. Await separate Stage 6B.4 authorization. Preserve the earlier failed campaign and both protocols.
+- **Collection outcome.** All four cases met the sample minimum. Model fitting, scoring and sensitivity analysis were outside this stage and required separate Stage 6B.4 authorization. The earlier failed campaign and both protocols were preserved.
 
 ## 2026-12-21 · Stage 6B.4 · Authorization before offline analysis
 
 - The student explicitly authorized the complete [E1.0](extended_empirical_study_design.md) offline experiment on the verified [Stage 6B.3b](../experiments/stage6b3b/README.md) private archive `e1-stage6b3-r1` for Django, pandas, NumPy and scikit-learn. The published counts and coverage are already known. This decision covers the primary comparisons, all three prespecified sensitivities, independent checks and aggregate reporting.
-- Verified [PR #18](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/18) merged into main at `6dc9f49f28d092170dd33063f581788620c398cc`. Created `codex/stage-6b4-empirical-replication` from that tree. Preserve the acquisition source fingerprints, both ledgers and all original results. No additional study access, parameter changes, case expansion or post-hoc testing. Stop after scientific reporting for student review.
+- Verified [PR #18](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/18) merged into main at `6dc9f49f28d092170dd33063f581788620c398cc`. Created `codex/stage-6b4-empirical-replication` from that tree. The scope protected the acquisition source fingerprints, both ledgers and all original results. It excluded new study access, parameter changes, case expansion and post-hoc tests. Scientific reporting was the endpoint for review.
 
 ### Stage 6B.4 · Offline results and verification · 21 December 2026
 
@@ -181,7 +181,7 @@
 - **Primary.** Among four E1.0 cases, three supported both methods. Unrounded comparisons yielded two higher volume scores, one higher K-Means score, zero ties and one inconclusive. K-Means minus volume was −0.151685 for Django, +0.025790 for NumPy and −0.290221 for scikit-learn. The pandas volume ARI was 0.076316. A W1 K-Means paired margin of one prevented its ARI and difference.
 - **Sensitivities.** All eligible seed comparisons matched the reference in Django and scikit-learn. All ten pandas seed scores were unavailable. NumPy seeds 5 and 9 differed from the reference. Excluding 156 NumPy multi-parent commits reduced returners from 21 to 19. On those 19, original Δ was −0.058616 and filtered Δ was −0.406053. All three other repositories had zero multi-parent commits and reproduced their primary results exactly.
 - **Validation.** W1-only checks reproduced the fits and assignments. A separate verifier rebuilt features, paired tables, margins and exact ratios. It verified all 28 eligible temporal and 30 eligible initialization entries and the corresponding omissions. All 128 offline tests passed. The [public results](../experiments/stage6b4/results.json) withhold the pandas W1 singleton medians and both reconstructible centroids. Complete tables remain private.
-- **Boundary.** The [English report and six-case comparison](../experiments/stage6b4/README.md) separate v1.0 and E1.0. No general method advantage follows from these selected cases. Stop for student review of the limitations, theoretical scope and reporting. No additional study, final paper or presentation was started.
+- **Boundary.** The [English report and six-case comparison](../experiments/stage6b4/README.md) separate v1.0 and E1.0. No general method advantage follows from these selected cases. The limitations, theoretical scope and reporting were pending review. No additional study, final paper or presentation was started.
 
 ## Template for future entries
 
@@ -237,7 +237,7 @@ Verified the [PR #23 merge](https://github.com/HazemDaw/itmo-nir-developer-profi
 - A new Windows clone containing no historical data passed installation, `python -m pip check`, all 159 tests, `python -m scripts.reconstruct check`, `python -m scripts.reconstruct demo` and the standalone Stage 6D verifier. The six synthetic cases include incomplete eligibility. The arithmetic audit verified 47 eligible temporal entries and 90 eligible seed entries across the existing reports. These include repeated populations.
 - The [release audit](public_release_checklist.md) covered the baseline tracked files, branches, reachable blobs, messages and metadata. Current documentation removes obsolete contacts and private planning details. Historical copies remain. The [assessment update](assessment_gap_analysis.md) records the current ITMO disclosure and independent verification questions.
 
-Stop for review. The [live validation proposal](reconstruction_validation_plan.md) requires separate authorization. Resolve independent review, AI disclosure, rights and historical exposure before considering a public release.
+The [live validation proposal](reconstruction_validation_plan.md) requires separate authorization. Independent review, AI disclosure, rights and historical exposure remained open release questions.
 
 ## 2026-12-23 · Stage 6E.1 · Authorization and isolation
 
@@ -299,7 +299,7 @@ The original empirical results, prior failure and technical fixture outcomes wer
 - The [reconstruction](../experiments/stage6e3/README.md) verified all six pinned graphs, twelve windows, the joint retained signature, primary results, sensitivities and S1 comparison. The recovery charged 48 study REST requests and six Git cases. Cumulative usage is two campaigns, 52 study requests and seven Git cases with zero retries. The failed reservation remains intact.
 - A credential-free worker with network operations blocked matched the frozen evidence offline. The canonical raw E1 digest matched. An extra public byte assertion after the reviewed replay failed on the 6B.4 serialization. The observer stopped with exit 1 and did not check the other four regenerated files for byte identity. No retry or altered reference. A separate inventory recheck confirmed all ten new and eight prior private files unchanged.
 - Added the [aggregate record](../experiments/stage6e3/validation.json), an offline consistency check and six regression tests. The reporting checkout passed 180 tests, dependency checks, the fingerprint and arithmetic checks, the demonstration and the recovery record verifier.
-- Technical validation is complete within the documented limits. Seek agreement on [controlled committee replay](reproducibility.md#committee-replay). No external reviewer attestation, publication clearance or new live authorization exists. Stop after Stage 6E.3.
+- Technical validation is complete within the documented limits. The [controlled committee replay](reproducibility.md#committee-replay) was proposed for external verification. No external reviewer attestation, publication clearance or new live authorization exists.
 
 ## 2026-12-23 · Stage 6F · Scientific figures and tables
 
@@ -309,7 +309,7 @@ The student authorized publication materials from tracked aggregates only. Confi
 - Validated the reference fingerprint and paired arithmetic across six cases and twelve windows. The audit covered 47 temporal ARIs, 43 contrasts and 90 initialization ARIs, with 25, 29 and 30 unavailable entries respectively. These counts include repeated samples.
 - Rendered and inspected each vector PDF and the combined review sheet. Separated coincident symbols, cleared grid lines behind values and checked cell contrast. Compiled all seven LaTeX tables in a 10-point article with Tectonic and inspected the five-page proof. An initial bundle retrieval issue cleared on a verified connection. The revised tables compiled from the local cache with no overfull boxes. Fontconfig reported a missing default configuration, with fonts present in the rendered output.
 - Dependency checks passed in both environments. All 192 local tests passed, including 12 publication checks. The aggregate verifiers and existing synthetic demonstration passed. A separate offline regeneration check matched all 56 generated files byte for byte on this workstation. The analytical environment and its pins were unchanged.
-- AI assistance included chart and table programming, visual review, tests and caption drafting. The student retains scientific responsibility. Review full-width placement and accessibility in the eventual template before submission. No paper, slide deck, visibility change or additional empirical work was undertaken. Stop after Stage 6F.
+- AI assistance included chart and table programming, visual review, tests and caption drafting. The student retains scientific responsibility. Figure placement and accessibility remained to be reviewed in the manuscript template. No paper, slide deck, visibility change or additional empirical work was undertaken.
 
 ## 2026-12-25 · Contributor documentation
 
@@ -322,3 +322,7 @@ Reorganized the entry page around the research question, limitations, results an
 ## 2026-12-25 · Research documentation scope
 
 Removed grading targets and submission planning from the overview. Retained the methodological discussion, data-access limits and verification status. No changes to protocols, measured results or code.
+
+### Editorial review of historical records
+
+Recast obsolete session instructions as dated scope and outcome notes in this log and the Stage 6B.3a and 6B.3b reports. Authorization limits and protocol stop conditions remain unchanged.

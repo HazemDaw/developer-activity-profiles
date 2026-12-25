@@ -46,4 +46,4 @@ The recovery profile reads `C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle
 
 The [transport](../replication/transport.py) retains a fixed exception type, a recognized OpenSSL reason symbol and bounded numeric verification code when available. It discards free text, unknown reason strings, certificate contents and headers from TLS errors. Certificate and unknown TLS failures stay terminal. Only the existing specific abrupt EOF classification remains a transient interruption, subject to the existing budget. [TLS tests](../../tests/test_replication_tls.py) and [recovery tests](../../tests/test_replication_recovery.py) run offline.
 
-**Stop here.** The student has authorized diagnostics and preparation only. Study coverage remains zero of eight windows verified. The proposed amendment requires a separate decision.
+**Scope at the end of diagnostics.** Authorization covered diagnostics and preparation only. None of the eight study windows had been verified. The proposed amendment still required a separate decision.
