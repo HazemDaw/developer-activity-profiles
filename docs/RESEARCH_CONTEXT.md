@@ -1,6 +1,6 @@
-# Research context and decision register for Codex
+# Research context and decision register
 
-**Updated 2026-12-23.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
+**Updated 2026-12-25.** This register distinguishes the student's academic confirmations, the [registered plan](research_plan.md), the [student-approved protocol](empirical_study_design.md) and pending supervisor decisions. Use the [dated log](research_log.md) for work actually performed.
 
 ## 1. Formal academic facts (confirmed by the student)
 
@@ -8,7 +8,7 @@
 - Official topic assigned by Sergey: **«Модели профессионального поведения разработчиков ПО: профили, уровни экспертизы, субъективные и объективные характеристики».** Preserve it verbatim. Do **not** silently replace the official title with a narrower GitHub study.
 - The student confirms that the official classification changed from Industrial Project to **Research Project**. This update records that confirmation without assigning an administrative effective date.
 - The student confirmed three required submission artifacts, the **Research Paper Draft**, **Presentation** and **GitHub Repository**.
-- Apply ITMO's Scientific Project and general criteria to those artifacts. The [5A assessment review](assessment_gap_analysis.md) distinguishes the public code requirement, full preprint and defense expectations from proposed improvements.
+- The [evidence review](assessment_gap_analysis.md) records the scope of the comparison and its reproducibility limits.
 - The **Individual Assignment is submitted and approved by Sergey on my.itmo**, as the student confirmed on 20 November 2026. The exact approval timestamp is not recorded.
 - The individual assignment includes seven registered stages totalling **36 days**; days are planned allocations rather than a claim of completed execution.
 - Official artifact-submission deadline: **11 January 2027, 23:59**, per the university announcement. The time zone was not specified in the announcement provided.
@@ -89,24 +89,13 @@ At the Stage 5A freeze no study-window data had been collected, inspected or ana
 
 ### Historical snapshot · 22 November 2026 (superseded)
 
-The completion statements and setup instructions below describe what was known on 22 November.
-
-**Completed:** official topic and classification established, individual assignment entered and approved by Sergey, university requirements reviewed, and an initial *local* Python starter prepared with offline tests.
-
-**Not yet completed/verified:** remote `HazemDaw/itmo-nir-developer-profiles` repository, initial Git commit, selected dataset or live API collection, research literature review, empirical baseline, model/profile experiments, validation, industry reviewer, technical report, and presentation. The starter does **not** constitute a finished experiment or a semester-long commit history. A file in this ZIP must not be misrepresented as a GitHub commit.
-
-**Scientific responsibility.** The student retained scientific decisions and delegated bounded implementation and review tasks to Codex.
-
-**Next steps recorded on 22 November:** create the remote repository; authenticate GitHub CLI on the user's machine if required; perform truthful first commit after tests; contact Sergey to confirm industrial use case and reviewer; choose sample and minimum baseline; start real incremental development.
+On 22 November the individual assignment had been approved and a local Python prototype had been prepared with offline tests. The remote repository, collection and empirical evaluation had not yet been verified. The [research log](research_log.md) records the later work.
 
 ## 6. Roles, tools and safeguards
 
-- **Student:** owns research decisions, supervisor communications, understanding/defense of code and results; authorizes publishing and merges.
-- **ChatGPT research project:** explanations, plan, methodology, papers, experiment design, result interpretation, and report drafting.
-- **Codex:** implementation, real tests, reproducibility, meaningful commits, reviewable PRs. It cannot assume it automatically sees the ChatGPT research project's chat history.
-- **GitHub:** authoritative source of code, authentic commits, branches, PRs and CI checks.
+The researcher owns scientific decisions, supervisor communication and release approval. The [assistance disclosure](public_release_checklist.md#ai-use-and-academic-integrity) documents the tools used and their contributions. GitHub records the code revisions, reviews and CI checks.
 
-**Commit policy:** commit real verified increments only; never fabricate commit history or backdate. Test first and work on a branch for subsequent changes.
+Follow the [contribution guidelines](../AGENTS.md) for testing, data handling and review.
 
 ## 7. Scope of the repository
 

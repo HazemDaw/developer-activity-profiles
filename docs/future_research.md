@@ -2,7 +2,7 @@
 
 **Recommendation for discussion with Sergey.** Extend the time dimension first. Ask whether the observed direction of the volume versus K-Means comparison recurs across several preselected periods in the same projects. This addresses an unresolved feature of the present evidence. Each repository currently supplies only one adjacent pair of windows.
 
-These are prospective research options. No new data access, model change, recruitment, protocol amendment or experiment is authorized by this document. The student subsequently authorized the narrower [Stage 6D component comparison](../experiments/stage6d/README.md) on the existing windows. The [assessment analysis](assessment_gap_analysis.md) discusses its contribution to the 5A criteria. The longitudinal extension remains a proposal.
+These are prospective research options. No new data access, model change, recruitment, protocol amendment or experiment is authorized by this document. The [Stage 6D component comparison](../experiments/stage6d/README.md) used data from the existing windows. The longitudinal extension remains a proposal.
 
 ## Decision basis
 
