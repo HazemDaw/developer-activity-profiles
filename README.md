@@ -123,7 +123,7 @@ The [5A assessment review](docs/assessment_gap_analysis.md) applies ITMO's Scien
 
 The [individual assignment](docs/research_plan.md) covers seven stages. The research paper draft, presentation and GitHub repository are due on 11 January 2027 at 23:59. The [project context](docs/RESEARCH_CONTEXT.md) and [research log](docs/research_log.md) record the study decisions and items awaiting supervisor confirmation.
 
-**AI assistance.** ChatGPT and OpenAI Codex supported study design discussions, literature research, implementation, testing, authorized analysis, interpretation and drafting. See the [disclosure and integrity record](docs/public_release_checklist.md#ai-use-and-academic-integrity) and [dated research log](docs/research_log.md). The student retains responsibility for decisions, verification and defense.
+**AI assistance.** The [disclosure and integrity record](docs/public_release_checklist.md#ai-use-and-academic-integrity) describes how ChatGPT and OpenAI Codex supported the research. The author is responsible for the methods, verification and conclusions.
 
 ## Sources
 
