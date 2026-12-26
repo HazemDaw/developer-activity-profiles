@@ -1,10 +1,18 @@
 # Public repository readiness
 
-**ITMO Master's Research Project · 23 December 2026 · Stage 6E.3**
+**ITMO Master's Research Project · Publication review updated 26 December 2026**
 
 **Decision. Keep the repository private pending release review.** GitHub reported private visibility during the audit. This document distinguishes the [Scientific Project artifact requirement](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.ltt9qk7l7f43) from consent to publish a particular repository history or dataset. No release, history rewrite or license grant has been made.
 
-## Audit scope and findings
+## Publication review after PR #34
+
+At [the reviewed merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/7a3a6aae70d8d434122679a8ba848c1cb1699dec), the current tree contained 176 files. All 85 commits reachable from the 31 visible branches were also reachable from `main`. The review covered 403 distinct file blobs, all pull request heads and commit metadata. No committed credential, personal home path or private research dataset was confirmed. The tracked data directory contained only its placeholder. The two commit addresses were no-reply aliases.
+
+**Visibility blocker.** Earlier revisions retain a third party's email address, two workspace links and personal planning material. The author's approval covers only the author's university address. The workspace links were not opened and their sharing permissions remain unknown. Editing the latest files or removing a branch would leave these commits reachable. Keep the history private pending consent and disclosure review.
+
+The review also covered 29 pull requests, five issues, six discussion comments and all 121 available workflow log archives. No inline review comments, submitted reviews, commit comments, artifacts or caches were listed. The screen found no further recognizable credentials, personal contact addresses, local home paths or contributor records on those surfaces. It cannot certify deleted content, indirect linkage or later changes. See the [release decisions](#release-decisions).
+
+## Earlier audit scope and findings
 
 The baseline was [the merge of PR #23](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/b96ee69e84cfad7d0a6d6160d502ee8cb80d46ed). The audit fetched the project refs and confirmed a non-shallow clone. It covered **92 tracked files, 47 reachable commits, 207 distinct reachable file blobs and 93 historical filenames** at that baseline. It examined commit messages and author/committer contact patterns without publishing addresses. A second review covered the Stage 6E changes.
 
@@ -36,6 +44,8 @@ The results are a bounded screen for recognizable formats. Hidden references, ex
 
 **Recommendation for original software only, subject to approval.** The [MIT License](https://opensource.org/license/mit) would allow inspection, modification and reuse by reviewers and future researchers with a short copyright and permission notice requirement. Its low administrative burden suits this small Python implementation. Verify authorship, ITMO and collaborator rights, the copyright holder and the intended scope before adopting it. The project still has no license file. The recommendation grants no rights.
 
+[ITMO's intellectual property regulation, section 10.4](https://tt.itmo.ru/media/ttc-politics/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%E2%84%96%201594-%D0%BE%D0%B4%20%D0%BE%D1%82%2029.12.2021.PDF#page=110), addresses student agreements, including third-party obligations and confidentiality. It separately discusses term papers, qualifying works and dissertations. Check the agreement governing this Research Project and any employment, funding or contributor terms before assigning rights to its software. Keep the [font notice](../figures/bitstream-vera-notice.txt) with the exported figures.
+
 | Material | Attribution and distribution review |
 | --- | --- |
 | Runtime libraries | The installed metadata for NumPy 2.3.5 and SciPy 1.16.3 includes BSD terms and additional notices. Scikit-learn 1.7.2, joblib 1.5.2 and threadpoolctl 3.6.0 identify BSD three-clause terms. Keep the [pins](../pyproject.toml) and cite the software actually used. Distribute installation instructions. Bundling wheels or compiled libraries would require a separate check of all bundled licenses and notices. |
@@ -64,14 +74,14 @@ Before submission, the author should verify the actual services, model identifie
 | Open rights decision | Document ownership, third-party notices and permission to redistribute relevant material. | Select licensing only with the appropriate rights holder. [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) distinguishes visibility from reuse permissions. Check [platform terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) before any data transfer. |
 | Recommended protection | Independent review of all exposed surfaces and cumulative disclosure risk. | Author and reviewer approve the exact revision and proposed distribution. If historical exposure cannot be accepted, defer publication and consult ITMO about a separately curated release with transparent provenance. Never fabricate a replacement development history. |
 
-## Stage 6E.3 decision list
+## Release decisions
 
-**Current recommendation. Keep the development repository private.** The previous surface counts describe the pre-PR #25 audit. They do not automatically clear later changes. Technical reproduction supports a controlled review. It grants no publication rights. The dedicated short-lived credential can be revoked by its owner after validation. Do not retain it in a reviewer environment.
+**Keep this repository private.** Technical reproduction supports controlled review. Publication requires a separate decision on the exact material to expose.
 
 | Decision type | Outstanding issue | Resolution and evidence |
 | --- | --- | --- |
 | Release blocker | No authorization to change visibility or create a separate public distribution. | The author approves the exact revision and distribution route. If using a curated package, agree with ITMO how the original work history will be inspected. |
-| Release blocker for publishing this repository as it stands | Prior revisions contain a contact, personal planning context and a private link. PR discussions and identities remain attributable. | Obtain affected parties' decisions and check link permissions. If exposure is unsuitable, retain this repository privately and seek approval for a separate, accurately attributed package. Preserve the genuine history. |
+| Release blocker for publishing this repository as it stands | Prior revisions contain third-party contact information, personal planning material and workspace links. PR discussions and identities remain attributable. | Obtain affected parties' decisions and check link permissions. If exposure is unsuitable, retain this repository privately and seek approval for a separate, accurately attributed package. Preserve the genuine history. |
 | Release blocker | Rights and attribution for the proposed distribution remain unresolved. | Identify rights holders, review included materials and record necessary permission and notices. No license has been granted. A particular permissive license is optional. |
 | Release gate for the final candidate | Review the combined disclosure surface of the chosen revision, all accessible history, conversations, new CI logs, attachments, artifacts and caches. | Confirm no raw identifiers, credentials, personal paths, protected logs, archive receipts, private links or reconstructible suppressed values are exposed. Keep diagnostics aggregate-only and retain an independent review record. |
 | Academic submission requirement | AI-use declaration and independent understanding. | Verify actual use and model details. Include an accurate disclosure in the submitted work, check additional course rules and prepare to explain and defend each choice. |

@@ -341,3 +341,9 @@ Clarified who made research decisions and which points awaited supervisor review
 ### Documentation layout
 
 Moved the development guide into `docs/`, documented the checks run by CI and updated relative links. No changes to the research procedures or software.
+
+## 2026-12-26 · Publication review
+
+After [PR #34](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/34), updated the repository description and nine topics and verified private visibility. A clean clone passed all 192 tests, both dependency checks, the offline synthetic examples and aggregate checks. The 56 figure and table exports matched byte for byte. Checked the README against the published results and verified all local documentation links.
+
+Codex assisted with the audit, metadata update and [reviewer guidance](reproducibility.md#reviewer-quick-start). The [release review](public_release_checklist.md#release-decisions) records the historical disclosure and rights decisions still required. No empirical replay, new study access, license grant or visibility change occurred.
