@@ -8,7 +8,7 @@
 
 ## Procedure and controls
 
-The authorization covered one bounded campaign after [PR #24](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/24). The procedure uses [the reviewed merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/f7fe125249a9f4d85e67d8f7af77afdcf2e5b810) unchanged. The [authorization log](../../docs/research_log.md) records the scope. Supervisor acceptance of the evidence remains a separate decision.
+The authorization covered one bounded campaign after [PR #24](https://github.com/HazemDaw/developer-activity-profiles/commit/3bb2610a2136bb8ffbdd9ad52cfc9f331e73bb23). The procedure uses [the reviewed merge](https://github.com/HazemDaw/developer-activity-profiles/commit/3bb2610a2136bb8ffbdd9ad52cfc9f331e73bb23) unchanged. The [authorization log](../../docs/research_log.md) records the scope. Supervisor acceptance of the evidence remains a separate decision.
 
 | Check | Observation |
 | --- | --- |

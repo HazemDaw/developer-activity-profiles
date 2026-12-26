@@ -44,7 +44,7 @@ The archive is local to the collection workspace in ignored `data/stage5b-v1/`. 
 
 - Each of `flask/` and `pytest/` holds `tip.json`, `w1.jsonl`, `w2.jsonl`, their `.manifest.json` files and `.run.json` command records. The latter preserve start and end times, exit codes, verified source revision and source hashes.
 - `replay-01/{flask,pytest}/` holds the first and repeat feature CSV and audit for each window. `SHA256SUMS` covers the 31 original archive files, including `replay-01/summary.json`. Keep this inventory private.
-- The collection workspace lacked Git metadata, so the v2 manifests have a null `collector_revision`. The source files were checked against [merged main 6d8a89f](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/6d8a89f836932fc49ebdddcdb4a26ed764a0c08d) before collection. The separate command records preserve that provenance. The original manifests remain unchanged.
+- The collection workspace lacked Git metadata, so the v2 manifests have a null `collector_revision`. The source files were checked against [merged main 6d8a89f](https://github.com/HazemDaw/developer-activity-profiles/commit/6b53de60805282f1aae1ccfb8a4748465ef048fd) before collection. The separate command records preserve that provenance. The original manifests remain unchanged.
 
 From the project root, check the archived inputs in Python 3.11 or 3.12. This reads no network data. Stop and investigate any missing file or digest mismatch before replay.
 

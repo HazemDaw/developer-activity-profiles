@@ -2,11 +2,13 @@
 
 **ITMO Master's Research Project · Publication review updated 26 December 2026**
 
-**Decision. Keep the repository private pending release review.** GitHub reported private visibility during the audit. This document distinguishes the [Scientific Project artifact requirement](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.ltt9qk7l7f43) from consent to publish a particular repository history or dataset. No release, history rewrite or license grant has been made.
+**Private academic edition.** The author approved preparation of this separate repository. Public visibility and licensing remain undecided. The [revision index](revision_map.md) records the historical edits, preserved evidence and loss of original signatures. The [Scientific Project artifact requirement](https://docs.google.com/document/d/1CRtewQmD6t4W-JMYiAtlBpj25diRKZpi-ufaj-WsRrI/edit?tab=t.0#heading=h.ltt9qk7l7f43) does not authorize disclosure of protected material.
+
+The audits below describe the **original private repository** at their stated revisions. Branch, discussion and CI counts refer to that repository. The [release decisions](#release-decisions) apply to this academic edition.
 
 ## Publication review after PR #34
 
-At [the reviewed merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/7a3a6aae70d8d434122679a8ba848c1cb1699dec), the current tree contained 176 files. All 85 commits reachable from the 31 visible branches were also reachable from `main`. The review covered 403 distinct file blobs, all pull request heads and commit metadata. No committed credential, personal home path or private research dataset was confirmed. The tracked data directory contained only its placeholder. The two commit addresses were no-reply aliases.
+At [the reviewed merge](https://github.com/HazemDaw/developer-activity-profiles/commit/e9872b542df8ae09373c08c3ba3cce3a29bbb1f5), the current tree contained 176 files. All 85 commits reachable from the 31 visible branches were also reachable from `main`. The review covered 403 distinct file blobs, all pull request heads and commit metadata. No committed credential, personal home path or private research dataset was confirmed. The tracked data directory contained only its placeholder. The two commit addresses were no-reply aliases.
 
 **Publication review.** Earlier revisions retain third-party contact details and other material outside the study. Editing current files or deleting a branch leaves those revisions accessible. Keep the repository private until the historical material has been reviewed for publication.
 
@@ -14,7 +16,7 @@ The review also covered 29 pull requests, five issues, six discussion comments a
 
 ## Earlier audit scope and findings
 
-The baseline was [the merge of PR #23](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/b96ee69e84cfad7d0a6d6160d502ee8cb80d46ed). The audit fetched the project refs and confirmed a non-shallow clone. It covered **92 tracked files, 47 reachable commits, 207 distinct reachable file blobs and 93 historical filenames** at that baseline. It examined commit messages and author/committer contact patterns without publishing addresses. A second review covered the Stage 6E changes.
+The baseline was [the merge of PR #23](https://github.com/HazemDaw/developer-activity-profiles/commit/5974e6838c80df86680c36075ed0f0f5ce2ffda2). The audit fetched the project refs and confirmed a non-shallow clone. It covered **92 tracked files, 47 reachable commits, 207 distinct reachable file blobs and 93 historical filenames** at that baseline. It examined commit messages and author/committer contact patterns without publishing addresses. A second review covered the Stage 6E changes.
 
 The local inspection enumerated `git ls-files`, `git rev-list --objects --all`, `git cat-file --batch` and Git history paths and metadata. It checked credential formats, private key headers, token assignments, URL credentials, opaque strings, personal paths, archive extensions, study row fields, contact details, private links and obsolete instructions. Findings were classified by file, without saving matched secrets. These are pattern and content checks, with no assurance about arbitrary encoded data or unreferenced objects.
 
@@ -29,7 +31,7 @@ The local inspection enumerated `git ls-files`, `git rev-list --objects --all`, 
 
 ## Stage 6E.1 release assessment
 
-On 23 December the project was still private. The baseline for this update is the [PR #24 merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/f7fe125249a9f4d85e67d8f7af77afdcf2e5b810). Counts below describe the snapshot before this review branch was pushed.
+On 23 December the project was still private. The baseline for this update is the [PR #24 merge](https://github.com/HazemDaw/developer-activity-profiles/commit/3bb2610a2136bb8ffbdd9ad52cfc9f331e73bb23). Counts below describe the snapshot before this review branch was pushed.
 
 | Surface | Inspection | Release implication |
 | --- | --- | --- |
@@ -52,7 +54,7 @@ The results are a bounded screen for recognizable formats. Hidden references, ex
 | Research material | Decide separately on the paper, figures, documentation and aggregates. Retain citations and six upstream repository attributions. Check permissions for any copied text, illustrations, templates or marks. Neither an upstream code license nor the proposed software license resolves platform data rights, account privacy or university materials. |
 | Private evidence | Withhold API records, logs containing private diagnostics, reconstructed packets, private checksums and derived rows. Run a joint disclosure review across all aggregate tables before any public release. |
 
-**Recommended publication route.** Keep this development repository private while those decisions are open. Prefer an institution-approved, separately curated public package of source, tests, synthetic examples, reviewed aggregate evidence and reproduction instructions if historical disclosure remains unsuitable. Identify the authentic source revision, preserve the original history privately and offer controlled inspection. Ask the committee whether this arrangement demonstrates semester-long work. Do not present an exported snapshot as a development history or create a release without explicit approval.
+**Publication route.** Preserve the authoritative development repository privately. Provide controlled inspection of the original evidence if ITMO requests it. Confirm whether the mapped chronology and the supervised reproduction procedure satisfy the assessment requirements.
 
 The [Stage 6E.1 incident](../experiments/stage6e1/README.md) remains part of the evidence. The [Stage 6E.3 reconstruction](../experiments/stage6e3/README.md) created a second protected record suitable for controlled replay. Withhold both attempts, access probes, operator logs, checksums of private files, credentials and any local paths. Retain the failed public byte check in disclosure of the results. Only the reviewed aggregate account of the campaign belongs in Git.
 
@@ -80,8 +82,8 @@ Before submission, the author should verify the actual services, model identifie
 
 | Decision type | Outstanding issue | Resolution and evidence |
 | --- | --- | --- |
-| Release blocker | No authorization to change visibility or create a separate public distribution. | The author approves the exact revision and distribution route. If using a curated package, agree with ITMO how the original work history will be inspected. |
-| Release blocker for publishing this repository as it stands | Prior revisions still require a privacy review before publication. PR discussions and identities remain attributable. | Obtain affected parties' decisions and check link permissions. If exposure is unsuitable, retain this repository privately and seek approval for a separate, accurately attributed package. Preserve the genuine history. |
+| Release blocker | Only preparation of a private copy has been authorized. | Obtain approval for the exact revision and distribution route before changing visibility. |
+| Historical review | The targeted historical material was removed from this edition. Original authorship and merge messages remain attributable. | Review remaining attribution, link destinations and the [mapping](revision_map.md) before release. Private conversations and CI archives remain with the development record. |
 | Release blocker | Rights and attribution for the proposed distribution remain unresolved. | Identify rights holders, review included materials and record necessary permission and notices. No license has been granted. A particular permissive license is optional. |
 | Release gate for the final candidate | Review the combined disclosure surface of the chosen revision, all accessible history, conversations, new CI logs, attachments, artifacts and caches. | Confirm no raw identifiers, credentials, personal paths, protected logs, archive receipts, private links or reconstructible suppressed values are exposed. Keep diagnostics aggregate-only and retain an independent review record. |
 | Academic submission requirement | AI-use declaration and independent understanding. | Verify actual use and model details. Include an accurate disclosure in the submitted work, check additional course rules and prepare to explain and defend each choice. |
@@ -92,7 +94,7 @@ Before submission, the author should verify the actual services, model identifie
 
 For the [Stage 6F exports](figures_and_tables.md), keep the [Bitstream Vera notice](../figures/bitstream-vera-notice.txt) with the PDF figures. Review the small cells in all panels together with the existing tables. Keep individual records and suppressed group measurements private. The visualization dependencies are installed separately. No software license or visibility change follows from this work.
 
-1. Confirm AI-use rules, attribution, rights, privacy and the acceptable verification route. Preserve the existing repository as the authoritative development record.
+1. Confirm AI-use rules, attribution, rights, privacy and the acceptable verification route. Retain the original private repository as the authoritative development record.
 2. Arrange an independent reviewer in a controlled environment with protected read-only inputs. Use only separately authorized validation. Record the reviewer, commands, revisions, checks and discrepancies without account rows.
 3. Recheck all branches, tags, exposed GitHub surfaces and access to linked resources. Confirm the final diff contains only approved code, documentation, synthetic fixtures and reviewed aggregate results. Do not bundle the virtual environment or private evidence.
 4. Only after explicit authorization, make the approved artifact publicly accessible. Check unauthenticated access, a clean installation, tests and numerical verification from a separate environment. Record any remaining dependencies honestly.

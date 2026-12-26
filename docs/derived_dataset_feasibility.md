@@ -20,7 +20,7 @@ The primary rows include all eligible accounts and singletons. After merge exclu
 
 ## What was validated
 
-The [execution revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/469f4d6607dc93286c062a7389891733932a8cf7) includes the validator. A custodian with the original protected evidence can use `python -m scripts.verify_derived --private-validation` in the pinned environment when authorized. A reviewer without that evidence should use the [clone-only checks](reproducibility.md#reviewer-quick-start).
+The [execution revision](https://github.com/HazemDaw/developer-activity-profiles/commit/2c62e9c9e2008f818c6ffb584b038fe02324358a) includes the validator. A custodian with the original protected evidence can use `python -m scripts.verify_derived --private-validation` in the pinned environment when authorized. A reviewer without that evidence should use the [clone-only checks](reproducibility.md#reviewer-quick-start).
 
 1. Validate source fingerprints, original private inventories, recovery linkage, coverage and the historical results. Reconstruct the unmodified reference rules and compare against Stage 5C, 6A, 6B.4 and 6D.
 2. Build the candidate in memory. Recreate measures from those fields alone, fit each rule on the complete W1 population, then assign W2. The model path receives neither original commit rows nor GitHub identifiers. Only the validation harness has access to both representations.

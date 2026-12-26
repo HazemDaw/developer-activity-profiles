@@ -32,8 +32,8 @@ In NumPy, restricting the original assignments to the 19 accounts that also qual
 Use **Git** and **Python 3.11**. The verification commands read Git metadata, so a source ZIP alone is insufficient. If you already have a clone, start in its root. Otherwise, with repository access, run:
 
 ```bash
-git clone https://github.com/HazemDaw/itmo-nir-developer-profiles.git
-cd itmo-nir-developer-profiles
+git clone https://github.com/HazemDaw/developer-activity-profiles.git
+cd developer-activity-profiles
 ```
 
 Choose one setup below. Installation requires access to a package source.
@@ -65,6 +65,8 @@ A successful demo reports `Six invented histories verified offline.` The empiric
 To inspect the two grouping rules on a small example, open the [synthetic stability report](experiments/stage4b_synthetic_report.json). Of 12 accounts in the first period and 11 in the second, 10 appear in both. All 12 first-period accounts determine the grouping rules. Only the 10 returning accounts enter the temporal comparison.
 
 ## Reproducibility
+
+This is the academic edition of an ITMO Research Project. The [revision index](docs/revision_map.md) connects the original research record to this privacy-reviewed history, including the archived references in frozen protocols. For routine verification, use the current `main` branch.
 
 After installation, these checks also run offline.
 

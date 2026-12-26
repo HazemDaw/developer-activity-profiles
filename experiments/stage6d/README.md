@@ -8,7 +8,7 @@
 
 ## Why add an intermediate rule?
 
-The [original comparison](../../docs/scientific_discussion.md) changed the representation and the grouping rule together. Its empirical outcomes, including the sensitivity of NumPy and the failed comparisons, were known when this supplement was authorized. [S1.0 was committed](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/1595315d0fc76d659d5f56c945d1522588878f2c) before the new empirical fits. The use of the same observations and the choice of question after the original findings limit the strength of the evidence. All results below are supplementary. The original conclusions and E1.0 tally stand.
+The [original comparison](../../docs/scientific_discussion.md) changed the representation and the grouping rule together. Its empirical outcomes, including the sensitivity of NumPy and the failed comparisons, were known when this supplement was authorized. [S1.0 was committed](https://github.com/HazemDaw/developer-activity-profiles/commit/3bd09a02630f50dd9d704e1698547901979a86ed) before the new empirical fits. The use of the same observations and the choice of question after the original findings limit the strength of the evidence. All results below are supplementary. The original conclusions and E1.0 tally stand.
 
 Each repository supplied two adjacent 56-day windows, [2026-06-01, 2026-07-27) and [2026-07-27, 2026-09-21) UTC. Every eligible linked author account contributed to its window, including those with one retained commit. We used the original pinned histories, UTC committer dates and exclusion rules. We fitted each method independently to all eligible W1 accounts within the case, applied its frozen W1 parameters to W2, then evaluated the same returning accounts for all three methods.
 

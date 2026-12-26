@@ -1,6 +1,6 @@
 # Stage 6B.2 · E1.0 replication infrastructure
 
-The replication followed approved protocol [E1.0 at 95b0fe3](https://github.com/HazemDaw/itmo-nir-developer-profiles/blob/95b0fe3c269d107026da29501b7c6141444381df/docs/extended_empirical_study_design.md). [Approval record](../../docs/research_log.md) · [Study contract](../../docs/extended_empirical_study_design.md) · [Original study](../README.md)
+The replication followed approved protocol [E1.0 at 95b0fe3](https://github.com/HazemDaw/developer-activity-profiles/blob/899a3b24c88a40b5b73e4ef066db530514e48b19/docs/extended_empirical_study_design.md). [Approval record](../../docs/research_log.md) · [Study contract](../../docs/extended_empirical_study_design.md) · [Original study](../README.md)
 
 **Historical Stage 6B.2 instructions.** Only offline synthetic validation was authorized at this milestone. No new repository tips, histories or observations are needed. Real acquisition and empirical analysis require separate authorization from the author. None of the synthetic counts or scores is scientific evidence about the four projects.
 

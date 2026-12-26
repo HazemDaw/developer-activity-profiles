@@ -4,7 +4,7 @@
 
 ## Inputs and software
 
-The experiment used [authorization revision 2b4f059](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/2b4f059092aa1e74078cbf7c6038bb20523ecab3) on 21 December 2026 after [PR #18](https://github.com/HazemDaw/itmo-nir-developer-profiles/pull/18). Use the reporting revision for the additional verification scripts. All fingerprinted acquisition and analysis files are identical to the [acquisition revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/7e1c7dc5566a0b5402127bc60b292b4903baf69d). The reporting code lives under `scripts/` so the frozen source inventory stays intact.
+The experiment used [authorization revision 2b4f059](https://github.com/HazemDaw/developer-activity-profiles/commit/4f5190ebad2a070851007d9b69e519ed02451c3b) on 21 December 2026 after [PR #18](https://github.com/HazemDaw/developer-activity-profiles/commit/b85756caaadee200ca156d7a007b9377931b50ae). Use the reporting revision for the additional verification scripts. All fingerprinted acquisition and analysis files are identical to the [acquisition revision](https://github.com/HazemDaw/developer-activity-profiles/commit/aa1bd0adfa2ea4881feb063f75e4cc017a14dafa). The reporting code lives under `scripts/` so the frozen source inventory stays intact.
 
 Use the existing pinned environment at the project root. The observed environment was Python 3.11.5 on Windows, NumPy 2.3.5, SciPy 1.16.3, scikit-learn 1.7.2, joblib 1.5.2 and threadpoolctl 3.6.0. See [dependency pins](../../pyproject.toml). The reviewed [replay](../replication/replay.py) is offline. No GitHub token, remote Git access or live API request is needed.
 

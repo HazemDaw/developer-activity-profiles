@@ -118,7 +118,7 @@ Flask's original audit had no exclusions, so its original retained SHA sets dire
 
 ## Implementation limits and reproducibility
 
-- The private [Stage 5B archive](../README.md#private-archive-and-offline-replay) is required for account-level replay. A clone alone supplies the published aggregates and synthetic tests. The original workspace lacked Git metadata. Four private run records and all six source digests per run were checked against [the collection revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/6d8a89f836932fc49ebdddcdb4a26ed764a0c08d). The 31-file archive inventory matched. The verifier checks the original Python source bytes, so use LF line endings.
+- The private [Stage 5B archive](../README.md#private-archive-and-offline-replay) is required for account-level replay. A clone alone supplies the published aggregates and synthetic tests. The original workspace lacked Git metadata. Four private run records and all six source digests per run were checked against [the collection revision](https://github.com/HazemDaw/developer-activity-profiles/commit/6b53de60805282f1aae1ccfb8a4748465ef048fd). The 31-file archive inventory matched. The verifier checks the original Python source bytes, so use LF line endings.
 - The pytest pre-exclusion comparison uses a pinned API replay because the original audit stored exclusion counts only. Later GitHub attribution can change. Coverage is confined to the pinned histories.
 - Repeating the same seed checks determinism in this environment. It provides no evidence about initialization or merge sensitivity. Those analyses remain deferred. The independent assignment check uses the rounded published centers and flags ambiguous distances. No assignment was ambiguous here.
 

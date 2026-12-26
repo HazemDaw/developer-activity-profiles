@@ -8,7 +8,7 @@ Restricted Git failed at the HTTPS fetch with **Schannel `AcquireCredentialsHand
 
 ## Comparison design
 
-Starting from [the merge of PR #25](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/50a1b0ecf62e48ddb75902e2456f9204eb51277d), the operator used only the [existing Spoon-Knife fixture](../../docs/data_sampling_protocol.md#record-the-default-branch-tip), `octocat/Spoon-Knife` at `d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9`. No tip refresh, study repository contact, empirical replay or model fitting occurred. The independent graph digest is a technical test value. It has no bearing on the empirical estimates.
+Starting from [the merge of PR #25](https://github.com/HazemDaw/developer-activity-profiles/commit/2de1ee060ec9fe6c4fbcdb073894d74fa60428f7), the operator used only the [existing Spoon-Knife fixture](../../docs/data_sampling_protocol.md#record-the-default-branch-tip), `octocat/Spoon-Knife` at `d0dd1f61b33d64e29d8bc1372a94ef6a2fee76a9`. No tip refresh, study repository contact, empirical replay or model fitting occurred. The independent graph digest is a technical test value. It has no bearing on the empirical estimates.
 
 The ordinary and restricted processes used Windows, Python 3.11.5 and Git 2.51.0.windows.1. A separate diagnostic checkout used the same isolated runtime, restricted Windows token policy, noninteractive desktop, private home and protected scratch directory as Stage 6E.1. In each restricted run, access to the original project README and all three historical archive directories was denied. The eight saved Stage 6E.1 evidence files passed their private checksum checks before and after the diagnostics.
 
@@ -43,7 +43,7 @@ Microsoft documents the [Schannel credential function](https://learn.microsoft.c
 
 ### Three independent executions of the corrected implementation
 
-The [implementation revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/a808e589d9c79c41c42d0e4b945280b37e98c950) contains the [transport](../../scripts/reconstruction_git.py) and [offline tests](../../tests/test_reconstruction_git.py). The tested transport file matched the committed LF source, SHA-256 `71ce8a0a798d7d9aacbe58f9f14a33c868d19b2b2bd8b4e4f0c5c1c09cc96dcc`. The parent process checked the copied files before execution. Each run used a new restricted process and a fresh temporary bare repository.
+The [implementation revision](https://github.com/HazemDaw/developer-activity-profiles/commit/e77f653d2cc42a05be3ccefb2fdc3e65903124cd) contains the [transport](../../scripts/reconstruction_git.py) and [offline tests](../../tests/test_reconstruction_git.py). The tested transport file matched the committed LF source, SHA-256 `71ce8a0a798d7d9aacbe58f9f14a33c868d19b2b2bd8b4e4f0c5c1c09cc96dcc`. The parent process checked the copied files before execution. Each run used a new restricted process and a fresh temporary bare repository.
 
 | Run | Completion UTC | Exit | Reachable | Shallow | Graph and cleanup |
 | --- | --- | ---: | ---: | --- | --- |

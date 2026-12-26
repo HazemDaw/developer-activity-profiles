@@ -4,6 +4,12 @@
 
 **The project team reproduced the published numerical results without the historical private archives.** [Stage 6E.1](../experiments/stage6e1/README.md) stopped during the first pinned Git check. After the [transport correction](../experiments/stage6e2/README.md), [Stage 6E.3](../experiments/stage6e3/README.md) matched all twelve windows and the offline replay. An extra check of regenerated public 6B.4 JSON bytes failed after the reviewed replay returned. The [validation record](../experiments/stage6e3/validation.json) identifies what was verified. External operator confirmation remains open.
 
+## Choosing a revision
+
+Use [the academic repository](https://github.com/HazemDaw/developer-activity-profiles) for all commands below. The [revision index](revision_map.md) maps original research IDs to this repository. Historical evidence retains its original IDs, including the values checked by the acquisition verifiers. Leave those constants, the package name and the six external study pins as recorded. Use the publication ID for Git commands and record both IDs when documenting a replay.
+
+The two checkouts below have identical tracked trees to the corresponding execution revisions. The historical instructions in those checkouts can still refer to the private development repository. Keep this guide open at `main`. If a review requires an original signature or a matching original Git object, arrange controlled access to the private record.
+
 ## Reviewer quick start
 
 Use a Git clone of the review revision with Git and Python 3.11. Start in the repository root. Create a fresh environment with `python -m venv .venv`. Activate it with `.\.venv\Scripts\Activate.ps1` in Windows PowerShell or `source .venv/bin/activate` in Linux shells. Alternatively invoke the environment's Python directly. Installation requires access to the packages or a trusted wheel cache. The remaining commands need neither a network nor a GitHub token.
@@ -22,7 +28,7 @@ The [environment](../pyproject.toml) fixes NumPy 2.3.5, SciPy 1.16.3, scikit-lea
 | Command | Expected result at this revision | Scope |
 | --- | --- | --- |
 | `pip check` via Python | No broken requirements | Package compatibility. Exact analytical pins are also checked by the reconstruction command. |
-| Unit tests | 192 at the [reviewed revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/7a3a6aae70d8d434122679a8ba848c1cb1699dec) | The 180 tests reported at Stage 6E.3 precede the 12 publication checks. The suite uses synthetic inputs and tracked aggregates. |
+| Unit tests | 192 at the [reviewed revision](https://github.com/HazemDaw/developer-activity-profiles/commit/e9872b542df8ae09373c08c3ba3cce3a29bbb1f5) | The 180 tests reported at Stage 6E.3 precede the 12 publication checks. The suite uses synthetic inputs and tracked aggregates. |
 | `scripts.reconstruct check` | Six pins and reference hashes, 40 eligible original initialization scores, 50 supplementary initialization scores, 17 A, 17 B and 13 C temporal entries, 13 fully comparable triples | Includes repeated real populations and deliberate omissions. The command checks exact arithmetic on existing published tables. |
 | `scripts.reconstruct demo` | Six invented histories, four fully eligible reference comparisons | Exercises metadata and pagination, pre-exclusion coverage against a parent graph, eligibility, three fits and sensitivities. These counts describe the fixture alone. |
 | `scripts.verify_stage6e3` | Published ledger, populations and score counts reconcile | Checks the aggregate record against prior evidence. It cannot certify private execution. |
@@ -59,10 +65,10 @@ The numerical match establishes consistency with the measurements visible to the
 
 **Recommended sequence.** First use the quick start at the reporting revision. For empirical verification, arrange a separate authorized, supervised session in which the reviewer operates the following procedure. No GitHub API credential or new retrieval is required.
 
-1. Have the custodian prepare a private, clean Git clone at the actual execution revision and an isolated Python 3.11 environment with the pinned packages. Use the same qualified Windows configuration for the closest match. Before exposing any data, check the following from the clone root.
+1. Have the custodian prepare a private, clean Git clone at the publication counterpart of the Stage 6E.3 execution revision and an isolated Python 3.11 environment with the pinned packages. Use the same qualified Windows configuration for the closest match. Before exposing any data, check the following from the clone root.
 
 ```text
-git switch --detach 5b1b9b5daa4b7d9e1ce3977ed22dfef0964d4293
+git switch --detach 0385bccc1e1b29c097d9f8a7dee7124460a8f8c1
 git status --porcelain
 git ls-files data
 git check-ignore data/reconstruction-v1/inputs/a.json
@@ -79,12 +85,12 @@ The custodian must authorize any protected session separately. Authorization for
 
 ## Reproduce the Stage 6E.1 software checks
 
-Use a separate machine, VM or restricted user with no access to the three roots below or their backups. The project team used a restricted Windows process, a separate Python runtime, a dedicated scratch directory and a clean clone. A virtual environment isolates packages but cannot restrict file access. Check the boundary with harmless access probes before supplying credentials. The following commands select the precise revision used for validation. A private project requires approved read access.
+Use a separate machine, VM or restricted user with no access to the three roots below or their backups. The project team used a restricted Windows process, a separate Python runtime, a dedicated scratch directory and a clean clone. A virtual environment isolates packages but cannot restrict file access. Check the boundary with harmless access probes before supplying credentials. The following commands select the publication counterpart of the Stage 6E.1 execution revision. A private project requires approved read access.
 
 ```text
-git clone --no-local https://github.com/HazemDaw/itmo-nir-developer-profiles.git itmo-review
+git clone --no-local https://github.com/HazemDaw/developer-activity-profiles.git itmo-review
 cd itmo-review
-git switch --detach f7fe125249a9f4d85e67d8f7af77afdcf2e5b810
+git switch --detach 3bb2610a2136bb8ffbdd9ad52cfc9f331e73bb23
 git status --porcelain
 git ls-files data
 git check-ignore data/reconstruction-v1/inputs/a.json

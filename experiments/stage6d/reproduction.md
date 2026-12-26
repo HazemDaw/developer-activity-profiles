@@ -14,7 +14,7 @@ The verifier reconstructs anonymous cell memberships from each available conting
 
 ## Full offline procedure for an authorized custodian
 
-The [design commit](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/1595315d0fc76d659d5f56c945d1522588878f2c) precedes the [execution revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/be204f7a088f5df504250662f22f469a45aa024d). The reporting revision adds the aggregate verifier, tests and documentation. Use the reporting revision for the complete instructions. The analysis files and dependency pins are identical to the execution revision.
+The [design commit](https://github.com/HazemDaw/developer-activity-profiles/commit/3bd09a02630f50dd9d704e1698547901979a86ed) precedes the [execution revision](https://github.com/HazemDaw/developer-activity-profiles/commit/7b92f875315c665fb41f30e1b0ed7d8e09625529). The reporting revision adds the aggregate verifier, tests and documentation. Use the reporting revision for the complete instructions. The analysis files and dependency pins are identical to the execution revision.
 
 Use the existing pinned environment at the project root. Both recorded processes used Windows, Python 3.11.5, NumPy 2.3.5, SciPy 1.16.3, scikit-learn 1.7.2, joblib 1.5.2 and threadpoolctl 3.6.0. No live API, GitHub token or remote checkout of study repositories is needed. The Git metadata of this project is required by the existing provenance routine.
 
@@ -56,7 +56,7 @@ python -m scripts.verify_stage6d
 | --- | --- |
 | First process | 10:38:40–10:38:44 UTC, `s1-a.json`, exit 0 |
 | Second process | 10:38:48–10:38:52 UTC, `s1-b.json`, exit 0 |
-| Revision and evidence | Clean `be204f7` for both. All three archive checks passed before and after each process. Original source checks, case audits, scores and prior results matched. |
+| Revision and evidence | Clean [`be204f7`](https://github.com/HazemDaw/developer-activity-profiles/commit/7b92f875315c665fb41f30e1b0ed7d8e09625529) for both. All three archive checks passed before and after each process. Original source checks, case audits, scores and prior results matched. |
 | Deterministic output | 85,926 bytes in each aggregate, identical to each other and to the UTF-8 LF publication. SHA-256 `2e80b8fd39c7e2fa7d4aeea335f9e18df62d1ebc9688635997939ea894b767b1` |
 | Temporal arithmetic | 47 eligible scores among 72 method entries across the four populations per case. A and B each contributed 17, C contributed 13. |
 | Contrasts | 17 B − A, 13 C − B and 13 C − A. All 13 complete triples reconciled exactly as fractions. Maximum absolute floating-point residual 5.55 × 10⁻¹⁷, below 10⁻¹². |

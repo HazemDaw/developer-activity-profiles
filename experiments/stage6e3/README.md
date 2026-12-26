@@ -8,7 +8,7 @@ The isolated worker reconstructed all twelve observation windows without the ori
 
 ## Authority and preflight
 
-The recovery authorization covered [revision a74c5b7](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/a74c5b7c3809d90cb59d0effb872acf5a885f21c) and one additional campaign. The execution checkout was [PR #26's merge](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/5b1b9b5daa4b7d9e1ce3977ed22dfef0964d4293), with the same Git tree and unchanged [transport](../../scripts/reconstruction_git.py) and [driver](../../scripts/reconstruct.py). [Approval commit beb3762](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/beb3762b24566c405f892c801f0adf9814781e7a) preceded study access. The team knew the original outcomes and [previous failure](../stage6e1/README.md). This validation adds no independent scientific sample.
+The recovery authorization covered [revision a74c5b7](https://github.com/HazemDaw/developer-activity-profiles/commit/e353357d3be6c14f2b64c5579da275956a4509fd) and one additional campaign. The execution checkout was [PR #26's merge](https://github.com/HazemDaw/developer-activity-profiles/commit/0385bccc1e1b29c097d9f8a7dee7124460a8f8c1), with the same Git tree and unchanged [transport](../../scripts/reconstruction_git.py) and [driver](../../scripts/reconstruct.py). [Approval commit beb3762](https://github.com/HazemDaw/developer-activity-profiles/commit/2be972431735318cd275ab2fc7965c06a7119bea) preceded study access. The team knew the original outcomes and [previous failure](../stage6e1/README.md). This validation adds no independent scientific sample.
 
 | Prerequisite | Evidence before reservation |
 | --- | --- |
