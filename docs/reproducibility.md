@@ -1,6 +1,6 @@
 # Reproducibility and independent review
 
-**ITMO Master's Research Project · Stage 6E.3 · 23 December 2026**
+**ITMO Master's Research Project · Reviewer checks updated 26 December 2026**
 
 **The project team reproduced the published numerical results without the historical private archives.** [Stage 6E.1](../experiments/stage6e1/README.md) stopped during the first pinned Git check. After the [transport correction](../experiments/stage6e2/README.md), [Stage 6E.3](../experiments/stage6e3/README.md) matched all twelve windows and the offline replay. An extra check of regenerated public 6B.4 JSON bytes failed after the reviewed replay returned. The [validation record](../experiments/stage6e3/validation.json) identifies what was verified. External operator confirmation remains open.
 
@@ -22,14 +22,14 @@ The [environment](../pyproject.toml) fixes NumPy 2.3.5, SciPy 1.16.3, scikit-lea
 | Command | Expected result at this revision | Scope |
 | --- | --- | --- |
 | `pip check` via Python | No broken requirements | Package compatibility. Exact analytical pins are also checked by the reconstruction command. |
-| Unit tests | 180 at Stage 6E.3 | Offline tests include synthetic transport, privacy, integrity and terminal failure scenarios. |
+| Unit tests | 192 at the [reviewed revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/7a3a6aae70d8d434122679a8ba848c1cb1699dec) | The 180 tests reported at Stage 6E.3 precede the 12 publication checks. The suite uses synthetic inputs and tracked aggregates. |
 | `scripts.reconstruct check` | Six pins and reference hashes, 40 eligible original initialization scores, 50 supplementary initialization scores, 17 A, 17 B and 13 C temporal entries, 13 fully comparable triples | Includes repeated real populations and deliberate omissions. The command checks exact arithmetic on existing published tables. |
 | `scripts.reconstruct demo` | Six invented histories, four fully eligible reference comparisons | Exercises metadata and pagination, pre-exclusion coverage against a parent graph, eligibility, three fits and sensitivities. These counts describe the fixture alone. |
 | `scripts.verify_stage6e3` | Published ledger, populations and score counts reconcile | Checks the aggregate record against prior evidence. It cannot certify private execution. |
 
 The [standalone arithmetic verifier](../scripts/verify_stage6d.py) also runs as `python -m scripts.verify_stage6d` using only the standard library. The [Stage 4A](../README.md#replay-the-synthetic-stage-4a-volume-comparison) and [Stage 4B](../README.md#replay-synthetic-stage-4b-stability) exercises provide smaller file-based examples. Use fresh ignored paths for those generators. The quick start above writes no study data.
 
-**Local independence check.** A temporary Windows clone of [the implementation revision](https://github.com/HazemDaw/itmo-nir-developer-profiles/commit/469f4d6607dc93286c062a7389891733932a8cf7) initially contained only `data/.gitkeep` under `data/`. A new Python 3.11 environment installed the pinned packages, with one successful installer retry after a transient TLS interruption. The then-available tests, check, demo and standalone S1 verifier passed. The Stage 6E.3 record verifier was added later. This checks independence from the original directories. The project team performed the check. External reviewer acceptance remains outstanding.
+**Clean-clone check.** On 26 December 2026 the project team verified the commands above in a fresh Windows clone with Python 3.11.5. The clone initially contained only `data/.gitkeep` under `data/`. Both optional synthetic examples matched their tracked reports. With the [separate graphics environment](figures_and_tables.md#offline-regeneration), `python -m scripts.generate_figures --check` reproduced all 56 figure and table exports byte for byte. These exports start from published aggregates. The historical 6B.4 serialization difference and the need for independent empirical review remain as documented above.
 
 ## Optional public Git fixture
 

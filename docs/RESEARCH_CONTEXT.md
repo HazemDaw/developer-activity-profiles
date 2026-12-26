@@ -99,7 +99,7 @@ The [development guide](development.md) covers testing, data handling and review
 
 ## 7. Scope of the repository
 
-Keep unrelated research collaborations and personal planning records outside this project. The registered assignment, original studies and separately documented supplement define the scope.
+The registered assignment, original studies and separately documented supplement define the scope.
 
 ## 8. Assessment sources and project notes
 
