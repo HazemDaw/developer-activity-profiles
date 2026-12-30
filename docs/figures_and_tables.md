@@ -86,16 +86,8 @@ python -m scripts.generate_figures
 
 Run `python -m scripts.generate_figures --check` for a read-only comparison against all 56 tracked exports. The [generator](../scripts/generate_figures.py) validates the sources before writing. It creates editable SVG text and vector primitives, uses the same elements for the PDF and renders the PDF to a 2,880-pixel-wide PNG at 320 dots per inch. The PDF embeds subsets of Bitstream Vera supplied by ReportLab. Retain the [font notice](../figures/bitstream-vera-notice.txt) with the exports. The SVG requests DejaVu Sans or a compatible fallback. Prefer the PDF for fixed typography. Rendering libraries and system differences can affect binary equality across platforms. Investigate differences before replacing files.
 
-## Verification and placement
+## Verification
 
 Run `python -m unittest discover -s tests -p test_publication.py -v` without rendering dependencies. These tests read the tracked SVG, PNG, PDF and table files. They check source classifications, windows, ARI arithmetic and omissions, count and rate labels, mark positions, seed symbols, transitions, heatmap contrast and correspondence with the tables. The ordinary [project test procedure](../README.md#reproducibility) includes these tests. The full rendering comparison uses the separate graphics environment.
 
 Across four evaluations per repository, the source audit verifies 47 eligible temporal estimates, 25 omissions, 43 paired differences and 29 omitted differences. The initialization check covers 90 eligible and 30 unavailable comparisons. These counts include repeated populations. They provide no additional independent cases. Generation reproduces the published aggregates only. The [empirical reconstruction record](../experiments/stage6e3/README.md) addresses a different verification question.
-
-| Destination | Recommendation |
-| --- | --- |
-| Main paper | Figures 1, 4 and 7 establish the design, primary contrast and population sensitivity. Keep Tables 1 and 4 near the results and cross-reference Figure 6 for paired margins. |
-| Appendix | Figures 2, 3, 5, 6, 6b, 6c and 8, plus Tables 2, 3, 5 and 6. Move Figure 5 into a clearly marked supplementary section if the component question receives substantial discussion. |
-| Presentation | Use Figures 1, 3, 4 and 7. Keep Figure 5 and the transition panels for questions. Table 7 can guide the oral summary. Avoid projecting the entire preview sheet. |
-
-Use full text width for figures, especially matrices. Verify fonts, labels, numbering and the height of Table 6 again in the selected submission template. No final manuscript or presentation is included.

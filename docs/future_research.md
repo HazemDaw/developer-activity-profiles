@@ -1,8 +1,8 @@
 # Future research directions
 
-**Recommendation for discussion with Sergey.** Extend the time dimension first. Ask whether the observed direction of the volume versus K-Means comparison recurs across several preselected periods in the same projects. This addresses an unresolved feature of the present evidence. Each repository currently supplies only one adjacent pair of windows.
+**Primary recommendation.** Extend the time dimension first. Ask whether the observed direction of the volume versus K-Means comparison recurs across several preselected periods in the same projects. This addresses an unresolved feature of the present evidence. Each repository currently supplies only one adjacent pair of windows.
 
-These are prospective research options. No new data access, model change, recruitment, protocol amendment or experiment is authorized by this document. The [Stage 6D component comparison](../experiments/stage6d/README.md) used data from the existing windows. The longitudinal extension remains a proposal.
+The [supplementary component comparison](../experiments/stage6d/README.md) used the existing windows. The longitudinal design below is a proposal.
 
 ## Decision basis
 

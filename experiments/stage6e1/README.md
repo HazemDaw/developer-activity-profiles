@@ -2,13 +2,13 @@
 
 **23 December 2026 · Stage 6E.1 · Technical validation by the project team with Codex assistance**
 
-**Outcome. Independent empirical reconstruction remains unverified.** The one authorized campaign stopped in the Git history step for Flask. Four study REST requests succeeded, one pinned fetch was launched, and no graph traversal or empirical replay completed. No other case was contacted. The available evidence supports a technical failure before comparison. It cannot establish agreement or disagreement with the historical estimates. No external reviewer has signed off.
+**The first reconstruction stopped before comparison.** The one authorized campaign stopped in the Git history step for Flask. Four study REST requests succeeded, one pinned fetch was launched, and no graph traversal or empirical replay completed. No other case was contacted. The available evidence supports a technical failure before comparison. It cannot establish agreement or disagreement with the historical estimates.
 
 [Machine-readable record](validation.json) · [Reviewer instructions](../../docs/reproducibility.md) · [Plan and pins](../../docs/reconstruction_validation_plan.md) · [Release assessment](../../docs/public_release_checklist.md)
 
 ## Procedure and controls
 
-The authorization covered one bounded campaign after [PR #24](https://github.com/HazemDaw/developer-activity-profiles/commit/3bb2610a2136bb8ffbdd9ad52cfc9f331e73bb23). The procedure uses [the reviewed merge](https://github.com/HazemDaw/developer-activity-profiles/commit/3bb2610a2136bb8ffbdd9ad52cfc9f331e73bb23) unchanged. The [authorization log](../../docs/research_log.md) records the scope. Supervisor acceptance of the evidence remains a separate decision.
+The [authorization record](../../docs/research_log.md) covered a single campaign at the [reviewed revision](https://github.com/HazemDaw/developer-activity-profiles/commit/3bb2610a2136bb8ffbdd9ad52cfc9f331e73bb23).
 
 | Check | Observation |
 | --- | --- |
@@ -75,6 +75,6 @@ These are **historical references only** from [Stage 5B](../stage5b_v1.json), [5
 
 ## Implications for review
 
-Do not infer a TLS problem, inaccessible pin, permission error or mutable account discrepancy from the recorded exception. A future technical review should first exercise the exact Git helper in an equivalent isolated environment on a non-study fixture. Consider a separately reviewed, sanitized diagnostic that records which Git operation failed, its exit status and a bounded error category. Avoid raw command lines, server text and credential-bearing traces. No future attempt is authorized by this recommendation.
+The recorded exception cannot distinguish a TLS problem, an inaccessible pin, a permission error or a change in account metadata. [Stage 6E.2](../stage6e2/README.md) tested the Git helper against a non-study fixture and added sanitized diagnostics.
 
-The historical conclusions remain unchanged. For independent assessment, prioritize a controlled read-only review of the sealed inputs if acceptable to ITMO. Keep the public-facing arithmetic checks and synthetic examples available for code review. No data or license grant accompanies this report.
+The [separately authorized recovery](../stage6e3/README.md) reproduced the numerical findings. The first attempt remains a recorded failure. The [reviewer guide](../../docs/reproducibility.md) distinguishes internal reconstruction from external verification.

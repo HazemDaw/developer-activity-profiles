@@ -2,7 +2,7 @@
 
 **Stage 6E · 22 December 2026 · Reproducibility check only**
 
-**Numerical feasibility was demonstrated for the six existing cases. Public release has not been justified.** The private validation recreated only the previously reported calculations. No case, time window, scientific comparison or empirical outcome was added.
+**Numerical feasibility was demonstrated for the six existing cases. The contributor-level features remain private.** The private validation recreated only the previously reported calculations. No case, time window, scientific comparison or empirical outcome was added.
 
 ## Candidate and trust boundary
 
@@ -36,8 +36,8 @@ Flask has a single W1 account. In pandas an original W1 cluster has one member. 
 
 The [reconstruction manifest](../scripts/reconstruction.json) uses one joint consistency checksum and no key map. A checksum can still act as an equality test for a party with extensive auxiliary information. Review it alongside the entire release, including public pins and earlier aggregate tables. The evaluation did not attempt to identify anyone, contact contributors or quantify a re-identification probability.
 
-## Recommendation
+## Implications for independent review
 
-Keep the candidate private. Prefer an independent reviewer operating the verified snapshot workflow within a controlled environment, with read-only inputs, restricted export and explicit retention limits. If feature-only access is required, seek permission for a separate, reviewed delivery mechanism. Confirm applicable permissions, rights and data-handling obligations before any transfer. Require a disclosure review, a clean independent reproduction and explicit acceptance of the residual risk.
+The risk of linking rare trajectories to public activity favours a controlled review of the verified snapshots with read-only inputs, restricted export and explicit retention limits. Any transfer of feature rows would require a separate disclosure and permissions review.
 
 The proposed feature route starts **after** identity linkage, exclusion and coverage checks. It cannot verify retrieval completeness, original associations, time boundaries or the correctness of the raw-to-feature transformation. The [comparison of review routes](reproducibility.md#what-the-evidence-can-establish) makes those limits explicit.

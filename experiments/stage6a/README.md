@@ -87,13 +87,13 @@ Filtering can remove returners but cannot add them. The common set retained 1/1 
 
 These are same-window comparisons. Group numbers follow the cutoff or each fit's lexicographic centroid order and carry no ranking of people.
 
-## Interpretation for the paper and presentation
+## Interpretation and limits
 
-Report the primary difference alongside the ten-account denominator and the loss of eligibility under merge exclusion. The direction of the primary difference cannot be confirmed or reversed by the secondary temporal comparisons. The fixed-seed and varying-seed checks answer different questions. Neither establishes statistical significance or general superiority.
+The pytest comparison rested on ten returners. The loss of one returner under merge exclusion left too few observations to confirm or reverse the primary difference. Stability across initializations describes one W1 population, whereas temporal agreement compares the same accounts across windows. Neither establishes statistical significance or general superiority.
 
 Only returners contribute to temporal scores. Public reachable commits omit work elsewhere, and committer dates depend on integration practices. Removing multi-parent commits cannot detect all squash or rebase workflows. C equals D × (C/D), so the groupings share information. The two purposively selected cases, small groups and short windows limit generalization. There are no independent measurements of professional expertise, productivity or subjective characteristics.
 
-**Additional repositories would strengthen the evidence** if a prospectively specified replication included independent cases with varied integration practices and enough returners. They would allow a check of whether the result recurs elsewhere. Preserve these cases, including all inconclusive comparisons. Any expansion requires a separately approved design, transparent sampling before observing scores and separate reporting. No extra cases are needed to report v1.0 honestly. Discuss the scope and theoretical treatment with Sergey before expanding it.
+Limited eligibility motivated the [four-case replication](../stage6b4/README.md). Its [protocol](../../docs/extended_empirical_study_design.md) specified selection and scoring before inspection of those windows. The replication denominator remains separate from the two original cases.
 
 ## Offline reproduction
 

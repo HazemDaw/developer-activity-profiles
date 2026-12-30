@@ -4,7 +4,7 @@
 
 Restricted Git failed at the HTTPS fetch with **Schannel `AcquireCredentialsHandle`, `SEC_E_NO_CREDENTIALS` (0x8009030E), exit 128**. Using Git's OpenSSL backend with a verified CA bundle resolved this failure on the technical fixture. Three fresh restricted processes independently verified the same complete parent graph. This is a plausible explanation for [Stage 6E.1](../stage6e1/README.md). Its original log lacked the Git diagnostic and cannot establish the historical cause.
 
-[Aggregate observations](diagnostics.json) · [Reviewer instructions](../../docs/reproducibility.md) · [Recovery proposal](../../docs/reconstruction_recovery_plan.md)
+[Aggregate observations](diagnostics.json) · [Reviewer instructions](../../docs/reproducibility.md) · [Recovery plan](../../docs/reconstruction_recovery_plan.md)
 
 ## Comparison design
 
@@ -61,4 +61,4 @@ The transport keeps HTTPS verification on. Redirects, prompts, credential helper
 
 For Git-history failures the private receipt records `operation`, `exit_code`, `category` and `diagnostic`. The latter is a fixed message selected by classification. Null exit status means a process exit was unavailable or the failure occurred outside Git. A status of zero can accompany rejected output such as a shallow graph. Unknown diagnostics stop with a generic category. If cleanup also fails, the first failure is retained with a secondary flag. The CLI emits the sanitized error without reproducing Git's stderr, command line or private path.
 
-The full offline suite passed in both Windows contexts, **174 tests** each. The 12 new tests include failure injection, TLS configuration, environment isolation, graph rejection, cleanup and safe failure reporting. The aggregate arithmetic and synthetic checks passed. No external reviewer has confirmed empirical reproduction. The [release checklist](../../docs/public_release_checklist.md) and separate recovery decision remain open.
+The full offline suite passed in both Windows contexts, **174 tests** each. The 12 new tests include failure injection, TLS configuration, environment isolation, graph rejection, cleanup and safe failure reporting. The aggregate arithmetic and synthetic checks passed. The author subsequently approved the [recovery plan](../../docs/reconstruction_recovery_plan.md). The [reconstruction report](../stage6e3/README.md) records its outcome and verification limits.

@@ -6,7 +6,7 @@ The [scientific report](stage6b4/README.md) compares six cases in two distinct s
 
 ## Stage 6B.3b · Controlled acquisition recovery · 21 December 2026
 
-The [coverage audit and offline instructions](stage6b3b/README.md) and [aggregate JSON](stage6b3b/coverage.json) record eight verified windows. The [four original failures](stage6b3/README.md) and [non-study diagnostics](stage6b3a/README.md) remain separate. The authorized acquisition is complete. Do not restart or run empirical replay without a new decision.
+The [coverage audit and offline instructions](stage6b3b/README.md) and [aggregate JSON](stage6b3b/coverage.json) record eight verified windows. The [four original failures](stage6b3/README.md) and [non-study diagnostics](stage6b3a/README.md) remain separate. Acquisition is complete. Empirical replay requires controlled access to the archived inputs.
 
 ## Stage 6A · Sensitivity analyses · 20 December 2026
 
@@ -80,7 +80,7 @@ On 18 December 2026 UTC, `GET /repos/{owner}/{repo}` confirmed each canonical na
 | `pallets/flask` | 596892 | 2026-12-18T17:48:11.127962Z | `49943b5a94413a530761350f04e896f76e8d620e` |
 | `pytest-dev/pytest` | 37489525 | 2026-12-18T17:48:13.372354Z | `8b0f186316f578f82ccc844a5202e94817b1a5ae` |
 
-These are the original commands for audit. Use the saved snapshots for offline work. Any separately authorized retrieval must use a fresh path, the same recorded SHA even if HEAD has moved, and the same bounds and page settings. Preserve every attempt and compare it with the original before interpreting differences.
+The commands below document the original acquisition at the recorded revisions. Offline analysis uses the saved snapshots. A later API response can differ even at the same commit because account associations can change.
 
 ```text
 git ls-remote --symref https://github.com/pallets/flask.git HEAD
@@ -95,13 +95,40 @@ The v2 collector pads API bounds by one second and applies the exact half-open U
 
 ## Synthetic checks
 
-[study protocol v1.0](../docs/empirical_study_design.md) was frozen on 2026-12-15 for the Research Project. No study-window data were collected or inspected during the freeze. These examples test software with invented records.
+These examples use invented accounts and seven-day windows. They test the software independently of the 56-day study windows. Run the commands from the repository root with the pinned dependencies. Generated files stay under the ignored `data/` directory.
 
 | Offline check | Replay instructions | Expected aggregate |
 | --- | --- | --- |
-| Stage 4A volume cutoff | [Generate and compare](../README.md#replay-the-synthetic-stage-4a-volume-comparison) | [Synthetic volume report](stage4a_synthetic_report.json) |
-| Stage 4B frozen assignment and ARI | [Generate and compare](../README.md#replay-synthetic-stage-4b-stability) | [Synthetic stability report](stage4b_synthetic_report.json) |
+| Stage 4A volume cutoff | [Generate and compare](#replay-the-synthetic-stage-4a-volume-comparison) | [Synthetic volume report](stage4a_synthetic_report.json) |
+| Stage 4B frozen assignment and ARI | [Generate and compare](#replay-synthetic-stage-4b-stability) | [Synthetic stability report](stage4b_synthetic_report.json) |
 
-Run from the repository root with the pinned dependencies. Reuse each generated pair with a fresh output name for the second run. Compare the JSON bytes to each other and to the corresponding example. The full offline suite checks these replays. The synthetic seven-day windows are independent of the two 56-day study windows.
+The offline suite compares repeat runs with the expected reports. For manual comparison, reuse each generated snapshot pair with a different output filename.
 
-Keep generated snapshots, manifests and account-level tables under ignored `data/`. Publish only reviewed, non-identifying aggregates. No empirical analysis is implied by these synthetic checks.
+### Replay the synthetic Stage 4A volume comparison
+
+Run from the checkout root. The first command creates two synthetic v2 snapshots under ignored `data/` without network access. Run it once per checkout. Reuse the snapshots with fresh output names for subsequent runs.
+
+```text
+python -m experiments.stage4a_synthetic
+python -m nir_devprofiles features --input data/stage4a-synthetic/w1.jsonl --out data/stage4a-synthetic/w1.csv
+python -m nir_devprofiles volume-baseline --w1 data/stage4a-synthetic/w1.jsonl --w2 data/stage4a-synthetic/w2.jsonl --out data/stage4a-synthetic/volume-report.json
+```
+
+The CSV exposes the four measures per account, including `commits_per_observed_date`. The comparison rebuilds its tables from the checksummed snapshots and their complete v2 manifests. Run it once per repository with adjacent, equal-duration windows from the same pinned tip. It verifies record dates, account and repository keys, unique commits and reconciled counts. The page count must also show a final short or empty page within the cap. The two seven-day fixture windows are deliberately short for replay.
+
+All W1 accounts contribute to the cutoff. Of the observed counts below the W1 maximum, choose the cutoff that brings the two group sizes closest. On a tie, choose the smaller cutoff. Assign each account in either window by comparing C with that frozen value. The report gives the number at the cutoff, sizes and medians for both groups, one-commit versus repeat-commit counts, and the number of returning and single-window accounts. Medians of C/D are taken over individual account ratios. Empty groups have null medians. An empty or uniform W1 yields an unavailable comparator and preserves the descriptive counts.
+
+In this fixture the frozen cutoff is 2. Two of five W1 accounts and one of five W2 accounts fall at or below it. Two accounts return. Generated account-level files stay under ignored `data/`. The checked-in output contains only aggregates and repository/window provenance and is labeled synthetic. [Synthetic report](stage4a_synthetic_report.json) · [Fixture generator](stage4a_synthetic.py)
+
+### Replay synthetic Stage 4B stability
+
+Run the generator once. Reuse its snapshots with a fresh output filename for each replay.
+
+```text
+python -m experiments.stage4b_synthetic
+python -m nir_devprofiles stability --w1 data/stage4b-synthetic/w1.jsonl --w2 data/stage4b-synthetic/w2.jsonl --out data/stage4b-synthetic/stability.json
+```
+
+The [synthetic example](stage4b_synthetic_report.json) has 12 W1 accounts and 11 W2 accounts. Ten return. Equal commit counts can occupy different numbers of dates. All 12 W1 accounts determine both fits, including the two absent from W2. The command applies the same cutoff, log transformation, W1 scaling and centroids to W2. Only the transition tables and ARIs use paired accounts.
+
+The report keeps group sizes and medians even when a fitted method cannot be scored. Each ARI requires at least ten paired accounts with at least two in each group in each window. If either method is inconclusive, the difference is omitted. Invalid input pairs stop the command with a reason and no report. See the [table conventions and interpretation](../docs/methodology.md#stage-4b-synthetic-stability-check). ARI describes agreement between partitions of returning accounts. It cannot establish expertise, subjective traits, work quality or practical impact.

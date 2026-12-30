@@ -41,6 +41,6 @@ A case-local key links the two windows. Ordered integer measures C, D, M and the
 
 Known intervals, exact repository pins, rare trajectories, singleton groups, filtering differences and row order can support linkage to public histories. Random keys provide pseudonymization only. Coarsening, suppressing or perturbing measurements could change assignments and eligibility. Continue to withhold account-level values and complementary summaries. [NIST guidance on de-identification](https://csrc.nist.gov/pubs/sp/800/188/final) informs this risk assessment.
 
-### Decision required for independent reproduction
+### Limits of public verification
 
-The [offline replay procedure](reproducibility.md#committee-replay) separates public aggregate checks from a controlled rerun on protected inputs. See the [release checklist](public_release_checklist.md) for data handling and disclosure.
+The public checks verify published arithmetic and software behaviour. Independent empirical verification would also require a reviewer to [replay the analysis](reproducibility.md#committee-replay) with controlled access to historical or reconstructed inputs. The [access and attribution record](public_release_checklist.md) explains why account-level data remain private.
