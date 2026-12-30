@@ -1,26 +1,26 @@
 # Methodology, implementation and risks
 
-The [frozen protocol v1.0](empirical_study_design.md) governs this exploratory retrospective Research Project. The [research questions](research_questions.md) explain the comparison. The [collection procedure](data_sampling_protocol.md) defines case-specific checks. Sergey's confirmation of the narrowed scope and literature-based treatment of expertise and subjective characteristics is pending.
+The [original design](empirical_study_design.md) covered Flask and pytest. The [replication protocol](extended_empirical_study_design.md) applied the same primary comparison to four additional repositories. The [research questions](research_questions.md) distinguish this comparison from the [post-hoc component study](supplementary_component_protocol.md).
 
 ## From observation to interpretation
 
 - **Observed activity.** Count eligible commits, UTC committer dates, commits per recorded date and multi-parent commits. Recorded dates cannot establish actual working days. The account is the unit within one repository and window. Shared accounts and multiple identities limit attribution to people.
-- **Expertise and subjective characteristics.** The design includes no independent measures of skill, motivation, teamwork or self-assessment. Avoid circular labels derived from the same activity measures. Discuss evidence and its limits through the [literature](literature_review.md) and theory.
-- **Selection and workflow.** Two purposively selected repositories and contributors active in both windows may differ from other projects and accounts. Small groups, rebases, integration delays, squash merges and release cycles can change apparent stability. Missing private, review-only and non-GitHub work limits interpretation. No causal inference or population-wide generalization follows.
+- **Expertise and subjective characteristics.** The study has no independent measures of skill, motivation, teamwork or self-assessment. Deriving these labels from commit activity and then using activity to validate them would be circular.
+- **Selection and workflow.** The six purposively selected repositories and accounts active in both windows may differ from other projects and accounts. Small groups, rebases, integration delays, squash merges and release cycles can change apparent stability. Missing private, review-only and non-GitHub work limits interpretation. No causal inference or population-wide generalization follows.
 - **Geometry.** K-Means minimizes within-group squared distances and favours compact groups on the chosen standardized log scale. Two groups permit direct comparison with the volume split. Fixing k cannot demonstrate that two natural types exist.
-- **Privacy.** Keep numeric IDs, commit SHAs, minimized snapshots and manifests under ignored `data/`. These fields can identify contributors. Publish only reviewed, non-identifying aggregates.
+- **Privacy.** Account identifiers, commit-level records and manifests can identify contributors. Public results report aggregate measurements. The [disclosure assessment](derived_dataset_feasibility.md) explains the remaining linkage risk.
 
 ## Protocol and implementation
 
 | Stage | Implemented behavior | Boundary |
 | --- | --- | --- |
-| [Collector](../nir_devprofiles/github_api.py) | Pinned v2 snapshots, UTC committer clock, linked author attribution, exclusions and coverage audit | Record the source of each tip separately. Use the exact study dates and explicit `--per-page 100 --max-pages 10`. |
+| [Collector](../nir_devprofiles/github_api.py) | Pinned v2 snapshots, UTC committer clock, linked author attribution, exclusions and coverage audit | Both studies used 100 records per page. The per-window cap was 10 pages under v1.0 and 100 under E1.0. |
 | [Features](../nir_devprofiles/features.py) and [volume](../nir_devprofiles/volume.py) | Reconcile account measures, fit the W1 cutoff and preserve ties | Matching and descriptive summaries cannot recover missing activity. |
-| [Stability](../nir_devprofiles/stability.py) | Fit K-Means before pairing, assign W2 and evaluate temporal ARIs on one intersection | The primary method has synthetic validation only. The [secondary analyses](empirical_study_design.md#prespecified-secondary-analyses) still require implementation. |
+| [Stability](../nir_devprofiles/stability.py) | Fit K-Means before pairing, assign W2 and evaluate temporal ARIs on one intersection | The [original sensitivity analyses](../experiments/stage6a/README.md) and [replication](../experiments/stage6b4/README.md) report both eligible and inconclusive comparisons. |
 
 ## Stage 4B synthetic stability check
 
-The [offline replay](../README.md#replay-synthetic-stage-4b-stability) exercises the primary comparison implemented for [Issue #6](https://github.com/HazemDaw/developer-activity-profiles/commit/8b250db737da6b48ec8d4caa8a1910456e371573). Its seven-day windows and invented accounts are test inputs. The study fixed the cases and 56-day windows separately on 2026-12-15.
+The [offline replay](../experiments/README.md#replay-synthetic-stage-4b-stability) exercises the primary comparison on invented accounts and seven-day windows. The empirical windows each span 56 days.
 
 1. **Validate one repository.** Use two complete v2 snapshots with matching numeric repository ID, pinned SHA and data kind. Check checksums, reconciled pagination, distinct retained commits and adjacent windows of equal length. An invalid pair stops the CLI with an inconclusive diagnostic, nonzero exit and no output file. Preserve the collection audit. Matching pins alone cannot establish that the tip came from the default branch. The [dated freeze record](data_sampling_protocol.md#record-the-default-branch-tip) is still required for a study run.
 2. **Fit before pairing.** Sort the full W1 table by numeric account ID. Fit the Stage 4A volume cutoff. Separately take the natural logs of D and C/D, drop columns constant in W1, subtract each W1 column mean and divide by its population SD. Fit scikit-learn 1.7.2 KMeans with two clusters, Lloyd iterations, k-means++ initialization, 20 starts and seed 42. Limit native thread pools to one during fitting. Fewer than two distinct standardized W1 vectors, coincident centers or a collapsed W1 fit leave the candidate unavailable. A single distinct count leaves the volume method unavailable even if D varies.
@@ -42,4 +42,4 @@ The adjusted Rand index measures chance-adjusted agreement in which pairs of ret
 
 ## Timestamp semantics checked on the fixture
 
-The version 2 collector retains both clocks and assigns a commit to a half-open window using its UTC committer timestamp. The linked author ID supplies attribution. Integration can occur after authorship, so the recorded date can differ from the date the author wrote the change. The [preflight instructions](../README.md#replay-the-stage-3-collector-preflight) and [research log](research_log.md) describe the known-history check. Its result applies to the technical fixture.
+The version 2 collector retains both clocks and assigns a commit to a half-open window using its UTC committer timestamp. The linked author ID supplies attribution. Integration can occur after authorship, so the recorded date can differ from the date the author wrote the change. The [clock check](data_sampling_protocol.md#clock-preflight-on-a-known-history--29-november-2026) demonstrates the distinction on a technical fixture.

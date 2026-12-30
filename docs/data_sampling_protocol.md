@@ -1,10 +1,10 @@
 # GitHub sampling procedure for protocol v1.0
 
-This procedure implements the [frozen study design](empirical_study_design.md) frozen on 2026-12-15. It retains the Stage 3 collector rules from the original Stage 2 proposal. The public technical fixture below is separate from the selected cases. No study-window access occurred at design freeze. The supervisor's response on the narrowed empirical scope is pending.
+This procedure records the original [study design](empirical_study_design.md), fixed on 15 December 2026 before study-window access. The public technical fixture below is separate from the selected cases. The later [four-case replication](extended_empirical_study_design.md) used a different page limit.
 
 ## Case selection and observation windows
 
-Analyze two cases independently, `pallets/flask` and `pytest-dev/pytest`. They make a purposive comparison of public Python tool development in two domains, web applications and testing. This choice follows familiarity and comparable language, without inspecting study-window account counts or clusterability. At the start of authorized collection verify each canonical repository, public non-fork status, source-code purpose and default branch. Record any rename or eligibility failure. Exclude the НИР repository. A failed case stays documented. Never replace a case to obtain an evaluable result. Record any unavoidable [protocol amendment](empirical_study_design.md#amendments-and-data-access) separately.
+The original cases were `pallets/flask` and `pytest-dev/pytest`. Familiarity, a common language and contrasting domains (web applications and testing) motivated the choice before inspection of window counts or clusterability. The eligibility checks covered canonical identity, public non-fork status, source-code purpose and default branch. The design excluded the research repository and prohibited substitution for a failed or inconclusive case. Any [amendment](empirical_study_design.md#amendments-and-data-access) required a separate record.
 
 Use the same two completed 56-day windows in each case, with midnight UTC boundaries. An inclusive start and exclusive end give each window eight of every weekday.
 
@@ -17,7 +17,7 @@ Cover only commits reachable from a single recorded default-branch tip per repos
 
 ## Record the default-branch tip
 
-In the separate collection task, create one dated tip record per repository under ignored `data/`. Record the canonical repository name and numeric ID from `GET /repos/{owner}/{repo}`, the credential-free remote URL, the UTC observation time, the command and its two output lines. For the technical fixture the command is:
+The [collection record](../experiments/README.md#collection-record) identifies each repository and its fixed tip. The private provenance record includes the canonical repository name and numeric ID from `GET /repos/{owner}/{repo}`, credential-free remote URL, UTC observation time, command and both output lines. The following example illustrates the query on the technical fixture.
 
 ```text
 git ls-remote --symref https://github.com/octocat/Spoon-Knife.git HEAD
@@ -61,4 +61,4 @@ The sample omits people who contribute exclusively through review, discussion or
 
 Fit each repository independently on its full eligible W1 population before matching returning accounts by numeric ID. The paired subset favours returning contributors. Report its size even when small. Incomplete windows, empty samples and insufficient paired counts remain results about feasibility. Retain the original cases, periods and thresholds after outcomes are available. The [frozen evaluation contract](empirical_study_design.md#primary-evaluation-and-reporting) specifies when to report an inconclusive comparison.
 
-**Before analysis.** Compare the observed tip record and both manifests for each case. Check the exact UTC dates above, page size 100, page limit 10, saved checksums and verified coverage. The generic CLI checks matching provenance, completeness and adjacent equal durations. It also permits short synthetic fixtures, so passing the CLI checks alone cannot certify these specific study settings. Preserve the audit and document every deviation before using a snapshot.
+**Coverage validation.** The [original audit](../experiments/stage5b_v1.json) checked the observed tip and both manifests for each case against the UTC bounds, 100-record page size, ten-page cap and saved checksums. The [pinned-history comparison](../experiments/stage5c/README.md) independently checked coverage. The generic software also accepts short synthetic windows, so passing its input checks alone cannot certify the study settings.

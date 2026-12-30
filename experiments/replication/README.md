@@ -2,7 +2,7 @@
 
 The replication followed approved protocol [E1.0 at 95b0fe3](https://github.com/HazemDaw/developer-activity-profiles/blob/899a3b24c88a40b5b73e4ef066db530514e48b19/docs/extended_empirical_study_design.md). [Approval record](../../docs/research_log.md) · [Study contract](../../docs/extended_empirical_study_design.md) · [Original study](../README.md)
 
-**Historical Stage 6B.2 instructions.** Only offline synthetic validation was authorized at this milestone. No new repository tips, histories or observations are needed. Real acquisition and empirical analysis require separate authorization from the author. None of the synthetic counts or scores is scientific evidence about the four projects.
+Stage 6B.2 validated the implementation with synthetic data. Its counts and scores describe the fixtures only. The [coverage report](../stage6b3b/README.md) and [empirical results](../stage6b4/README.md) document the subsequent, separately authorized work.
 
 ## Run the offline regression
 
@@ -31,16 +31,16 @@ All outputs stay in ignored `data/extended-e1/`. The example above writes `fixtu
 | [Validation](verify.py) | Verify inventory checksums, identity, tip, query, attempt order, page arithmetic, exclusions, bounds, row schema, digests and non-overlap. Short pagination alone cannot prove coverage. Keep the affected case inconclusive when evidence is missing. Other cases remain independently evaluable. |
 | [Replay](replay.py) | Check inputs before and after each pass. Compare both output inventories, including private rows, before recording a successful receipt. A changed input, source mismatch or unequal replay blocks a clean release. Back up the original checksum inventories separately. Local checksums detect corruption but do not authenticate the archive against deliberate replacement. |
 
-## Collection controls for a later authorized stage
+## Collection controls and recovery
 
-**Update after Stage 6B.3.** The [failed collection](../stage6b3/README.md) spent four eligibility requests. The limits below describe the original full campaign. The current driver reserves those four, requires the [proposed R1 controls](../../docs/replication_recovery_r1.md) and rejects a fresh full-budget run. Follow the [fixed non-study diagnostic](../stage6b3a/README.md#reproduce-the-safe-check) for TLS checks only. R1 was subsequently approved by the author. The [single campaign](../stage6b3b/README.md) and [offline replication](../stage6b4/README.md) are complete. Never restart acquisition. See the [current review procedure](../../docs/reproducibility.md).
+The [initial acquisition](../stage6b3/README.md) consumed four eligibility requests. The approved [R1 amendment](../../docs/replication_recovery_r1.md) charged these against the original ceiling of 1,624. The [recovery](../stage6b3b/README.md) used 41 more requests. This exhausted the authorization for one recovery campaign. [Reviewer checks](../../docs/reproducibility.md) require no further collection.
 
-The [driver](__main__.py) separates synthetic, capture and replay modes. Real capture now requires a clean revision, a fixed unused destination and both explicit authorization switches. These switches record operator acknowledgements. They cannot confer permission. Stage 6B.2 did not run live capture. A future acquisition must remain separate from empirical analysis.
+The [driver](__main__.py) separates synthetic, capture and replay modes. Real capture required a clean revision, an unused destination and two explicit acknowledgements. The [transport](transport.py) used serial verified HTTPS without redirects and a 30-second connection timeout. Changes in repository eligibility required review.
 
-- The [transport](transport.py) uses serial verified HTTPS, no redirect following and a 30-second connection timeout. Optional authentication comes from the local environment. A metadata change, including an unexpected branch, license identifier or project-description change affecting the purpose check, stops the affected acquisition for review.
-- Use 100 rows per page and 100 pages per window. A full page 100 is terminal and possibly truncated. The first pass allows 812 REST requests including eligibility and repository lookups. The hard ceiling is 1,624 across all attempts. The separate Git operations permit one HEAD observation and one history fetch per case, each with a 900-second subprocess timeout. Transfer sizes remain unknown.
-- Count requests before sending. Wait before quota exhaustion. Retry transient interruptions, 5xx or confirmed throttling at most once per check or whole window after at least 60 seconds and all applicable server deadlines. Restart from page 1 using the same pin. No stitching or repinning. Unknown required waits stop further REST requests. Permission, certificate, redirect, integrity and structural failures receive no retry.
-- A nonzero capture or replay status requires inspection of the private receipts. Preserve every failed attempt. Never restart a failed study under a new name to evade the budget. A case may be statistically inconclusive even when its operational checks pass. Record unresolved acquisition issues before interpreting results.
+- Each page held at most 100 records. A full hundredth page made coverage uncertain. The initial pass allowed 812 REST requests including eligibility and repository lookups. Each case allowed one HEAD observation and one history fetch, each with a 900-second timeout.
+- The driver counted requests before transmission. For transient interruptions, server errors or confirmed throttling, the policy permitted a single retry per check or whole window after at least 60 seconds and all applicable server deadlines. A window retry began at page one with the same pin. Unknown waits stopped further REST access.
+- Permission, certificate, redirect, integrity and structural failures were terminal. The private receipts preserve failed attempts. Operational success alone does not establish statistical feasibility.
+
 
 ## Analysis safeguards
 

@@ -77,4 +77,4 @@ python -m scripts.verify_stage6b3b
 
 The verifier targets this specific completed, retry-free campaign. A discrepancy stops verification. The original and backup audits reproduced identical aggregate JSON (LF SHA-256 `e6271817305019c009a35e52e0fd32dc31e9d77f35382dd33599dd9eeefd3fb7`). An independent in-memory SQL check of the retained snapshots confirmed the descriptive counts and return percentages. The exclusion counts come from the sealed collector manifests. Discarded raw responses cannot be reclassified offline.
 
-**Scope at the end of collection.** Stage 6B.4 required separate authorization. The protocol specified fitting on all eligible W1 accounts and evaluating each repository independently, with at least two returning accounts per group in each window.
+**Scope at the end of collection.** The separately authorized [offline analysis](../stage6b4/README.md) fitted each model on all eligible W1 accounts within each repository. Temporal scores required at least ten returners and at least two in each paired group in each window.

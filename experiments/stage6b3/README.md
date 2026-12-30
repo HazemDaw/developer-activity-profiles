@@ -99,6 +99,6 @@ assert result == published
 print("Coverage report matches the private receipts.", result["archive"])
 ```
 
-## Decision for review
+## Subsequent evidence
 
-Preserve the current archive. Review the terminal TLS diagnostics and any proposed recovery under E1.0 before considering more study access. A subsequent run would require a separately authorized decision with prior attempts and any protocol amendment documented. No empirical model, ARI or sensitivity result was produced for these cases.
+This attempt produced no empirical scores. The [technical diagnosis](../stage6b3a/README.md) informed a [separately approved recovery](../stage6b3b/README.md) that retained all four failures in the acquisition totals.

@@ -52,11 +52,11 @@ Jiayun Zhang, Qingyuan Gong, Yang Chen, Yu Xiao, Xin Wang and Aaron Yi Ding. IET
 
 - **Problem and method.** Do commit rhythms recur within company-associated GitHub projects? Across 110 organizations the authors constructed developer and repository samples. They used local timestamps, selected developers with at least 30 commits, and applied spectral biclustering to weekday and weekend frequency vectors.
 - **Finding.** They identified four developer rhythms and three repository rhythms. The distributions varied with work region and collaboration role.
-- **Limit and application.** The activity threshold excluded occasional contributors, and the selection favoured work visible through organization accounts. Our proposal retains one-commit accounts, reports how many recur, and avoids transferring the published cluster labels or performance interpretations to a smaller sample.
+- **Limit and application.** The activity threshold excluded occasional contributors, and the selection favoured work visible through organization accounts. This study retains one-commit accounts, reports how many recur, and avoids transferring the published cluster labels or performance interpretations to a smaller sample.
 
 ## Implications for the Research Project
 
-A count can establish that an account appears repeatedly. Counting distinct UTC dates further distinguishes eight commits on one date from one commit on each of eight dates, regardless of the gaps between those dates. The study asks how consistently each grouping describes returning accounts across windows. Joblin et al. and Montandon et al. illustrate the independent evidence needed to interpret a role or domain-specific expertise. The [research question and comparison](research_questions.md) and [sampling protocol](data_sampling_protocol.md) explain how the study uses these distinctions. Expertise and subjective characteristics are reserved for literature-based and theoretical discussion. Supervisor confirmation of the sufficiency of this approach is pending.
+A count can establish that an account appears repeatedly. Counting distinct UTC dates further distinguishes eight commits on one date from one commit on each of eight dates, regardless of the gaps between those dates. The study asks how consistently each grouping describes returning accounts across windows. Joblin et al. and Montandon et al. illustrate the independent evidence needed to interpret a role or domain-specific expertise. The [research question and comparison](research_questions.md) and [sampling protocol](data_sampling_protocol.md) explain how the study uses these distinctions. The [discussion](scientific_discussion.md) considers what independent evidence would be needed to study expertise and subjective characteristics.
 
 ## Stage 6C supplement and coverage assessment
 
@@ -78,7 +78,7 @@ The authors derived chance corrections for alternative clustering ensembles and 
 
 ### 9. How the initialization affects the stability of the k-means algorithm
 
-Sébastien Bubeck, Marina Meilă and Ulrike von Luxburg (2012). *ESAIM: Probability and Statistics* 16, 436–452. [DOI](https://doi.org/10.1051/ps/2012013) · [Published paper](https://www.tml.cs.uni-tuebingen.de/team/luxburg/publications/BubeckMeilaLuxburg12.pdf)
+Sébastien Bubeck, Marina Meilă and Ulrike von Luxburg (2012). *ESAIM: Probability and Statistics* 16, 436–452. [DOI](https://doi.org/10.1051/ps/2012013) · [Published paper](https://www.esaim-ps.org/articles/ps/pdf/2012/01/ps120013.pdf)
 
 The authors analyze how different starting points of Lloyd's algorithm can converge to the same or different local optima. Their theoretical treatment concerns the partition reached by an algorithm on given data. It motivates checking W1 refits separately from changes in activity over time. Seed agreement alone cannot establish that the chosen number of clusters reflects underlying professional categories.
 
